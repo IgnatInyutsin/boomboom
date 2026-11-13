@@ -743,13 +743,13 @@ def build_entries():
                   pos="13", qty=1, material="труба 20×20×2",
                   density=DENS["steel"],
                   notes=["L=200; 2×Ø11 + Ø10,2; по STEP.",
-                         "Z=103…123; вал Z=113."]))
+                         "Z=110…130; вал Z=120."]))
     e.append(dict(step_abs=os.path.join(HERE, "cad", "B04.step"),
                   file="13_B04.pdf", name="Поперечная балка B04",
                   pos="13", qty=1, material="труба 20×20×2",
                   density=DENS["steel"],
                   notes=["L=200; 2×Ø11 + Ø10,2; по STEP.",
-                         "Z=103…123; вал Z=113."]))
+                         "Z=110…130; вал Z=120."]))
     e.append(dict(step="27_bracket_left.step", file="27_bracket_left.pdf",
                   name="Уголок кронштейна левый", pos="27", qty=1,
                   material="сталь 2 мм", density=DENS["steel"],
@@ -763,9 +763,9 @@ def build_entries():
     e.append(dict(step="19_cam_10.step", file="19_cam_10.pdf",
                   name="Кулачковый диск cam_10 (ход 10)", pos="19",
                   qty=1, material="PLA", density=DENS["pla"],
-                  extra_cuts=["S17,1; Ø40×10; буртик R79; паз 9,5; "
+                  extra_cuts=["S17,1; Ø40×10; буртик R72; паз 9,5; "
                               "боковой вид — силуэт."],
-                  notes=["2 лепестка R67…77; Ø158; 8×Ø10 на R32 "
+                  notes=["2 лепестка R60…70; Ø144; 8×Ø15 на R42 "
                          "через 45°."],
                   hole_dim="bolt"))
     return e
