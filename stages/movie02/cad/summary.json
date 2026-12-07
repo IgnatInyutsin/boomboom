@@ -1,0 +1,110 @@
+{
+ "video": {
+  "fps": 30,
+  "n_frames": 5191,
+  "duration_s": 173.03333333333333
+ },
+ "calibration": {
+  "s_px_per_mm": 4.0,
+  "ball_r_px": 20.0,
+  "fps": 30.0,
+  "n_frames": 5191,
+  "fit_r": 0.7976187936779309,
+  "fit_b": 103.15801425173001,
+  "fit_rms_px": 3.734564869426817,
+  "fit_points": 82,
+  "y_zero_px": 561.8306764861776,
+  "y_zero_full_px": 562.2853345510775,
+  "t_end_ball": 160.6,
+  "slow_motion": 14.407417237424786,
+  "acc_video_median_mm_s2": -47.26032897775122,
+  "acc_video_mad": 8.52435605098998,
+  "n_flight_fits": 55,
+  "table_stroke_mm": 24.693280828776636,
+  "table_stroke_recess_px": 98.77312331510655,
+  "table_stroke_front_px": 123.83500000000004,
+  "n_impacts": 116,
+  "n_valid_ball": 4795,
+  "n_interp": 37,
+  "table_glitches": 0,
+  "duplicate_frames": 32,
+  "freeze_blocks": 4
+ },
+ "coordinates": {
+  "z_table_mm": {
+   "min": -13.488,
+   "max": 11.205,
+   "p5": -10.295,
+   "p95": 10.3115,
+   "mean": -0.11366364862261612
+  },
+  "z_ball_bottom_mm": {
+   "min": -12.286,
+   "max": 34.083,
+   "p5": -6.8943,
+   "p95": 24.437600000000003,
+   "mean": 7.17432700729927
+  },
+  "gap_mm": {
+   "min": -3.264,
+   "max": 45.319,
+   "p5": -1.5406,
+   "p95": 28.20250000000001,
+   "mean": 7.185325547445257
+  }
+ },
+ "velocities": {
+  "v_table_real_mm_s": {
+   "min": -1009.95,
+   "max": 615.52,
+   "p5": -781.46,
+   "p95": 509.33500000000004
+  },
+  "v_ball_real_mm_s": {
+   "min": -864.96,
+   "max": 876.6,
+   "p5": -549.9575,
+   "p95": 567.82
+  }
+ },
+ "accelerations": {
+  "a_table_real_mm_s2": {
+   "min": -37629.86,
+   "max": 47600.3,
+   "p5": -30665.629999999997,
+   "p95": 41804.83
+  },
+  "a_ball_real_mm_s2": {
+   "min": -40682.19,
+   "max": -882.59,
+   "p5": -15200.12,
+   "p95": -4658.75
+  }
+ },
+ "impacts": {
+  "n": 116,
+  "n_e": 63,
+  "e_median": 0.36255,
+  "e_p25": 0.238895,
+  "e_p75": 0.701265,
+  "interval_video_median": 1.388540000000006,
+  "interval_real_median": 0.09637000000000029,
+  "interval_video_min": 0.27061000000000135,
+  "interval_video_max": 4.170300000000005,
+  "rate_video_hz": 0.7289740475812673,
+  "rate_real_hz": 10.502632448607269
+ },
+ "phase": {
+  "cycles": 99.0,
+  "f_video_median": 0.5769,
+  "f_real_median": 8.311
+ },
+ "quality": {
+  "valid_ball": 4795,
+  "interp_ball": 37,
+  "duplicate_frames": 32,
+  "freeze_blocks": 4,
+  "persp_rms_mm": 0.9336412173567042,
+  "note": "s=4.0 px/mm унаследован из movie01; альтернатива s≈5.0 px/mm"
+ }
+}

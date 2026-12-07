@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<style>text{font-family:"DejaVu Sans",Arial,sans-serif;fill:#222} .bg{fill:#fff}</style>
+<rect width="100%" height="100%" class="bg"/>
+<text x="30" y="30" font-size="18" font-weight="bold">Схема координат и перспективы</text>
+<text x="30" y="52" font-size="12">камера смотрит низко спереди: передняя кромка стола ближе к объективу, выемка — дальше</text>
+<rect x="120" y="420" width="620" height="26" fill="#333"/>
+<text x="590" y="410" font-size="12">передняя кромка (Y_front)</text>
+<path d="M300 420 Q380 360 460 420" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="230" y="395" font-size="12">дно выемки (Y_rec)</text>
+<circle cx="380" cy="330" r="22" fill="#222"/>
+<text x="410" y="330" font-size="12">шарик Ø10</text>
+<line x1="60" y1="250" x2="60" y2="470" stroke="#d62728" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#d62728"/></marker></defs>
+<text x="30" y="270" font-size="12" fill="#d62728">Z</text>
+<text x="30" y="290" font-size="12" fill="#d62728">0 — среднее</text>
+<text x="30" y="308" font-size="12" fill="#d62728">положение дна</text>
+<line x1="120" y1="540" x2="740" y2="540" stroke="#333"/>
+<text x="360" y="560" font-size="12">движение стола вдоль Z</text>
+<text x="120" y="590" font-size="12">Y_rec = r·Y_front + b; r — коэффициент перспективы (по контактам шарика)</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:12px} .dim{stroke:#555;stroke-width:1;fill:none} .part{fill:#e8e8e8;stroke:#333;stroke-width:1.5} .tube{fill:#dff0f5;stroke:#2a7f9a;stroke-width:1.5} .ball{fill:#222;stroke:#000}text.title{font-size:16px;font-weight:bold}</style>
+<text class="title" x="30" y="26">Подвес трубки Ø14×75, шарик Ø10, низ трубки на 14 мм над выемкой</text>
+<rect class="part" x="324.0" y="466.4" width="520.0" height="15.600000000000001"/>
+<rect class="part" x="324.0" y="482.0" width="520.0" height="26.0"/>
+<rect class="tube" x="565.8" y="245.39999999999998" width="36.4" height="195.0"/>
+<circle class="ball" cx="584.0" cy="463.8" r="13.0"/>
+<rect class="part" x="519.0" y="339.0" width="130.0" height="13.0"/>
+<rect class="part" x="558.0" y="245.39999999999998" width="52.0" height="106.60000000000001"/>
+<rect class="part" x="558.0" y="245.39999999999998" width="52.0" height="26.0"/>
+<rect class="part" x="547.6" y="245.39999999999998" width="93.60000000000001" height="26.0"/>
+<line class="dim" x1="350.0" y1="440.4" x2="532.0" y2="440.4"/>
+<text x="396.8" y="434.4">14 (зазор)</text>
+<line class="dim" x1="636.0" y1="440.4" x2="636.0" y2="245.39999999999998"/>
+<text x="641.2" y="342.9">75</text>
+<line class="dim" x1="565.8" y1="378.0" x2="506.0" y2="378.0"/>
+<line class="dim" x1="298.0" y1="476.8" x2="298.0" y2="466.4"/>
+<text x="225.2" y="475.6">выемка 252</text>
+<text x="225.2" y="517.2">накладка 250…256</text>
+<text x="448.8" y="388.4">шарик Ø10</text>
+</svg>
