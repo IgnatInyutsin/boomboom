@@ -36,6 +36,7 @@ stages/movie04/
 │   ├── series_check.py      серии через период стола (movie02_exp)
 │   ├── check_adequacy.py    PASS/WARN/FAIL + adequacy.svg
 │   ├── interval_summary.py  сводка по активной части файла
+│   ├── tilt.py              угол наклона стола и ректификация клипа
 │   ├── make_report.py       Report.md, README.md, params.csv
 │   ├── new_video.py         создание папки видео
 │   ├── run_video.py         прогон одного видео
@@ -110,3 +111,5 @@ python3 cad/new_video.py --video ../../measurement/VID_YYYYMMDD_HHMMSS.mp4
   7920 кадров, 270 с; рабочий интервал 20…240 с; 27 ударов, `e` медиана
   0.52, `k_traj` 14.62, RMS полёта 0.73 мм, стол 9.2 Гц; серии 1T при
   пороге ≥3: **0** (только 1 интервал в допуске периода).
+  Тест наклона 120…135 с: **−7.27°**, после ректификации кромка валидна
+  93 % кадров против 45 % до; см. [`video3/tilt_test/Report.md`](./video3/tilt_test/Report.md).

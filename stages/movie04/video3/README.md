@@ -21,6 +21,9 @@
 - Адекватность: [fig/adequacy_validate.svg](./fig/adequacy_validate.svg)
   (0–15 с, подготовка) и [fig/adequacy_active.svg](./fig/adequacy_active.svg)
   (активный участок).
+- Тест наклона камеры (120…135 с): [tilt_test/Report.md](./tilt_test/Report.md),
+  [pic/tilt_compare.png](./tilt_test/pic/tilt_compare.png),
+  [pic/tilt_detect.png](./tilt_test/pic/tilt_detect.png).
 - Кадры с трекингом: [pic/track_start.png](./pic/track_start.png),
   [pic/track_mid.png](./pic/track_mid.png), [pic/track_impact.png](./pic/track_impact.png),
   [pic/track_active_impact.png](./pic/track_active_impact.png).

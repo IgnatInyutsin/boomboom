@@ -1,0 +1,257 @@
+{
+ "video": "video3.mp4",
+ "t0": 120.0,
+ "t1": 135.0,
+ "angle_deg": -7.267860745646197,
+ "angle_std_deg": 0.9256110927266173,
+ "angle_mad_deg": 0.6725742479906427,
+ "n_samples": 30,
+ "samples": [
+  {
+   "t": 120.0,
+   "angle_deg": -7.0505,
+   "y_left": 678.72,
+   "y_right": 594.62,
+   "n_cols": 78,
+   "rms_px": 49.714
+  },
+  {
+   "t": 120.5,
+   "angle_deg": -7.3712,
+   "y_left": 696.14,
+   "y_right": 608.17,
+   "n_cols": 76,
+   "rms_px": 44.718
+  },
+  {
+   "t": 121.0,
+   "angle_deg": -7.8612,
+   "y_left": 707.97,
+   "y_right": 614.08,
+   "n_cols": 77,
+   "rms_px": 47.87
+  },
+  {
+   "t": 121.5,
+   "angle_deg": -6.8122,
+   "y_left": 691.84,
+   "y_right": 610.6,
+   "n_cols": 76,
+   "rms_px": 43.867
+  },
+  {
+   "t": 122.0,
+   "angle_deg": -8.1563,
+   "y_left": 690.49,
+   "y_right": 593.03,
+   "n_cols": 76,
+   "rms_px": 51.668
+  },
+  {
+   "t": 122.5,
+   "angle_deg": -7.2899,
+   "y_left": 703.04,
+   "y_right": 616.05,
+   "n_cols": 77,
+   "rms_px": 48.248
+  },
+  {
+   "t": 123.0,
+   "angle_deg": -7.2458,
+   "y_left": 691.11,
+   "y_right": 604.66,
+   "n_cols": 78,
+   "rms_px": 48.726
+  },
+  {
+   "t": 123.5,
+   "angle_deg": -8.6861,
+   "y_left": 690.08,
+   "y_right": 586.19,
+   "n_cols": 77,
+   "rms_px": 54.923
+  },
+  {
+   "t": 124.0,
+   "angle_deg": -9.2767,
+   "y_left": 708.6,
+   "y_right": 597.53,
+   "n_cols": 76,
+   "rms_px": 52.873
+  },
+  {
+   "t": 124.5,
+   "angle_deg": -6.2194,
+   "y_left": 695.9,
+   "y_right": 621.8,
+   "n_cols": 77,
+   "rms_px": 45.177
+  },
+  {
+   "t": 125.0,
+   "angle_deg": -6.4918,
+   "y_left": 682.03,
+   "y_right": 604.65,
+   "n_cols": 77,
+   "rms_px": 44.768
+  },
+  {
+   "t": 125.5,
+   "angle_deg": -6.9987,
+   "y_left": 687.1,
+   "y_right": 603.63,
+   "n_cols": 76,
+   "rms_px": 46.753
+  },
+  {
+   "t": 126.0,
+   "angle_deg": -5.9638,
+   "y_left": 697.36,
+   "y_right": 626.33,
+   "n_cols": 78,
+   "rms_px": 48.029
+  },
+  {
+   "t": 126.5,
+   "angle_deg": -6.2723,
+   "y_left": 684.59,
+   "y_right": 609.85,
+   "n_cols": 78,
+   "rms_px": 44.681
+  },
+  {
+   "t": 127.0,
+   "angle_deg": -7.6813,
+   "y_left": 704.88,
+   "y_right": 613.16,
+   "n_cols": 76,
+   "rms_px": 47.52
+  },
+  {
+   "t": 127.5,
+   "angle_deg": -6.171,
+   "y_left": 696.4,
+   "y_right": 622.88,
+   "n_cols": 78,
+   "rms_px": 62.821
+  },
+  {
+   "t": 128.0,
+   "angle_deg": -6.9451,
+   "y_left": 711.82,
+   "y_right": 628.99,
+   "n_cols": 76,
+   "rms_px": 47.864
+  },
+  {
+   "t": 128.5,
+   "angle_deg": -7.244,
+   "y_left": 694.97,
+   "y_right": 608.54,
+   "n_cols": 78,
+   "rms_px": 48.455
+  },
+  {
+   "t": 129.0,
+   "angle_deg": -6.7247,
+   "y_left": 698.23,
+   "y_right": 618.05,
+   "n_cols": 76,
+   "rms_px": 45.656
+  },
+  {
+   "t": 129.5,
+   "angle_deg": -5.134,
+   "y_left": 689.01,
+   "y_right": 627.91,
+   "n_cols": 78,
+   "rms_px": 54.44
+  },
+  {
+   "t": 130.0,
+   "angle_deg": -7.0245,
+   "y_left": 695.11,
+   "y_right": 611.32,
+   "n_cols": 78,
+   "rms_px": 46.869
+  },
+  {
+   "t": 130.5,
+   "angle_deg": -8.1751,
+   "y_left": 706.13,
+   "y_right": 608.45,
+   "n_cols": 78,
+   "rms_px": 63.27
+  },
+  {
+   "t": 131.0,
+   "angle_deg": -6.2649,
+   "y_left": 703.67,
+   "y_right": 629.02,
+   "n_cols": 78,
+   "rms_px": 50.976
+  },
+  {
+   "t": 131.5,
+   "angle_deg": -7.5985,
+   "y_left": 696.4,
+   "y_right": 605.68,
+   "n_cols": 78,
+   "rms_px": 50.444
+  },
+  {
+   "t": 132.0,
+   "angle_deg": -7.525,
+   "y_left": 698.63,
+   "y_right": 608.81,
+   "n_cols": 78,
+   "rms_px": 51.607
+  },
+  {
+   "t": 132.5,
+   "angle_deg": -7.4783,
+   "y_left": 699.13,
+   "y_right": 609.87,
+   "n_cols": 78,
+   "rms_px": 62.813
+  },
+  {
+   "t": 133.0,
+   "angle_deg": -8.0434,
+   "y_left": 715.6,
+   "y_right": 619.51,
+   "n_cols": 74,
+   "rms_px": 49.676
+  },
+  {
+   "t": 133.5,
+   "angle_deg": -8.0197,
+   "y_left": 699.11,
+   "y_right": 603.31,
+   "n_cols": 77,
+   "rms_px": 50.849
+  },
+  {
+   "t": 134.0,
+   "angle_deg": -8.9357,
+   "y_left": 706.77,
+   "y_right": 599.85,
+   "n_cols": 77,
+   "rms_px": 53.953
+  },
+  {
+   "t": 134.5,
+   "angle_deg": -8.4673,
+   "y_left": 718.9,
+   "y_right": 617.67,
+   "n_cols": 76,
+   "rms_px": 48.061
+  }
+ ],
+ "rectified": {
+  "path": "/home/ignat/projects/boomboom/stages/movie04/video3/tilt_test/cad/rectified.mp4",
+  "frames": 440,
+  "fps": 29.350553532580822,
+  "angle_deg": -7.267860745646197
+ }
+}
