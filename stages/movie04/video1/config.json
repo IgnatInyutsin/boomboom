@@ -1,0 +1,61 @@
+{
+ "name": "video1",
+ "video": "video1.mp4",
+ "video_path": "/home/ignat/projects/boomboom/measurement/video1.mp4",
+ "width": 720,
+ "height": 1280,
+ "fps": 29.999885398203045,
+ "n_frames": 10471,
+ "duration_s": 349.0346666666667,
+ "calib": {
+  "t0": 60.0,
+  "t1": 75.0,
+  "step": 3,
+  "radius_min": 6,
+  "radius_max": 32,
+  "edge_y": [
+   600,
+   730
+  ],
+  "overrides": {
+   "table_edge_y": 615.0,
+   "table_polarity": 1,
+   "ball_x": 330,
+   "ball_r_px": 10,
+   "s_px_per_mm": 2.0,
+   "table_period_s": 1.7456,
+   "table_freq_hz": 0.5729,
+   "table_y_min": 560,
+   "table_y_max": 760
+  }
+ },
+ "validate": {
+  "t0": 0.0,
+  "t1": 15.0
+ },
+ "track": {
+  "t0": 0.0,
+  "t1": null,
+  "u_max": 180,
+  "x_tol": 60
+ },
+ "k": 16.0,
+ "select": null,
+ "series": {
+  "min_impacts": 3,
+  "period_tol": 0.1,
+  "phase_tol": 20.0,
+  "near_phase_max": 25.0
+ },
+ "samples": [
+  {
+   "name": "active",
+   "t0": 120.0,
+   "t1": 135.0
+  }
+ ],
+ "active_interval": [
+  60.0,
+  349.0
+ ]
+}

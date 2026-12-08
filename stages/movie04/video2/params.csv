@@ -1,0 +1,39 @@
+Параметр;Значение;Ед.;Источник;Примечание
+video;/home/ignat/projects/boomboom/measurement/video2.mp4;—;config.json;исходный файл
+folder;video2;—;basename;папка видео
+fps;29.191;кадр/с;calib;
+duration;297.04;с;видео;всё видео
+frames_full;8671;шт;videocap;полный прогон
+k_slow_motion;16.00;×;movie03;официальное замедление
+scale;2.200;px/мм;шарик Ø10 мм;видимый радиус
+ball_r;11;px;автокалибровка;
+table_period;1.7630;с видео;автокалибровка;
+table_freq_real;9.072;Гц;×k;требование 5…15 Гц
+table_stroke;92.75;мм;трекинг;ход дна выемки
+impacts_full;94;шт;анализ;весь файл
+e_median_full;0.531;—;удары;валидных 34
+impacts_15s;0;шт;анализ;валидационное окно
+e_median_15s;—;—;удары;валидных 0
+acc_real_15s;-6.303;м/с²;полёт;
+k_traj_15s;19.96;—;полёт;диагностика
+valid_frac_full;0.873;—;трекинг;доля кадров с шариком
+series_min_impacts;3;шт;config;порог серии
+series_full;3;шт;movie02_exp;серии через 1T
+near_miss_full;0;шт;movie02_exp;фаза 20…25°
+series_15s;0;шт;movie02_exp;валидационное окно
+validate_verdict;WARN;—;check_adequacy;окно 0…15 с
+full_verdict;FAIL;—;check_adequacy;полное видео
+active_interval;40.0…280.0;с;config.json;активная часть
+impacts_active;89;шт;анализ;активная часть
+e_median_active;0.553;—;удары;валидных 32
+k_traj_active;14.18;—;полёт;диагностика
+acc_real_active;-12.48;м/с²;полёт;
+ratio_g_active;1.27;—;полёт;1 = g
+rms_flight_active;0.66;мм;полёт;параболы свободного полёта
+table_period_active;1.863;с видео;фаза стола;по переходам
+table_freq_active;8.59;Гц;×k;
+table_stroke_active;14.6;мм;активная часть;медиана локальных ходов
+sample_impacts;7;шт;образец;120…135 с
+sample_e_median;0.177;—;образец;валидных 3
+sample_k_traj;16.12;—;образец;
+sample_acc_real;-9.67;м/с²;образец;

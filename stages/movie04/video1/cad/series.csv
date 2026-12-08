@@ -1,0 +1,3 @@
+series_id,impact_from,impact_to,n_impacts,t0_video,t1_video,period_video_s,period_real_s,freq_real_hz,ratio_mean,ratio_std,phase_mean_deg,phase_max_dev_deg,phase_std_deg
+1,45,47,3,166.909,170.1163,1.60306,0.100191,9.9809,1.00025,0.01396,13.18,3.52,2.49
+2,20,22,3,86.9603,90.5003,1.82272,0.11392,8.7781,0.97355,0.03814,103.17,7.1,5.05
