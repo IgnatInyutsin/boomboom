@@ -76,7 +76,7 @@ def edge_subpix(prof, k):
     return float(k) + float(np.clip(0.5 * (a - c) / den, -1.0, 1.0))
 
 
-def row_edge_score(img, polarity=+1):
+def row_edge_score(img, polarity=+1, x_lo=None, x_hi=None):
     """Профиль счёта горизонтальной ступени по строкам.
 
     Счёт = сила градиента * горизонтальная когерентность².
@@ -87,7 +87,10 @@ def row_edge_score(img, polarity=+1):
     if polarity < 0:
         gy = -gy
     w = img.shape[1]
-    x0, x1 = int(0.08 * w), int(0.92 * w)
+    x0 = int(0.08 * w) if x_lo is None else max(0, int(x_lo))
+    x1 = int(0.92 * w) if x_hi is None else min(w, int(x_hi))
+    if x1 - x0 < 20:
+        x0, x1 = int(0.08 * w), int(0.92 * w)
     roi = gy[:, x0:x1]
     d = roi.mean(axis=1)
     pos = np.clip(d, 0, None)

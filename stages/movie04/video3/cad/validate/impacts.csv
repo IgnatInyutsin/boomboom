@@ -1,0 +1,3 @@
+id,frame,t_video,t_real,z_table,z_ball_center,gap_peak,gap_min,flight_before_mm,flight_after_mm,v_table,v_ball_pre,v_ball_post,v_table_real,v_ball_pre_real,v_ball_post_real,e,criterion,score
+1,655.903,22.3472,1.3967,10.292,15.292,0.951,0.951,2.434,2.193,-0.69,-22.25,-29.87,-11.08,-355.99,-477.9,,gap_min,45.12
+2,792.932,27.01592,1.688495,4.391,9.391,0.186,0.186,6.12,3.233,0.89,-3.34,4.14,14.29,-53.38,66.31,0.7688,gap_min,46.41

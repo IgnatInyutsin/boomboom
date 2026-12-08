@@ -26,12 +26,17 @@ def track(video, calib, t0, t1):
     # ищется независимо в каждом кадре (перезахват после срыва).
     y_min = calib.get('table_y_min')
     y_max = calib.get('table_y_max')
-    broad = y_min is not None and y_max is not None
+    x_min = calib.get('table_x_min')
+    x_max = calib.get('table_x_max')
+    broad = (y_min is not None and y_max is not None
+             and not calib.get('table_local', False))
+    half = int(calib.get('table_half', half))
+    jump_max = float(calib.get('table_jump_max', 35.0))
     if broad:
         lo = max(0, int(y_min))
         hi = min(h, int(y_max))
     for i, t, g in video.frames(t0, t1, 1):
-        score, d, coh = row_edge_score(g, polarity)
+        score, d, coh = row_edge_score(g, polarity, x_lo=x_min, x_hi=x_max)
         if broad:
             a, b = lo, hi
         else:
@@ -42,7 +47,7 @@ def track(video, calib, t0, t1):
         y = k + (edge_subpix(d, k) - k)
         if strength < 3.0:
             y = np.nan
-        elif not broad and abs(y - prev) > 35.0:
+        elif not broad and abs(y - prev) > jump_max:
             y = np.nan
         else:
             prev = y
