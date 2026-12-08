@@ -1,5 +1,5 @@
 {
- "video": "video3.mp4",
+ "video": "rectified.mp4",
  "t0": 120.0,
  "t1": 135.0,
  "n_frames": 440,
@@ -7,55 +7,55 @@
  "s_px_per_mm": 2.0,
  "ball_r_px": 10.0,
  "table_period_s": 1.7125,
- "table_freq_hz": 0.5839,
- "table_stroke_mm": 23.696000000000026,
+ "table_freq_hz": 0.5839416058394161,
+ "table_stroke_mm": 27.998499999999922,
  "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
- "contact_u0_px": 73.697,
- "recess_offset_px": -63.697,
+ "contact_u0_px": 71.45350000000002,
+ "recess_offset_px": -61.45350000000002,
  "n_valid_ball": 440,
  "valid_frac": 1.0,
  "n_absent": 0,
- "n_interp": 11,
- "first_valid_s": 119.99774,
- "last_valid_s": 134.95487,
+ "n_interp": 1,
+ "first_valid_s": 120.03181,
+ "last_valid_s": 134.98894,
  "n_impacts": 5,
- "impact_rate_hz": 0.33428873052517416,
- "e_median": 0.59292212880898,
- "n_e_valid": 2,
+ "impact_rate_hz": 0.3342887305251738,
+ "e_median": 0.46529458549244723,
+ "n_e_valid": 3,
  "slow_motion_k": 16.0,
- "k_trajectory": 14.685385921790374,
- "acc_video_median_mm_s2": -45.4881505219304,
- "acc_video_mad": 4.333708571269273,
- "acc_real_median_mm_s2": -11644.966533614182,
+ "k_trajectory": 14.066758109314781,
+ "acc_video_median_mm_s2": -49.57708279478433,
+ "acc_video_mad": 3.6843814674822433,
+ "acc_real_median_mm_s2": -12691.733195464789,
  "n_flight_fits": 4,
  "flight_fits": [
   {
-   "acc": -46.6065,
-   "n": 19,
-   "rms": 0.281,
-   "t0": 122.723,
-   "t1": 123.337
+   "acc": -64.5335,
+   "n": 30,
+   "rms": 0.8928,
+   "t0": 120.032,
+   "t1": 121.02
   },
   {
-   "acc": -37.9391,
-   "n": 34,
-   "rms": 0.3621,
-   "t0": 123.746,
-   "t1": 124.87
-  },
-  {
-   "acc": -54.9759,
-   "n": 35,
-   "rms": 1.3715,
-   "t0": 126.539,
-   "t1": 127.698
-  },
-  {
-   "acc": -44.3698,
+   "acc": -47.9558,
    "n": 52,
-   "rms": 0.759,
-   "t0": 131.173,
-   "t1": 132.911
+   "rms": 0.8378,
+   "t0": 121.258,
+   "t1": 122.996
+  },
+  {
+   "acc": -43.8296,
+   "n": 36,
+   "rms": 0.8821,
+   "t0": 123.303,
+   "t1": 124.495
+  },
+  {
+   "acc": -51.1984,
+   "n": 55,
+   "rms": 0.6367,
+   "t0": 132.774,
+   "t1": 134.614
   }
  ],
  "ball_fit_rms_median": NaN

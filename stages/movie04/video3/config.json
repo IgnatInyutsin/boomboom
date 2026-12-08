@@ -43,6 +43,16 @@
   "x_tol": 30
  },
  "k": 16.0,
+ "tilt": {
+  "enabled": true,
+  "x_ref": 420.0,
+  "ball_x": 410,
+  "u_max": 220,
+  "u_min": 50,
+  "x_tol": 35,
+  "period_s": 1.7125,
+  "validate_u_min": 30
+ },
  "select": null,
  "series": {
   "min_impacts": 3,

@@ -55,7 +55,15 @@ class Video:
             self._cap = cv2.VideoCapture(self.path)
             self._next = 0
         if idx != self._next:
-            self._cap.set(cv2.CAP_PROP_POS_FRAMES, idx)
+            # Небольшой проход вперёд лучше пропускать последовательным
+            # grab(): seek в mp4 иногда промахивается на несколько кадров,
+            # а таблица и шарик должны читать одни и те же кадры.
+            if 0 < idx - self._next <= 4000:
+                for _ in range(idx - self._next):
+                    if not self._cap.grab():
+                        return None
+            else:
+                self._cap.set(cv2.CAP_PROP_POS_FRAMES, idx)
         ok, im = self._cap.read()
         self._next = idx + 1
         if not ok:

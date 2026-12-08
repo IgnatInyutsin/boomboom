@@ -36,10 +36,12 @@ stages/movie04/
 │   ├── series_check.py      серии через период стола (movie02_exp)
 │   ├── check_adequacy.py    PASS/WARN/FAIL + adequacy.svg
 │   ├── interval_summary.py  сводка по активной части файла
-│   ├── tilt.py              угол наклона стола и ректификация клипа
+│   ├── tilt.py              первая версия оценки угла (тест 15 с)
+│   ├── edge_line.py         кромка одной линией + пофреймовая ректификация
 │   ├── make_report.py       Report.md, README.md, params.csv
 │   ├── new_video.py         создание папки видео
-│   ├── run_video.py         прогон одного видео
+│   ├── run_video.py         прогон одного видео (без ректификации)
+│   ├── run_tilted.py        прогон с ректификацией наклона
 │   └── run_all.sh           прогон всех видео этапа
 └── <имя_видео>/
     ├── config.json  run.sh  README.md  Report.md  Interview.md  params.csv
@@ -108,8 +110,11 @@ python3 cad/new_video.py --video ../../measurement/VID_YYYYMMDD_HHMMSS.mp4
   `k_traj` 14.18, RMS полёта 0.66 мм, стол 8.6 Гц; серии 1T при пороге
   ≥3 удара: **3** (#27–#29, #33–#35, #38–#40).
 - Видео [`video3/`](./video3/README.md) — `measurement/video3.mp4`:
-  7920 кадров, 270 с; рабочий интервал 20…240 с; 27 ударов, `e` медиана
-  0.52, `k_traj` 14.62, RMS полёта 0.73 мм, стол 9.2 Гц; серии 1T при
-  пороге ≥3: **0** (только 1 интервал в допуске периода).
-  Тест наклона 120…135 с: **+5.33°**, после ректификации кромка валидна
-  100 % кадров против 45 % до; см. [`video3/tilt_test/Report.md`](./video3/tilt_test/Report.md).
+  7920 кадров, 269.84 с; рабочий интервал 20…240 с. Наклон кромки
+  **5.458°** (std 0.787°), кромка **7044/7044** кадров, 0 провалов;
+  после ректификации: **89 ударов**, `e` медиана 0.670 (40), `k_traj`
+  14.80, **1.17g**, RMS полёта 0.61 мм, стол 9.07 Гц; серии 1T при пороге
+  ≥3: **1** (#53–#55). Старый прогон без ректификации — в
+  [`video3/cad/archive/unrectified/`](./video3/cad/archive/unrectified/);
+  тест наклона 120…135 с — в
+  [`video3/tilt_test/Report.md`](./video3/tilt_test/Report.md).

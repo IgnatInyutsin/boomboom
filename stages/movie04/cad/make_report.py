@@ -44,6 +44,8 @@ def main():
     val_an = load_json(os.path.join(vcad, 'analysis.json'))
     val_ok = load_json(os.path.join(vcad, 'adequacy.json'))
     calib = load_json(os.path.join(cad, 'calib.json'))
+    tilt_path = os.path.join(cad, 'tilt.json')
+    tilt = load_json(tilt_path) if os.path.exists(tilt_path) else {}
     series = load_json(os.path.join(cad, 'series_summary.json')) if os.path.exists(
         os.path.join(cad, 'series_summary.json')) else {}
     vseries_path = os.path.join(vcad, 'series_summary.json')
@@ -67,8 +69,19 @@ def main():
         ('video', cfg.get('video_path', ''), '—', 'config.json', 'исходный файл'),
         ('folder', os.path.basename(root), '—', 'basename', 'папка видео'),
         ('fps', row(full, 'fps', 3), 'кадр/с', 'calib', ''),
-        ('duration', fmt(calib.get('duration_s'), 2), 'с', 'видео', 'всё видео'),
-        ('frames_full', row(full, 'n_frames', 0), 'шт', 'videocap', 'полный прогон'),
+        ('duration', fmt(cfg.get('duration_s', calib.get('duration_s')), 2), 'с', 'видео', 'всё видео'),
+        ('processed_interval', (f'{fmt(ai[0], 1)}…{fmt(ai[1], 1)}' if ai else '—'),
+         'с', 'config.json', 'ректифицированный клип'),
+        ('tilt_angle', fmt(tilt.get('angle_median_deg'), 3), '°', 'edge_line',
+         'медиана наклона кромки'),
+        ('tilt_std', fmt(tilt.get('angle_std_deg'), 3), '°', 'edge_line',
+         'разброс по кадрам'),
+        ('table_edge_valid', fmt(tilt.get('n_valid'), 0), 'кадров', 'edge_line',
+         'валидных кадров кромки'),
+        ('table_edge_interp', fmt(tilt.get('n_interp'), 0), 'кадров', 'edge_line',
+         'заполнено провалов'),
+        ('frames_source', fmt(cfg.get('n_frames'), 0), 'шт', 'config.json', 'исходный файл'),
+        ('frames_active', row(full, 'n_frames', 0), 'шт', 'videocap', 'активный интервал'),
         ('k_slow_motion', fmt(k, 2), '×', 'movie03', 'официальное замедление'),
         ('scale', row(full, 's_px_per_mm', 3), 'px/мм', 'шарик Ø10 мм', 'видимый радиус'),
         ('ball_r', row(full, 'ball_r_px', 0), 'px', 'автокалибровка', ''),
@@ -163,23 +176,31 @@ def main():
 Обработка `{cfg.get('video_path', '')}` конвейером [movie03](../../movie03/README.md),
 адаптированным для этапа [movie04](../README.md).
 
-- Полное видео: {fmt(calib.get('duration_s'), 2)} с, {row(full, 'n_frames', 0)} кадров,
-  {fmt(full.get('fps'), 2)} fps, k={fmt(k, 0)}.
+- Полное видео: {fmt(cfg.get('duration_s', calib.get('duration_s')), 2)} с,
+  {fmt(cfg.get('n_frames'), 0)} кадров, {fmt(cfg.get('fps'), 2)} fps, k={fmt(k, 0)}.
+- Обработано кадров: {row(full, 'n_frames', 0)}.
+- Обработано: {fmt(ai[0], 1) if ai else '—'}…{fmt(ai[1], 1) if ai else '—'} с
+  (ректифицированный клип `cad/rectified.mp4`, генерируется `run.sh`).
 - Калибровка: {fmt(calib.get('calib_t0'), 0)}…{fmt(calib.get('calib_t1'), 0)} с;
-  валидация: {fmt(calib.get('validate_t0', calib.get('t0')), 0)}…{fmt(calib.get('validate_t1', calib.get('t1')), 0)} с.
-- Первые 15 с — подготовка сцены; активная часть эксперимента — примерно
-  60…{fmt(calib.get('duration_s'), 0)} с (см. Report.md).
+  валидация: {fmt(calib.get('validate_t0', calib.get('t0')), 0)}…{fmt(calib.get('validate_t1', calib.get('t1')), 0)} с;
+  активный образец: 120…135 с.
+- Наклон кромки: **{fmt(tilt.get('angle_median_deg'), 3)}°**
+  (std {fmt(tilt.get('angle_std_deg'), 3)}°); валидных кадров кромки
+  {fmt(tilt.get('n_valid'), 0)} / {fmt(tilt.get('n_frames'), 0)}.
 - Результат: [Report.md](./Report.md), параметры: [params.csv](./params.csv),
-  воспроизведение: `./run.sh`.
+  воспроизведение: `./run.sh` (с ректификацией) или `./run_unrectified.sh`.
 
 ## Быстрый просмотр
 
+- Наклон и ректификация: [fig/tilt_track.svg](./fig/tilt_track.svg),
+  [pic/tilt_full_compare.png](./pic/tilt_full_compare.png),
+  [cad/edge_line.csv](./cad/edge_line.csv), [cad/tilt.json](./cad/tilt.json).
 - Движение: [fig/positions.svg](./fig/positions.svg)
 - Удары и e: [fig/impacts.svg](./fig/impacts.svg), [fig/e_vs_impact.svg](./fig/e_vs_impact.svg)
 - Скорости/ускорения/фаза: [fig/velocity.svg](./fig/velocity.svg),
   [fig/acceleration.svg](./fig/acceleration.svg), [fig/phase.svg](./fig/phase.svg)
 - Адекватность: [fig/adequacy_validate.svg](./fig/adequacy_validate.svg)
-  (0–15 с, подготовка) и [fig/adequacy_active.svg](./fig/adequacy_active.svg)
+  (20–35 с, подготовка) и [fig/adequacy_active.svg](./fig/adequacy_active.svg)
   (активный участок).
 - Кадры с трекингом: [pic/track_start.png](./pic/track_start.png),
   [pic/track_mid.png](./pic/track_mid.png), [pic/track_impact.png](./pic/track_impact.png),
@@ -242,8 +263,10 @@ def main():
 
 | Параметр | Значение |
 |---|---|
-| Кадров всего / fps | {row(full, 'n_frames', 0)} / {fmt(full.get('fps'), 2)} |
-| Длительность | {fmt(calib.get('duration_s'), 2)} с |
+| Кадров в исходнике / fps | {fmt(cfg.get('n_frames'), 0)} / {fmt(cfg.get('fps'), 2)} |
+| Обработано кадров | {row(full, 'n_frames', 0)} ({fmt(ai[0], 1) if ai else '—'}…{fmt(ai[1], 1) if ai else '—'} с) |
+| Длительность исходника | {fmt(cfg.get('duration_s'), 2)} с |
+| Активный интервал | {fmt(ai[0], 1) if ai else '—'}…{fmt(ai[1], 1) if ai else '—'} с |
 | Окно калибровки | {fmt(calib.get('calib_t0'), 2)}…{fmt(calib.get('calib_t1'), 2)} с |
 | Окно трекинга | {fmt(calib.get('t0'), 2)}…{fmt(calib.get('t1'), 2)} с |
 | Официальное замедление | k = {fmt(k, 0)} |
@@ -258,6 +281,26 @@ def main():
 3. Полный прогон: трек кромки и центра шарика, измерения, удары с субкадровым
    временем, скорости/ускорения, фаза.
 4. Серии ударов через один период стола — метод movie02_exp.
+
+### Наклон и ректификация
+
+Кромка стола ведётся **одной линией** по нескольким узким x-полосам
+([cad/edge_line.py](../cad/edge_line.py)); наклон оценивается по медианам
+левой и правой групп полос.  Клип повёрнут вокруг точки кромки, поэтому
+кромка стала горизонтальной, а её высота сохранена.
+
+| Параметр | Значение |
+|---|---|
+| Наклон кромки (медиана) | {fmt(tilt.get('angle_median_deg'), 3)}° |
+| Разброс / MAD | {fmt(tilt.get('angle_std_deg'), 3)}° / {fmt(tilt.get('angle_mad_deg'), 3)}° |
+| Валидных кадров кромки | {fmt(tilt.get('n_valid'), 0)} / {fmt(tilt.get('n_frames'), 0)} |
+| Заполнено провалов | {fmt(tilt.get('n_interp'), 0)} |
+| Диапазон y кромки | {fmt(tilt.get('edge_y_min'), 1)}…{fmt(tilt.get('edge_y_max'), 1)} px |
+
+Артефакты: [cad/edge_line.csv](./cad/edge_line.csv), [cad/tilt.json](./cad/tilt.json),
+[fig/tilt_track.svg](./fig/tilt_track.svg),
+[pic/tilt_full_compare.png](./pic/tilt_full_compare.png).
+Старые результаты без ректификации: [`cad/archive/unrectified/`](./cad/archive/unrectified/).
 
 ## 3. Валидационный прогон ({fmt(calib.get('validate_t0', 0), 0)}…{fmt(calib.get('validate_t1', 0), 0)} с)
 
@@ -287,7 +330,8 @@ def main():
 
 ## 4. Полный прогон
 
-Полный файл включает подготовку сцены (первые ~60 с). Ключевые числа
+Активная часть — {fmt(ai[0], 1) if ai else '—'}…{fmt(ai[1], 1) if ai else '—'} с.
+Первые 15 с активного интервала — подготовка сцены; ключевые числа
 эксперимента — в разделе активной части выше.
 
 | Параметр | Значение |

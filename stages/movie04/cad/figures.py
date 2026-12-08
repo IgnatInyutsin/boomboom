@@ -200,11 +200,22 @@ def pick_frames(calib, frames, impacts, forced=None, labels=None):
 
 def annotate(video_path, calib, frames, tag, forced=None, labels=None, impacts=None):
     chosen = pick_frames(calib, frames, impacts or [], forced, labels)
+    # читаем последовательно: seek в mp4 может промахнуться на несколько
+    # кадров, и разметка окажется не на том кадре, для которого считались
+    # координаты
+    chosen = sorted(chosen, key=lambda lr: int(lr[1]['frame']))
     cap = cv2.VideoCapture(video_path)
     outputs = []
+    cur = 0
     for label, row in chosen:
         k = int(row['frame'])
-        cap.set(cv2.CAP_PROP_POS_FRAMES, k)
+        if k < cur:
+            cap.set(cv2.CAP_PROP_POS_FRAMES, k)
+            cur = k
+        for _ in range(k - cur):
+            if not cap.grab():
+                break
+        cur = k + 1
         ok, im = cap.read()
         if not ok:
             continue

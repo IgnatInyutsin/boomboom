@@ -5,16 +5,16 @@
   20.0,
   35.0
  ],
- "video": "video3.mp4",
- "overall": "OK",
+ "video": "rectified.mp4",
+ "overall": "WARN",
  "checks": [
   {
    "name": "целостность строк",
    "status": "OK",
    "value": {
     "frame_rows": 440,
-    "measurement_impact_rows": 2,
-    "impacts_csv": 2,
+    "measurement_impact_rows": 0,
+    "impacts_csv": 0,
     "summary_n_frames": 440,
     "analysis_n_frames": 440
    },
@@ -26,19 +26,19 @@
    "status": "OK",
    "value": {
     "sorted": true,
-    "max_abs_gap_mm": 0.0
+    "max_abs_gap_mm": null
    },
    "criterion": "времена возрастают, gap=0 в строках impact",
    "note": ""
   },
   {
    "name": "непрерывность трека",
-   "status": "OK",
+   "status": "WARN",
    "value": {
     "p95_jump_px": 4.0,
-    "max_jump_px": 11.0,
+    "max_jump_px": 37.80899999999997,
     "p95_over_r": 0.4,
-    "max_over_r": 1.1
+    "max_over_r": 3.780899999999997
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -51,8 +51,8 @@
     "n_valid": 440,
     "n_absent": 0,
     "n_interp": 0,
-    "first_valid_s": 19.99962,
-    "last_valid_s": 34.95675
+    "first_valid_s": 20.03369,
+    "last_valid_s": 34.99082
    },
    "criterion": "valid_frac >= 0.3; ниже 0.05 — FAIL",
    "note": ""
@@ -111,9 +111,9 @@
    "status": "OK",
    "value": {
     "period_video_s": 1.7125,
-    "freq_video_hz": 0.5839,
-    "freq_real_hz": 9.3424,
-    "period_track_s": 1.6353599999999915
+    "freq_video_hz": 0.5839416058394161,
+    "freq_real_hz": 9.343065693430658,
+    "period_track_s": 1.6012899999999917
    },
    "criterion": "реально 5.0..15.0 Гц при k=16",
    "note": ""
@@ -122,53 +122,39 @@
    "name": "период: калибровка vs трек",
    "status": "OK",
    "value": {
-    "rel_diff": 0.04504525547445748
+    "rel_diff": 0.06494014598540628
    },
    "criterion": "расхождение <= 10 %",
    "note": ""
   },
   {
    "name": "e ударов",
-   "status": "OK",
+   "status": "N/A",
    "value": {
-    "n_impacts": 2,
-    "n_e_valid": 1,
-    "e_median": 0.7688,
-    "e_min": 0.7688,
-    "e_max": 0.7688
+    "n_impacts": 0,
+    "n_e_valid": 0,
+    "e_median": NaN,
+    "e_min": null,
+    "e_max": null
    },
    "criterion": "медиана e в [0.2, 0.9]; e — при надёжных скоростях до/после",
    "note": ""
   },
   {
    "name": "интервалы ударов",
-   "status": "OK",
-   "value": {
-    "median_s": 4.66872,
-    "min_s": 4.66872,
-    "max_s": 4.66872,
-    "rate_video_hz": 0.21419147003889716
-   },
-   "criterion": "информационно",
+   "status": "N/A",
+   "value": {},
+   "criterion": "ударов меньше двух",
    "note": ""
   },
   {
    "name": "серии через 1T",
    "status": "N/A",
    "value": {
-    "impact_count": 2
+    "impact_count": 0
    },
    "criterion": "нужно >= 3 ударов",
    "note": "серии не считаются"
-  },
-  {
-   "name": "замершие кадры",
-   "status": "OK",
-   "value": {
-    "freeze_pairs": 0
-   },
-   "criterion": "0 — OK; повторы учитываются как замирания",
-   "note": ""
   },
   {
    "name": "размеченные кадры",
@@ -177,14 +163,12 @@
     "found": [
      "track_validate_start.png",
      "track_validate_mid.png",
-     "track_validate_end.png",
-     "track_validate_impact.png"
+     "track_validate_end.png"
     ],
     "expected": [
      "track_validate_start.png",
      "track_validate_mid.png",
-     "track_validate_end.png",
-     "track_validate_impact.png"
+     "track_validate_end.png"
     ]
    },
    "criterion": "4 кадра: start/mid/end/impact",
