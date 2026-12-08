@@ -1,0 +1,34 @@
+{
+ "name": "video6",
+ "video": "video6.mp4",
+ "video_path": "/home/ignat/projects/boomboom/measurement/video6.mp4",
+ "width": 720,
+ "height": 1280,
+ "fps": 27.633246318565163,
+ "n_frames": 4583,
+ "duration_s": 165.85094444444445,
+ "calib": {
+  "t0": 0.0,
+  "t1": 35.0,
+  "step": 3,
+  "radius_min": 6,
+  "radius_max": 32,
+  "edge_y": null
+ },
+ "validate": {
+  "t0": 0.0,
+  "t1": 35.0
+ },
+ "track": {
+  "t0": 0.0,
+  "t1": 160.0
+ },
+ "k": 16.0,
+ "select": null,
+ "status": "SKIPPED",
+ "reason": "шар удерживается в трубке рукой; устойчивых свободных полётов и ударов нет",
+ "active_interval": [
+  null,
+  null
+ ]
+}
