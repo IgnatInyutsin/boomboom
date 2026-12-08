@@ -21,33 +21,35 @@ import cv2
 import numpy as np
 
 
-def fit_edge_line(gray, y0=540, y1=760, x_left=(60, 220), x_right=(500, 650),
-                  min_grad=40.0):
-    """Робастная прямая по кромке стола: y = a*x + b."""
-    g = gray.astype(np.float32)
-    gy = cv2.Sobel(g, cv2.CV_32F, 0, 1, ksize=3)
-    xs, ys = [], []
-    cols = list(range(x_left[0], x_left[1], 4)) + list(range(x_right[0], x_right[1], 4))
-    for x in cols:
-        col = gy[y0:y1, x]
-        k = int(np.argmax(np.abs(col)))
-        if abs(col[k]) >= min_grad:
-            xs.append(x)
-            ys.append(y0 + k)
-    if len(xs) < 20:
+def fit_edge_line(gray, roi=(40, 560, 680, 740), min_len=150, max_angle=20.0):
+    """Робастная линия кромки стола через HoughLinesP.
+
+    Возвращает (angle_deg, x1, y1, x2, y2, length).  Угол — наклон
+    кромки в плоскости кадра: + означает «вниз вправо».
+    """
+    x0, y0, x1r, y1r = roi
+    roi_img = gray[y0:y1r, x0:x1r]
+    edges = cv2.Canny(roi_img, 40, 120)
+    lines = cv2.HoughLinesP(edges, 1, np.pi / 1800, threshold=60,
+                            minLineLength=min_len, maxLineGap=20)
+    if lines is None:
         return None
-    xs = np.array(xs, float)
-    ys = np.array(ys, float)
-    a, b = np.polyfit(xs, ys, 1)
-    for _ in range(4):
-        res = ys - (a * xs + b)
-        mad = np.median(np.abs(res))
-        keep = np.abs(res) < max(6.0, 3.0 * mad)
-        if keep.sum() < 10:
-            break
-        a, b = np.polyfit(xs[keep], ys[keep], 1)
-        xs, ys = xs[keep], ys[keep]
-    return float(a), float(b), int(keep.sum()), float(np.median(np.abs(ys - (a * xs + b))))
+    best = None
+    for l in lines.reshape(-1, 4):
+        xa, ya, xb, yb = [int(z) for z in l]
+        dx, dy = xb - xa, yb - ya
+        if dx == 0:
+            continue
+        ang = float(np.degrees(np.arctan2(dy, dx)))
+        if abs(ang) > max_angle:
+            continue
+        ln = float(np.hypot(dx, dy))
+        if best is None or ln > best[0]:
+            best = (ln, ang, xa + x0, ya + y0, xb + x0, yb + y0)
+    if best is None:
+        return None
+    ln, ang, xa, ya, xb, yb = best
+    return ang, xa, ya, xb, yb, ln
 
 
 def estimate(video_path, t0, t1, step=0.5):
@@ -63,21 +65,24 @@ def estimate(video_path, t0, t1, step=0.5):
         g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
         fit = fit_edge_line(g)
         if fit is not None:
-            a, b, n, rms = fit
-            ang = float(np.degrees(np.arctan(a)))
+            ang, xa, ya, xb, yb, ln = fit
             angles.append(ang)
             rows.append(dict(t=round(t, 3), angle_deg=round(ang, 4),
-                             y_left=round(a * 20 + b, 2), y_right=round(a * 700 + b, 2),
-                             n_cols=n, rms_px=round(rms, 3)))
+                             length_px=round(ln, 1),
+                             x1=xa, y1=ya, x2=xb, y2=yb))
         t += step
     cap.release()
     if not angles:
         raise RuntimeError('не удалось оценить наклон: кромка не найдена')
     med = float(np.median(angles))
     mad = float(np.median(np.abs(np.array(angles) - med)))
+    # представительная линия: самая длинная среди близких к медиане
+    near = [r for r in rows if abs(r['angle_deg'] - med) <= max(1.0, 3 * mad)]
+    line = max(near, key=lambda r: r['length_px']) if near else max(rows, key=lambda r: r['length_px'])
     return dict(video=os.path.basename(video_path), t0=t0, t1=t1,
                 angle_deg=med, angle_std_deg=float(np.std(angles)),
-                angle_mad_deg=mad, n_samples=len(angles), samples=rows)
+                angle_mad_deg=mad, n_samples=len(angles),
+                line=line, samples=rows)
 
 
 def rectify(video_path, out_path, t0, t1, angle_deg):

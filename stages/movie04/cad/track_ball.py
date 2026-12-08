@@ -50,7 +50,7 @@ def raw_stats(g, cx, cy, r):
     return float(inner.mean()), float(ann.mean())
 
 
-def candidates(g, e, x0, r, topk=6, u_max=U_MAX, x_tol=14):
+def candidates(g, e, x0, r, topk=6, u_max=U_MAX, x_tol=14, u_min=0):
     h, w = g.shape
     y0 = max(0, int(e - u_max))
     y1 = min(h, int(e + 16))
@@ -119,7 +119,7 @@ def candidates(g, e, x0, r, topk=6, u_max=U_MAX, x_tol=14):
                 cand['u'] = float(u)
                 # физический предел: центр шарика не может быть ближе к
                 # кромке, чем ~радиус (ложный диск накладки отсекается)
-                if u >= 2.0 * rr and contrast >= 15.0:
+                if u >= max(2.0 * rr, u_min) and contrast >= 15.0:
                     cand['present'] = 1
         res.append(cand)
     return res
@@ -202,6 +202,8 @@ def main():
                     help='макс. высота центра над кромкой, px')
     ap.add_argument('--x-tol', type=int, default=14,
                     help='полуширина коридора поиска по x, px')
+    ap.add_argument('--u-min', type=int, default=0,
+                    help='мин. высота центра над кромкой, px')
     args = ap.parse_args()
 
     calib = json.load(open(args.calib))
@@ -225,7 +227,7 @@ def main():
             all_cands.append([])
             scores_max.append(0.0)
             continue
-        cs = candidates(g, e[i], x0, r0, u_max=args.u_max, x_tol=args.x_tol)
+        cs = candidates(g, e[i], x0, r0, u_max=args.u_max, x_tol=args.x_tol, u_min=args.u_min)
         all_cands.append(cs)
         scores_max.append(max([c['score'] for c in cs], default=0.0))
         if (i + 1) % 100 == 0:
