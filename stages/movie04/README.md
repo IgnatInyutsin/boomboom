@@ -118,3 +118,10 @@ python3 cad/new_video.py --video ../../measurement/VID_YYYYMMDD_HHMMSS.mp4
   [`video3/cad/archive/unrectified/`](./video3/cad/archive/unrectified/);
   тест наклона 120…135 с — в
   [`video3/tilt_test/Report.md`](./video3/tilt_test/Report.md).
+- Видео [`video4/`](./video4/README.md) — `measurement/video4.mp4`:
+  7688 кадров, 265.04 с; рабочий интервал **120…260 с** (первые ~120 с —
+  подготовка). Наклон кромки **2.339°**; после ректификации: **67 ударов**,
+  `e` медиана 0.847 (24), `k_traj` 12.27, **1.07g**, RMS 0.79 мм, стол
+  1.758 с (7.22 Гц); серии 1T min=3: **3**, min=4: **1**. Принято
+  `k=12.7` по свободному полёту (при k=16 было 1.70g); итог адекватности
+  полного прогона — **OK**. Снимок пайплайна: [`video4/FROZEN.md`](./video4/FROZEN.md).

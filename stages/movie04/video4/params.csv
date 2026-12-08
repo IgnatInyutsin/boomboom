@@ -1,0 +1,46 @@
+Параметр;Значение;Ед.;Источник;Примечание
+video;/home/ignat/projects/boomboom/measurement/video4.mp4;—;config.json;исходный файл
+folder;video4;—;basename;папка видео
+fps;29.007;кадр/с;calib;
+duration;265.04;с;видео;всё видео
+processed_interval;120.0…260.0;с;config.json;ректифицированный клип
+tilt_angle;2.339;°;edge_line;медиана наклона кромки
+tilt_std;0.317;°;edge_line;разброс по кадрам
+table_edge_valid;7542;кадров;edge_line;валидных кадров кромки
+table_edge_interp;0;кадров;edge_line;заполнено провалов
+frames_source;7688;шт;config.json;исходный файл
+frames_active;4061;шт;videocap;активный интервал
+k_slow_motion;12.70;×;movie03;официальное замедление
+scale;2.400;px/мм;шарик Ø10 мм;видимый радиус
+ball_r;12;px;автокалибровка;
+table_period;1.7580;с видео;config/track;принят по треку кромки
+table_freq_real;7.224;Гц;×k;требование 5…15 Гц
+table_stroke;26.57;мм;трекинг;ход дна выемки
+impacts_full;67;шт;анализ;весь файл
+e_median_full;0.847;—;удары;валидных 24
+impacts_15s;8;шт;анализ;валидационное окно
+e_median_15s;0.691;—;удары;валидных 2
+acc_real_15s;-8.954;м/с²;полёт;
+k_traj_15s;13.29;—;полёт;диагностика
+valid_frac_full;0.990;—;трекинг;доля кадров с шариком
+series_min_impacts;3;шт;config;порог серии
+series_full;3;шт;movie02_exp;серии через 1T
+series_min4;1;шт;movie02_exp;серии при пороге 4
+near_miss_full;0;шт;movie02_exp;фаза 20…25°
+series_15s;0;шт;movie02_exp;валидационное окно
+validate_verdict;WARN;—;check_adequacy;окно 120…135 с
+full_verdict;OK;—;check_adequacy;полное видео
+active_interval;120.0…260.0;с;config.json;активная часть
+impacts_active;67;шт;анализ;активная часть
+e_median_active;0.847;—;удары;валидных 24
+k_traj_active;12.27;—;полёт;диагностика
+acc_real_active;-10.50;м/с²;полёт;
+ratio_g_active;1.07;—;полёт;1 = g
+rms_flight_active;0.79;мм;полёт;параболы свободного полёта
+table_period_active;1.761;с видео;фаза стола;по переходам
+table_freq_active;7.21;Гц;×k;
+table_stroke_active;22.3;мм;активная часть;медиана локальных ходов
+sample_impacts;8;шт;образец;120…135 с
+sample_e_median;0.691;—;образец;валидных 2
+sample_k_traj;13.29;—;образец;
+sample_acc_real;-8.95;м/с²;образец;

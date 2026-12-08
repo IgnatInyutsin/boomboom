@@ -1,0 +1,1749 @@
+
+==============================================================================
+запуск 2026-12-09T01:12:22
+видео video4.mp4: /home/ignat/projects/boomboom/measurement/video4.mp4
+активный интервал 20.0…260.0 с; шаги: ['tilt']
+$ python3 edge_line.py /home/ignat/projects/boomboom/measurement/video4.mp4 --t0 0 --t1 260.0 --x-ref 420.0 --period 1.5362296919162415 --outdir /home/ignat/projects/boomboom/stages/movie04/video4/cad
+  1000 кадров, t=34.4, y=645.4, угол=2.69
+  2000 кадров, t=68.9, y=623.7, угол=nan
+  3000 кадров, t=103.4, y=622.0, угол=nan
+  4000 кадров, t=137.9, y=666.8, угол=2.08
+  5000 кадров, t=172.3, y=651.4, угол=2.37
+  6000 кадров, t=206.8, y=648.5, угол=2.54
+  7000 кадров, t=241.3, y=670.3, угол=2.23
+{
+ "video": "video4.mp4",
+ "t0": 0.0,
+ "t1": 260.0,
+ "x_ref": 420.0,
+ "angle_median_deg": 2.3387,
+ "angle_std_deg": 0.31714142131300693,
+ "angle_mad_deg": 0.21120000000000028,
+ "n_valid": 7542,
+ "n_frames": 7542,
+ "n_interp": 0,
+ "edge_y_min": 617.022,
+ "edge_y_max": 732.301,
+ "rectified": {
+  "path": "/home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4",
+  "frames": 7542,
+  "fps": 29.006733190876478,
+  "x_ref": 420.0,
+  "t0": 0.0,
+  "t1": 260.0
+ }
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/edge_line.csv
+[ok]
+готово: /home/ignat/projects/boomboom/stages/movie04/video4
+
+==============================================================================
+запуск 2026-12-09T01:17:15
+видео video4.mp4: /home/ignat/projects/boomboom/measurement/video4.mp4
+активный интервал 20.0…260.0 с; шаги: ['full', 'validate', 'active', 'reports']
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --u-max 260 --u-min 30 --x-tol 25
+  кадр 100/6961
+  кадр 200/6961
+  кадр 300/6961
+  кадр 400/6961
+  кадр 500/6961
+  кадр 600/6961
+  кадр 700/6961
+  кадр 800/6961
+  кадр 900/6961
+  кадр 1000/6961
+  кадр 1100/6961
+  кадр 1200/6961
+  кадр 1300/6961
+  кадр 1400/6961
+  кадр 1500/6961
+  кадр 1600/6961
+  кадр 1700/6961
+  кадр 1800/6961
+  кадр 1900/6961
+  кадр 2000/6961
+  кадр 2100/6961
+  кадр 2200/6961
+  кадр 2300/6961
+  кадр 2400/6961
+  кадр 2500/6961
+  кадр 2600/6961
+  кадр 2700/6961
+  кадр 2800/6961
+  кадр 2900/6961
+  кадр 3000/6961
+  кадр 3100/6961
+  кадр 3200/6961
+  кадр 3300/6961
+  кадр 3400/6961
+  кадр 3500/6961
+  кадр 3600/6961
+  кадр 3700/6961
+  кадр 3800/6961
+  кадр 3900/6961
+  кадр 4000/6961
+  кадр 4100/6961
+  кадр 4200/6961
+  кадр 4300/6961
+  кадр 4400/6961
+  кадр 4500/6961
+  кадр 4600/6961
+  кадр 4700/6961
+  кадр 4800/6961
+  кадр 4900/6961
+  кадр 5000/6961
+  кадр 5100/6961
+  кадр 5200/6961
+  кадр 5300/6961
+  кадр 5400/6961
+  кадр 5500/6961
+  кадр 5600/6961
+  кадр 5700/6961
+  кадр 5800/6961
+  кадр 5900/6961
+  кадр 6000/6961
+  кадр 6100/6961
+  кадр 6200/6961
+  кадр 6300/6961
+  кадр 6400/6961
+  кадр 6500/6961
+  кадр 6600/6961
+  кадр 6700/6961
+  кадр 6800/6961
+  кадр 6900/6961
+порог отклика: 16.2 (p70=46.2)
+DP-траектория: высота над кромкой 0..258 px, медиана 96 px
+  привязка 100/6961
+  привязка 200/6961
+  привязка 300/6961
+  привязка 400/6961
+  привязка 500/6961
+  привязка 600/6961
+  привязка 700/6961
+  привязка 800/6961
+  привязка 900/6961
+  привязка 1000/6961
+  привязка 1100/6961
+  привязка 1200/6961
+  привязка 1300/6961
+  привязка 1400/6961
+  привязка 1500/6961
+  привязка 1600/6961
+  привязка 1700/6961
+  привязка 1800/6961
+  привязка 1900/6961
+  привязка 2000/6961
+  привязка 2100/6961
+  привязка 2200/6961
+  привязка 2300/6961
+  привязка 2400/6961
+  привязка 2500/6961
+  привязка 2600/6961
+  привязка 2700/6961
+  привязка 2800/6961
+  привязка 2900/6961
+  привязка 3000/6961
+  привязка 3100/6961
+  привязка 3200/6961
+  привязка 3300/6961
+  привязка 3400/6961
+  привязка 3500/6961
+  привязка 3600/6961
+  привязка 3700/6961
+  привязка 3800/6961
+  привязка 3900/6961
+  привязка 4000/6961
+  привязка 4100/6961
+  привязка 4200/6961
+  привязка 4300/6961
+  привязка 4400/6961
+  привязка 4500/6961
+  привязка 4600/6961
+  привязка 4700/6961
+  привязка 4800/6961
+  привязка 4900/6961
+  привязка 5000/6961
+  привязка 5100/6961
+  привязка 5200/6961
+  привязка 5300/6961
+  привязка 5400/6961
+  привязка 5500/6961
+  привязка 5600/6961
+  привязка 5700/6961
+  привязка 5800/6961
+  привязка 5900/6961
+  привязка 6000/6961
+  привязка 6100/6961
+  привязка 6200/6961
+  привязка 6300/6961
+  привязка 6400/6961
+  привязка 6500/6961
+  привязка 6600/6961
+  привязка 6700/6961
+  привязка 6800/6961
+  привязка 6900/6961
+шарик подтверждён: кадры 0..6959 (239.94 с из 239.98)
+кадров 6961, видимых 6961, интерполировано 491, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --k 16.0
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/build_measurements.py:442: RuntimeWarning: All-NaN slice encountered
+  e_median=float(np.nanmedian([im['e'] for im in impacts])) if impacts else float('nan'),
+контакт: u0=98.69 px (медиана 416 минимумов), дно выемки = кромка + -86.69 px
+ударов (минимум зазора + полёт >=2 мм до/после): 5
+свободный полёт: участков 30, a_video=-5.071 мм/с², MAD 3.857, k_traj=43.98; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 20.0,
+ "t1": 260.0,
+ "n_frames": 6961,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 47.4796,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 98.6885,
+ "recess_offset_px": -86.6885,
+ "n_valid_ball": 6953,
+ "valid_frac": 0.9989,
+ "n_absent": 0,
+ "n_interp": 491,
+ "first_valid_s": 20.0298,
+ "last_valid_s": 259.9741,
+ "n_impacts": 5,
+ "impact_rate_hz": 0.0208,
+ "e_median": NaN,
+ "n_e_valid": 0,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 43.9831,
+ "acc_video_median_mm_s2": -5.0711,
+ "acc_video_mad": 3.8568,
+ "acc_real_median_mm_s2": -1298.19,
+ "n_flight_fits": 30,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 6961,
+ "valid_frac": 0.9988507398362304,
+ "valid_frames": 6953,
+ "sources": {
+  "interp": 491,
+  "visible": 6470
+ },
+ "table_edge_std_px": 26.52333309578439,
+ "table_edge_range_px": 113.95100000000002,
+ "table_period_track_s": 1.6890300000002938,
+ "ball_y_range_px": 305.793,
+ "ball_y_range_mm": 127.41375000000001,
+ "gap_max_mm": 83.437,
+ "gap_median_mm": 0.0,
+ "max_jump_px": 143.0,
+ "jump_p95_px": 10.703500000000025,
+ "n_impacts": 5,
+ "impact_interval_median_s": 14.590884999999993,
+ "impact_rate_hz": 0.0685359387041979,
+ "e_median": NaN,
+ "e_min": NaN,
+ "e_max": NaN,
+ "n_e_valid": 0,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -5.071054510037465,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 30,
+ "flight_acc_min": -94.5165,
+ "flight_acc_max": -0.0,
+ "flight_rms_median": 0.5941000000000001,
+ "flight_rel_err_median": 0.7605626211280798,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -8.44,
+ "table_v_max": 6.26,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures.py:157: RuntimeWarning: All-NaN slice encountered
+  ax.set_ylim(-0.1, max(1.35, (np.nanmax(ee) + 0.1) if len(ee) else 1.0))
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures_extra.py:175: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(ee)
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures_extra.py:183: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend(loc='upper right', fontsize=8)
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 5; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4
+ИТОГ: FAIL
+  [OK] целостность строк: {'frame_rows': 6961, 'measurement_impact_rows': 5, 'impacts_csv': 5, 'summary_n_frames': 6961, 'analysis_n_frames': 6961}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [FAIL] непрерывность трека: {'p95_jump_px': 10.703500000000025, 'max_jump_px': 143.0, 'p95_over_r': 0.8919583333333354, 'max_over_r': 11.916666666666666}
+  [OK] покрытие шарика: {'valid_frac': 0.9988507398362304, 'n_valid': 6953, 'n_absent': 0, 'n_interp': 491, 'first_valid_s': 20.02983, 'last_valid_s': 259.97412}
+  [OK] параболичность полёта: {'n_flights': 30, 'rms_median_mm': 0.5941000000000001, 'acc_range': [-94.5165, -0.0]}
+  [FAIL] ускорение полёта vs g: {'acc_video_mm_s2': -5.071054510037465, 'acc_real_mm_s2': -1298.189954569591, 'ratio_to_g': 0.13233332870230285, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 43.98305223400734, 'ratio': 2.7489407646254587}
+  [FAIL] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 0.3175999888855268, 'ratio': 7.5566753274196}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.6890300000002938}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342054724}
+  [WARN] e ударов: {'n_impacts': 5, 'n_e_valid': 0, 'e_median': nan, 'e_min': None, 'e_max': None}
+  [OK] интервалы ударов: {'median_s': 14.590884999999993, 'min_s': 0.5072499999999991, 'max_s': 175.83179, 'rate_video_hz': 0.0685359387041979}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 0, 'impact_count': 5}
+  [OK] размеченные кадры: {'found': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png'], 'expected': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy.svg
+[ok]
+$ python3 interval_summary.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --t0 20.0 --t1 260.0 --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_20_260.json
+{
+ "interval": [
+  20.0,
+  260.0
+ ],
+ "video": "rectified.mp4",
+ "n_frames": 6961,
+ "fps": 29.006733190876478,
+ "valid_frac": 0.9988507398362304,
+ "n_absent": 0,
+ "n_interp": 491,
+ "first_valid_s": 20.02983,
+ "last_valid_s": 259.97412,
+ "jump_p95_px": 10.703500000000025,
+ "jump_max_px": 143.0,
+ "n_impacts": 5,
+ "impact_rate_video_hz": 0.020838170393635953,
+ "n_e_valid": 0,
+ "e_median": null,
+ "e_min": null,
+ "e_max": null,
+ "n_flight_fits": 30,
+ "flight_rms_median_mm": 0.5941000000000001,
+ "acc_video_median_mm_s2": -5.07105,
+ "acc_real_m_s2": -1.2981888,
+ "ratio_to_g": 0.1323332110091743,
+ "k_traj": 43.98307179259671,
+ "table_period_video_s": 1.7258695158503912,
+ "table_freq_real_hz": 9.270689268832868,
+ "table_stroke_median_mm": 21.856,
+ "table_stroke_max_mm": 46.171,
+ "ball_y_range_px": 305.793
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_20_260.json
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag min4 --slow-motion 16.0 --min-impacts 4 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 5; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_min4.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_min4.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --u-max 260 --u-min 20 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 12.5 (p70=35.7)
+DP-траектория: высота над кромкой 93..244 px, медиана 177 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..434 (15.00 с из 15.00)
+кадров 435, видимых 435, интерполировано 20, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --k 16.0
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/build_measurements.py:442: RuntimeWarning: All-NaN slice encountered
+  e_median=float(np.nanmedian([im['e'] for im in impacts])) if impacts else float('nan'),
+контакт: u0=177.41 px (медиана 30 минимумов), дно выемки = кромка + -165.41 px
+ударов (минимум зазора + полёт >=2 мм до/после): 1
+свободный полёт: участков 0, a_video=nan мм/с², MAD nan, k_traj=nan; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 20.0,
+ "t1": 35.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 47.1142,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 177.4075,
+ "recess_offset_px": -165.4075,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 20,
+ "first_valid_s": 20.0298,
+ "last_valid_s": 34.9919,
+ "n_impacts": 1,
+ "impact_rate_hz": 0.0668,
+ "e_median": NaN,
+ "n_e_valid": 0,
+ "slow_motion_k": 16.0,
+ "k_trajectory": null,
+ "acc_video_median_mm_s2": NaN,
+ "acc_video_mad": NaN,
+ "acc_real_median_mm_s2": null,
+ "n_flight_fits": 0,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:102: RuntimeWarning: All-NaN slice encountered
+  impact_interval_median_s=float(np.nanmedian(dti)) if len(dti) else float('nan'),
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:103: RuntimeWarning: All-NaN slice encountered
+  impact_rate_hz=float(1.0 / np.nanmedian(dti)) if len(dti) and np.isfinite(np.nanmedian(dti)) else float('nan'),
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:112: RuntimeWarning: All-NaN slice encountered
+  flight_acc_min=float(np.nanmin(accs)) if len(accs) else None,
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:113: RuntimeWarning: All-NaN slice encountered
+  flight_acc_max=float(np.nanmax(accs)) if len(accs) else None,
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:114: RuntimeWarning: All-NaN slice encountered
+  flight_rms_median=float(np.nanmedian(rmss)) if len(rmss) else None,
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/analyze.py:115: RuntimeWarning: All-NaN slice encountered
+  flight_rel_err_median=float(np.nanmedian(rel_err)) if len(rel_err) else None,
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 20,
+  "visible": 415
+ },
+ "table_edge_std_px": 39.25640392842492,
+ "table_edge_range_px": 113.07400000000007,
+ "table_period_track_s": 0.3791700000000269,
+ "ball_y_range_px": 249.0,
+ "ball_y_range_mm": 103.75,
+ "gap_max_mm": 38.244,
+ "gap_median_mm": 0.0,
+ "max_jump_px": 143.0,
+ "jump_p95_px": 19.550699999999924,
+ "n_impacts": 1,
+ "impact_interval_median_s": NaN,
+ "impact_rate_hz": NaN,
+ "e_median": NaN,
+ "e_min": NaN,
+ "e_max": NaN,
+ "n_e_valid": 0,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": null,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 0,
+ "flight_acc_min": NaN,
+ "flight_acc_max": NaN,
+ "flight_rms_median": NaN,
+ "flight_rel_err_median": NaN,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -8.16,
+ "table_v_max": 6.05,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures.py:157: RuntimeWarning: All-NaN slice encountered
+  ax.set_ylim(-0.1, max(1.35, (np.nanmax(ee) + 0.1) if len(ee) else 1.0))
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures_extra.py:175: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(ee)
+/home/ignat/projects/boomboom/stages/movie04/video4/pipeline/figures_extra.py:183: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend(loc='upper right', fontsize=8)
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 1; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_validate.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_validate.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix validate
+ИТОГ: FAIL
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 1, 'impacts_csv': 1, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [FAIL] непрерывность трека: {'p95_jump_px': 19.550699999999924, 'max_jump_px': 143.0, 'p95_over_r': 1.6292249999999937, 'max_over_r': 11.916666666666666}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 20, 'first_valid_s': 20.02983, 'last_valid_s': 34.99188}
+  [N/A] параболичность полёта: {'n_flights': 0, 'rms_median_mm': nan, 'acc_range': [None, None]}
+  [N/A] ускорение полёта vs g: {'acc_video_mm_s2': nan, 'acc_real_mm_s2': nan, 'ratio_to_g': nan, 'k': 16.0}
+  [N/A] k_traj vs k: {'k': 16.0, 'k_traj': None, 'ratio': nan}
+  [N/A] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': None, 'ratio': nan}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 0.3791700000000269}
+  [WARN] период: калибровка vs трек: {'rel_diff': 0.7531814402525556}
+  [WARN] e ударов: {'n_impacts': 1, 'n_e_valid': 0, 'e_median': nan, 'e_min': None, 'e_max': None}
+  [N/A] интервалы ударов: {}
+  [N/A] серии через 1T: {'impact_count': 1}
+  [OK] размеченные кадры: {'found': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png'], 'expected': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_validate.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --u-max 260 --u-min 30 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 15.7 (p70=44.7)
+DP-траектория: высота над кромкой 19..258 px, медиана 60 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..433 (14.96 с из 15.00)
+кадров 435, видимых 435, интерполировано 46, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --k 16.0
+контакт: u0=51.28 px (медиана 25 минимумов), дно выемки = кромка + -39.28 px
+ударов (минимум зазора + полёт >=2 мм до/после): 4
+свободный полёт: участков 5, a_video=-37.259 мм/с², MAD 25.644, k_traj=16.23; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 135.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 23.5513,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 51.277,
+ "recess_offset_px": -39.277,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 46,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 134.9687,
+ "n_impacts": 4,
+ "impact_rate_hz": 0.2673,
+ "e_median": 0.6679,
+ "n_e_valid": 3,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 16.2263,
+ "acc_video_median_mm_s2": -37.2587,
+ "acc_video_mad": 25.644,
+ "acc_real_median_mm_s2": -9538.2308,
+ "n_flight_fits": 5,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 46,
+  "visible": 389
+ },
+ "table_edge_std_px": 19.671893636258947,
+ "table_edge_range_px": 56.523000000000025,
+ "table_period_track_s": 1.689030000000642,
+ "ball_y_range_px": 207.212,
+ "ball_y_range_mm": 86.33833333333334,
+ "gap_max_mm": 80.951,
+ "gap_median_mm": 3.64,
+ "max_jump_px": 55.09500000000003,
+ "jump_p95_px": 6.9694499999999815,
+ "n_impacts": 4,
+ "impact_interval_median_s": 1.309899999999999,
+ "impact_rate_hz": 0.7634170547370034,
+ "e_median": 0.6679,
+ "e_min": 0.0985,
+ "e_max": 0.881,
+ "n_e_valid": 3,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -37.25871405880396,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 5,
+ "flight_acc_min": -66.8554,
+ "flight_acc_max": -2.5548,
+ "flight_rms_median": 0.4348,
+ "flight_rel_err_median": 0.6882681431442629,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -3.21,
+ "table_v_max": 1.86,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 4; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_active.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_active.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix active
+ИТОГ: WARN
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 4, 'impacts_csv': 4, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [WARN] непрерывность трека: {'p95_jump_px': 6.9694499999999815, 'max_jump_px': 55.09500000000003, 'p95_over_r': 0.5807874999999985, 'max_over_r': 4.591250000000002}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 46, 'first_valid_s': 120.00662, 'last_valid_s': 134.96866}
+  [OK] параболичность полёта: {'n_flights': 5, 'rms_median_mm': 0.4348, 'acc_range': [-66.8554, -2.5548]}
+  [OK] ускорение полёта vs g: {'acc_video_mm_s2': -37.25871405880396, 'acc_real_mm_s2': -9538.230799053814, 'ratio_to_g': 0.972296717538615, 'k': 16.0}
+  [OK] k_traj vs k: {'k': 16.0, 'k_traj': 16.226340041151722, 'ratio': 1.0141462525719827}
+  [OK] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 2.3335121220926758, 'ratio': 1.0284926216057957}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.689030000000642}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342077388}
+  [OK] e ударов: {'n_impacts': 4, 'n_e_valid': 3, 'e_median': 0.6679, 'e_min': 0.0985, 'e_max': 0.881}
+  [OK] интервалы ударов: {'median_s': 1.309899999999999, 'min_s': 0.5478899999999953, 'max_s': 2.8788800000000094, 'rate_video_hz': 0.7634170547370034}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 0, 'impact_count': 4}
+  [OK] размеченные кадры: {'found': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png'], 'expected': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_active.svg
+[ok]
+$ python3 make_report.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --force
+записано /home/ignat/projects/boomboom/stages/movie04/video4/params.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/README.md
+записано /home/ignat/projects/boomboom/stages/movie04/video4/Report.md
+[ok]
+готово: /home/ignat/projects/boomboom/stages/movie04/video4
+
+==============================================================================
+запуск 2026-12-09T01:23:08
+видео video4.mp4: /home/ignat/projects/boomboom/measurement/video4.mp4
+активный интервал 120.0…260.0 с; шаги: ['full', 'validate', 'active', 'reports']
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --u-max 180 --u-min 25 --x-tol 25
+  кадр 100/4061
+  кадр 200/4061
+  кадр 300/4061
+  кадр 400/4061
+  кадр 500/4061
+  кадр 600/4061
+  кадр 700/4061
+  кадр 800/4061
+  кадр 900/4061
+  кадр 1000/4061
+  кадр 1100/4061
+  кадр 1200/4061
+  кадр 1300/4061
+  кадр 1400/4061
+  кадр 1500/4061
+  кадр 1600/4061
+  кадр 1700/4061
+  кадр 1800/4061
+  кадр 1900/4061
+  кадр 2000/4061
+  кадр 2100/4061
+  кадр 2200/4061
+  кадр 2300/4061
+  кадр 2400/4061
+  кадр 2500/4061
+  кадр 2600/4061
+  кадр 2700/4061
+  кадр 2800/4061
+  кадр 2900/4061
+  кадр 3000/4061
+  кадр 3100/4061
+  кадр 3200/4061
+  кадр 3300/4061
+  кадр 3400/4061
+  кадр 3500/4061
+  кадр 3600/4061
+  кадр 3700/4061
+  кадр 3800/4061
+  кадр 3900/4061
+  кадр 4000/4061
+порог отклика: 17.7 (p70=50.5)
+DP-траектория: высота над кромкой 1..169 px, медиана 54 px
+  привязка 100/4061
+  привязка 200/4061
+  привязка 300/4061
+  привязка 400/4061
+  привязка 500/4061
+  привязка 600/4061
+  привязка 700/4061
+  привязка 800/4061
+  привязка 900/4061
+  привязка 1000/4061
+  привязка 1100/4061
+  привязка 1200/4061
+  привязка 1300/4061
+  привязка 1400/4061
+  привязка 1500/4061
+  привязка 1600/4061
+  привязка 1700/4061
+  привязка 1800/4061
+  привязка 1900/4061
+  привязка 2000/4061
+  привязка 2100/4061
+  привязка 2200/4061
+  привязка 2300/4061
+  привязка 2400/4061
+  привязка 2500/4061
+  привязка 2600/4061
+  привязка 2700/4061
+  привязка 2800/4061
+  привязка 2900/4061
+  привязка 3000/4061
+  привязка 3100/4061
+  привязка 3200/4061
+  привязка 3300/4061
+  привязка 3400/4061
+  привязка 3500/4061
+  привязка 3600/4061
+  привязка 3700/4061
+  привязка 3800/4061
+  привязка 3900/4061
+  привязка 4000/4061
+шарик подтверждён: кадры 0..4060 (140.00 с из 140.00)
+кадров 4061, видимых 4019, интерполировано 98, отсутствует 42
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --k 16.0
+контакт: u0=40.76 px (медиана 222 минимумов), дно выемки = кромка + -28.76 px
+ударов (минимум зазора + полёт >=2 мм до/после): 63
+свободный полёт: участков 57, a_video=-65.919 мм/с², MAD 12.103, k_traj=12.20; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 260.0,
+ "n_frames": 4061,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 26.5696,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 40.7595,
+ "recess_offset_px": -28.7595,
+ "n_valid_ball": 4019,
+ "valid_frac": 0.9897,
+ "n_absent": 42,
+ "n_interp": 98,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 259.9741,
+ "n_impacts": 63,
+ "impact_rate_hz": 0.4501,
+ "e_median": 0.847,
+ "n_e_valid": 24,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 12.1991,
+ "acc_video_median_mm_s2": -65.9195,
+ "acc_video_mad": 12.1028,
+ "acc_real_median_mm_s2": -16875.3807,
+ "n_flight_fits": 57,
+ "ball_fit_rms_median": 0.8953
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 4061,
+ "valid_frac": 0.9896577197734548,
+ "valid_frames": 4019,
+ "sources": {
+  "absent": 42,
+  "interp": 98,
+  "visible": 3921
+ },
+ "table_edge_std_px": 20.93039501066792,
+ "table_edge_range_px": 63.76699999999994,
+ "table_period_track_s": 1.7579699999999434,
+ "ball_y_range_px": 170.0,
+ "ball_y_range_mm": 70.83333333333334,
+ "gap_max_mm": 53.486,
+ "gap_median_mm": 5.536,
+ "max_jump_px": 40.18799999999999,
+ "jump_p95_px": 8.905000000000017,
+ "n_impacts": 63,
+ "impact_interval_median_s": 1.7816650000000038,
+ "impact_rate_hz": 0.5612727420699165,
+ "e_median": 0.847,
+ "e_min": 0.1035,
+ "e_max": 1.2644,
+ "n_e_valid": 24,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -65.91945596113332,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 57,
+ "flight_acc_min": -127.8134,
+ "flight_acc_max": -16.8189,
+ "flight_rms_median": 0.8039,
+ "flight_rel_err_median": 0.18360048429408488,
+ "ball_v_min": -53.75,
+ "ball_v_max": 46.1,
+ "table_v_min": -3.37,
+ "table_v_max": 3.22,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 63; интервалов в допуске 19; окон-кандидатов 4; выбрано серий 3; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4
+ИТОГ: FAIL
+  [OK] целостность строк: {'frame_rows': 4061, 'measurement_impact_rows': 63, 'impacts_csv': 63, 'summary_n_frames': 4061, 'analysis_n_frames': 4061}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 8.905000000000017, 'max_jump_px': 40.18799999999999, 'p95_over_r': 0.7420833333333348, 'max_over_r': 3.348999999999999}
+  [OK] покрытие шарика: {'valid_frac': 0.9896577197734548, 'n_valid': 4019, 'n_absent': 42, 'n_interp': 98, 'first_valid_s': 120.00662, 'last_valid_s': 259.97412}
+  [OK] параболичность полёта: {'n_flights': 57, 'rms_median_mm': 0.8039, 'acc_range': [-127.8134, -16.8189]}
+  [FAIL] ускорение полёта vs g: {'acc_video_mm_s2': -65.91945596113332, 'acc_real_mm_s2': -16875.38072605013, 'ratio_to_g': 1.7202222962334486, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 12.199097334232068, 'ratio': 0.7624435833895042}
+  [FAIL] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 4.128533510960277, 'ratio': 0.581320217851828}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.7579699999999434}
+  [WARN] период: калибровка vs трек: {'rel_diff': 0.14434059519257858}
+  [OK] e ударов: {'n_impacts': 63, 'n_e_valid': 24, 'e_median': 0.847, 'e_min': 0.1035, 'e_max': 1.2644}
+  [OK] интервалы ударов: {'median_s': 1.7816650000000038, 'min_s': 0.37646999999998343, 'max_s': 14.213619999999992, 'rate_video_hz': 0.5612727420699165}
+  [OK] серии через 1T: {'selected_series': 3, 'near_miss': 0, 'valid_intervals': 19, 'impact_count': 63}
+  [OK] размеченные кадры: {'found': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png'], 'expected': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy.svg
+[ok]
+$ python3 interval_summary.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --t0 120.0 --t1 260.0 --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_120_260.json
+{
+ "interval": [
+  120.0,
+  260.0
+ ],
+ "video": "rectified.mp4",
+ "n_frames": 4061,
+ "fps": 29.006733190876478,
+ "valid_frac": 0.9896577197734548,
+ "n_absent": 42,
+ "n_interp": 98,
+ "first_valid_s": 120.00662,
+ "last_valid_s": 259.97412,
+ "jump_p95_px": 8.905000000000017,
+ "jump_max_px": 40.18799999999999,
+ "n_impacts": 63,
+ "impact_rate_video_hz": 0.4501044885419829,
+ "n_e_valid": 24,
+ "e_median": 0.847,
+ "e_min": 0.1035,
+ "e_max": 1.2644,
+ "n_flight_fits": 57,
+ "flight_rms_median_mm": 0.8039,
+ "acc_video_median_mm_s2": -65.9195,
+ "acc_real_m_s2": -16.875392,
+ "ratio_to_g": 1.7202234454638123,
+ "k_traj": 12.199093259303474,
+ "table_period_video_s": 1.761482360113746,
+ "table_freq_real_hz": 9.083258715668782,
+ "table_stroke_median_mm": 22.258499999999998,
+ "table_stroke_max_mm": 25.872,
+ "ball_y_range_px": 170.0
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_120_260.json
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag min4 --slow-motion 16.0 --min-impacts 4 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 63; интервалов в допуске 19; окон-кандидатов 1; выбрано серий 1; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_min4.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_min4.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --u-max 180 --u-min 25 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 15.7 (p70=44.7)
+DP-траектория: высота над кромкой 24..121 px, медиана 50 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..434 (15.00 с из 15.00)
+кадров 435, видимых 435, интерполировано 3, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --k 16.0
+контакт: u0=33.19 px (медиана 23 минимумов), дно выемки = кромка + -21.19 px
+ударов (минимум зазора + полёт >=2 мм до/после): 5
+свободный полёт: участков 7, a_video=-55.518 мм/с², MAD 4.875, k_traj=13.29; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 135.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 23.5513,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 33.189,
+ "recess_offset_px": -21.189,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 3,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 134.9687,
+ "n_impacts": 5,
+ "impact_rate_hz": 0.3342,
+ "e_median": 1.2184,
+ "n_e_valid": 1,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 13.2929,
+ "acc_video_median_mm_s2": -55.5177,
+ "acc_video_mad": 4.8754,
+ "acc_real_median_mm_s2": -14212.5391,
+ "n_flight_fits": 7,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 3,
+  "visible": 432
+ },
+ "table_edge_std_px": 19.671893636258947,
+ "table_edge_range_px": 56.523000000000025,
+ "table_period_track_s": 1.689030000000642,
+ "ball_y_range_px": 70.21199999999999,
+ "ball_y_range_mm": 29.254999999999995,
+ "gap_max_mm": 34.129,
+ "gap_median_mm": 6.638,
+ "max_jump_px": 20.0,
+ "jump_p95_px": 6.951900000000027,
+ "n_impacts": 5,
+ "impact_interval_median_s": 2.0901899999999998,
+ "impact_rate_hz": 0.47842540630277636,
+ "e_median": 1.2184,
+ "e_min": 1.2184,
+ "e_max": 1.2184,
+ "n_e_valid": 1,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -55.517730770054236,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 7,
+ "flight_acc_min": -67.3381,
+ "flight_acc_max": -29.7856,
+ "flight_rms_median": 0.6053,
+ "flight_rel_err_median": 0.08781643562015852,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -3.21,
+ "table_v_max": 1.86,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 5; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_validate.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_validate.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix validate
+ИТОГ: WARN
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 5, 'impacts_csv': 5, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 6.951900000000027, 'max_jump_px': 20.0, 'p95_over_r': 0.5793250000000022, 'max_over_r': 1.6666666666666667}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 3, 'first_valid_s': 120.00662, 'last_valid_s': 134.96866}
+  [OK] параболичность полёта: {'n_flights': 7, 'rms_median_mm': 0.6053, 'acc_range': [-67.3381, -29.7856]}
+  [WARN] ускорение полёта vs g: {'acc_video_mm_s2': -55.517730770054236, 'acc_real_mm_s2': -14212.539077133884, 'ratio_to_g': 1.4487807418077354, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 13.292866723205886, 'ratio': 0.8308041702003679}
+  [WARN] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 3.4770737803385647, 'ratio': 0.6902355692223219}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.689030000000642}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342077388}
+  [WARN] e ударов: {'n_impacts': 5, 'n_e_valid': 1, 'e_median': 1.2184, 'e_min': 1.2184, 'e_max': 1.2184}
+  [OK] интервалы ударов: {'median_s': 2.0901899999999998, 'min_s': 0.9057099999999991, 'max_s': 5.145360000000011, 'rate_video_hz': 0.47842540630277636}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 0, 'impact_count': 5}
+  [OK] размеченные кадры: {'found': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png'], 'expected': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_validate.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --u-max 180 --u-min 25 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 15.9 (p70=45.5)
+DP-траектория: высота над кромкой 23..171 px, медиана 65 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..434 (15.00 с из 15.00)
+кадров 435, видимых 435, интерполировано 18, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --k 16.0
+контакт: u0=50.39 px (медиана 24 минимумов), дно выемки = кромка + -38.39 px
+ударов (минимум зазора + полёт >=2 мм до/после): 5
+свободный полёт: участков 7, a_video=-67.262 мм/с², MAD 14.491, k_traj=12.08; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 180.0,
+ "t1": 195.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 24.9108,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 50.386,
+ "recess_offset_px": -38.386,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 18,
+ "first_valid_s": 180.0272,
+ "last_valid_s": 194.9892,
+ "n_impacts": 5,
+ "impact_rate_hz": 0.3342,
+ "e_median": 1.1902,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 12.0767,
+ "acc_video_median_mm_s2": -67.262,
+ "acc_video_mad": 14.491,
+ "acc_real_median_mm_s2": -17219.0794,
+ "n_flight_fits": 7,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 18,
+  "visible": 417
+ },
+ "table_edge_std_px": 21.39867454870265,
+ "table_edge_range_px": 59.785999999999945,
+ "table_period_track_s": 1.6890300000013383,
+ "ball_y_range_px": 169.92899999999997,
+ "ball_y_range_mm": 70.80375,
+ "gap_max_mm": 47.487,
+ "gap_median_mm": 6.033,
+ "max_jump_px": 21.620000000000005,
+ "jump_p95_px": 10.314899999999954,
+ "n_impacts": 5,
+ "impact_interval_median_s": 2.123649999999998,
+ "impact_rate_hz": 0.47088738728133217,
+ "e_median": 1.1902,
+ "e_min": 1.1004,
+ "e_max": 1.28,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -67.26202875153429,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 7,
+ "flight_acc_min": -129.8118,
+ "flight_acc_max": -30.8276,
+ "flight_rms_median": 0.9682,
+ "flight_rel_err_median": 0.21544207805559484,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -3.21,
+ "table_v_max": 3.22,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 5; интервалов в допуске 1; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_active.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_active.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix active
+ИТОГ: FAIL
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 5, 'impacts_csv': 5, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 10.314899999999954, 'max_jump_px': 21.620000000000005, 'p95_over_r': 0.8595749999999961, 'max_over_r': 1.801666666666667}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 18, 'first_valid_s': 180.02717, 'last_valid_s': 194.98921}
+  [OK] параболичность полёта: {'n_flights': 7, 'rms_median_mm': 0.9682, 'acc_range': [-129.8118, -30.8276]}
+  [FAIL] ускорение полёта vs g: {'acc_video_mm_s2': -67.26202875153429, 'acc_real_mm_s2': -17219.079360392778, 'ratio_to_g': 1.755257834902424, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 12.076734606564699, 'ratio': 0.7547959129102937}
+  [FAIL] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 4.212618803765817, 'ratio': 0.5697168701460836}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.6890300000013383}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342122715}
+  [WARN] e ударов: {'n_impacts': 5, 'n_e_valid': 2, 'e_median': 1.1902, 'e_min': 1.1004, 'e_max': 1.28}
+  [OK] интервалы ударов: {'median_s': 2.123649999999998, 'min_s': 1.2834100000000035, 'max_s': 5.524180000000001, 'rate_video_hz': 0.47088738728133217}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 1, 'impact_count': 5}
+  [OK] размеченные кадры: {'found': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png'], 'expected': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_active.svg
+[ok]
+$ python3 make_report.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --force
+записано /home/ignat/projects/boomboom/stages/movie04/video4/params.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/README.md
+записано /home/ignat/projects/boomboom/stages/movie04/video4/Report.md
+[ok]
+готово: /home/ignat/projects/boomboom/stages/movie04/video4
+
+==============================================================================
+запуск 2026-12-09T01:25:08
+видео video4.mp4: /home/ignat/projects/boomboom/measurement/video4.mp4
+активный интервал 120.0…260.0 с; шаги: ['full', 'validate', 'active', 'reports']
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --u-max 180 --u-min 30 --x-tol 25
+  кадр 100/4061
+  кадр 200/4061
+  кадр 300/4061
+  кадр 400/4061
+  кадр 500/4061
+  кадр 600/4061
+  кадр 700/4061
+  кадр 800/4061
+  кадр 900/4061
+  кадр 1000/4061
+  кадр 1100/4061
+  кадр 1200/4061
+  кадр 1300/4061
+  кадр 1400/4061
+  кадр 1500/4061
+  кадр 1600/4061
+  кадр 1700/4061
+  кадр 1800/4061
+  кадр 1900/4061
+  кадр 2000/4061
+  кадр 2100/4061
+  кадр 2200/4061
+  кадр 2300/4061
+  кадр 2400/4061
+  кадр 2500/4061
+  кадр 2600/4061
+  кадр 2700/4061
+  кадр 2800/4061
+  кадр 2900/4061
+  кадр 3000/4061
+  кадр 3100/4061
+  кадр 3200/4061
+  кадр 3300/4061
+  кадр 3400/4061
+  кадр 3500/4061
+  кадр 3600/4061
+  кадр 3700/4061
+  кадр 3800/4061
+  кадр 3900/4061
+  кадр 4000/4061
+порог отклика: 17.7 (p70=50.5)
+DP-траектория: высота над кромкой 0..169 px, медиана 54 px
+  привязка 100/4061
+  привязка 200/4061
+  привязка 300/4061
+  привязка 400/4061
+  привязка 500/4061
+  привязка 600/4061
+  привязка 700/4061
+  привязка 800/4061
+  привязка 900/4061
+  привязка 1000/4061
+  привязка 1100/4061
+  привязка 1200/4061
+  привязка 1300/4061
+  привязка 1400/4061
+  привязка 1500/4061
+  привязка 1600/4061
+  привязка 1700/4061
+  привязка 1800/4061
+  привязка 1900/4061
+  привязка 2000/4061
+  привязка 2100/4061
+  привязка 2200/4061
+  привязка 2300/4061
+  привязка 2400/4061
+  привязка 2500/4061
+  привязка 2600/4061
+  привязка 2700/4061
+  привязка 2800/4061
+  привязка 2900/4061
+  привязка 3000/4061
+  привязка 3100/4061
+  привязка 3200/4061
+  привязка 3300/4061
+  привязка 3400/4061
+  привязка 3500/4061
+  привязка 3600/4061
+  привязка 3700/4061
+  привязка 3800/4061
+  привязка 3900/4061
+  привязка 4000/4061
+шарик подтверждён: кадры 0..4059 (139.97 с из 140.00)
+кадров 4061, видимых 4019, интерполировано 177, отсутствует 42
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --k 16.0
+контакт: u0=40.59 px (медиана 221 минимумов), дно выемки = кромка + -28.59 px
+ударов (минимум зазора + полёт >=2 мм до/после): 67
+свободный полёт: участков 57, a_video=-65.118 мм/с², MAD 12.455, k_traj=12.27; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 260.0,
+ "n_frames": 4061,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 26.5696,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 40.594,
+ "recess_offset_px": -28.594,
+ "n_valid_ball": 4019,
+ "valid_frac": 0.9897,
+ "n_absent": 42,
+ "n_interp": 177,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 259.9741,
+ "n_impacts": 67,
+ "impact_rate_hz": 0.4787,
+ "e_median": 0.8474,
+ "n_e_valid": 24,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 12.274,
+ "acc_video_median_mm_s2": -65.1177,
+ "acc_video_mad": 12.4553,
+ "acc_real_median_mm_s2": -16670.1406,
+ "n_flight_fits": 57,
+ "ball_fit_rms_median": 0.8188
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 4061,
+ "valid_frac": 0.9896577197734548,
+ "valid_frames": 4019,
+ "sources": {
+  "absent": 42,
+  "interp": 177,
+  "visible": 3842
+ },
+ "table_edge_std_px": 20.93039501066792,
+ "table_edge_range_px": 63.76699999999994,
+ "table_period_track_s": 1.7579699999999434,
+ "ball_y_range_px": 170.0,
+ "ball_y_range_mm": 70.83333333333334,
+ "gap_max_mm": 53.555,
+ "gap_median_mm": 5.605,
+ "max_jump_px": 40.18799999999999,
+ "jump_p95_px": 8.891000000000028,
+ "n_impacts": 67,
+ "impact_interval_median_s": 1.6316400000000044,
+ "impact_rate_hz": 0.6128802922213217,
+ "e_median": 0.8473999999999999,
+ "e_min": 0.1035,
+ "e_max": 1.2567,
+ "n_e_valid": 24,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -65.11773672736923,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 57,
+ "flight_acc_min": -127.8134,
+ "flight_acc_max": -16.8189,
+ "flight_rms_median": 0.7933,
+ "flight_rel_err_median": 0.19127410369799003,
+ "ball_v_min": -53.75,
+ "ball_v_max": 76.66,
+ "table_v_min": -3.37,
+ "table_v_max": 3.22,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag  --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 67; интервалов в допуске 15; окон-кандидатов 4; выбрано серий 3; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4
+ИТОГ: FAIL
+  [OK] целостность строк: {'frame_rows': 4061, 'measurement_impact_rows': 67, 'impacts_csv': 67, 'summary_n_frames': 4061, 'analysis_n_frames': 4061}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 8.891000000000028, 'max_jump_px': 40.18799999999999, 'p95_over_r': 0.740916666666669, 'max_over_r': 3.348999999999999}
+  [OK] покрытие шарика: {'valid_frac': 0.9896577197734548, 'n_valid': 4019, 'n_absent': 42, 'n_interp': 177, 'first_valid_s': 120.00662, 'last_valid_s': 259.97412}
+  [OK] параболичность полёта: {'n_flights': 57, 'rms_median_mm': 0.7933, 'acc_range': [-127.8134, -16.8189]}
+  [FAIL] ускорение полёта vs g: {'acc_video_mm_s2': -65.11773672736923, 'acc_real_mm_s2': -16670.140602206524, 'ratio_to_g': 1.6993007749445999, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 12.27396427627052, 'ratio': 0.7671227672669075}
+  [FAIL] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 4.07832185986704, 'ratio': 0.588477340059238}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.7579699999999434}
+  [WARN] период: калибровка vs трек: {'rel_diff': 0.14434059519257858}
+  [OK] e ударов: {'n_impacts': 67, 'n_e_valid': 24, 'e_median': 0.8473999999999999, 'e_min': 0.1035, 'e_max': 1.2567}
+  [OK] интервалы ударов: {'median_s': 1.6316400000000044, 'min_s': 0.3285099999999943, 'max_s': 14.93526, 'rate_video_hz': 0.6128802922213217}
+  [OK] серии через 1T: {'selected_series': 3, 'near_miss': 0, 'valid_intervals': 15, 'impact_count': 67}
+  [OK] размеченные кадры: {'found': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png'], 'expected': ['track_start.png', 'track_mid.png', 'track_end.png', 'track_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy.svg
+[ok]
+$ python3 interval_summary.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/summary.json --t0 120.0 --t1 260.0 --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_120_260.json
+{
+ "interval": [
+  120.0,
+  260.0
+ ],
+ "video": "rectified.mp4",
+ "n_frames": 4061,
+ "fps": 29.006733190876478,
+ "valid_frac": 0.9896577197734548,
+ "n_absent": 42,
+ "n_interp": 177,
+ "first_valid_s": 120.00662,
+ "last_valid_s": 259.97412,
+ "jump_p95_px": 8.891000000000028,
+ "jump_max_px": 40.18799999999999,
+ "n_impacts": 67,
+ "impact_rate_video_hz": 0.4786825513065532,
+ "n_e_valid": 24,
+ "e_median": 0.8473999999999999,
+ "e_min": 0.1035,
+ "e_max": 1.2567,
+ "n_flight_fits": 57,
+ "flight_rms_median_mm": 0.7933,
+ "acc_video_median_mm_s2": -65.1177,
+ "acc_real_m_s2": -16.6701312,
+ "ratio_to_g": 1.6992998165137614,
+ "k_traj": 12.273967737620925,
+ "table_period_video_s": 1.761482360113746,
+ "table_freq_real_hz": 9.083258715668782,
+ "table_stroke_median_mm": 22.258499999999998,
+ "table_stroke_max_mm": 25.872,
+ "ball_y_range_px": 170.0
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/interval_120_260.json
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag min4 --slow-motion 16.0 --min-impacts 4 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 67; интервалов в допуске 15; окон-кандидатов 1; выбрано серий 1; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_min4.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_min4.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --u-max 180 --u-min 30 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 15.7 (p70=44.7)
+DP-траектория: высота над кромкой 21..121 px, медиана 50 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..434 (15.00 с из 15.00)
+кадров 435, видимых 435, интерполировано 24, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --k 16.0
+контакт: u0=33.35 px (медиана 26 минимумов), дно выемки = кромка + -21.35 px
+ударов (минимум зазора + полёт >=2 мм до/после): 8
+свободный полёт: участков 7, a_video=-55.518 мм/с², MAD 4.875, k_traj=13.29; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 135.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 23.5513,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 33.35,
+ "recess_offset_px": -21.35,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 24,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 134.9687,
+ "n_impacts": 8,
+ "impact_rate_hz": 0.5347,
+ "e_median": 0.6914,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 13.2929,
+ "acc_video_median_mm_s2": -55.5177,
+ "acc_video_mad": 4.8754,
+ "acc_real_median_mm_s2": -14212.5391,
+ "n_flight_fits": 7,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 24,
+  "visible": 411
+ },
+ "table_edge_std_px": 19.671893636258947,
+ "table_edge_range_px": 56.523000000000025,
+ "table_period_track_s": 1.689030000000642,
+ "ball_y_range_px": 70.21199999999999,
+ "ball_y_range_mm": 29.254999999999995,
+ "gap_max_mm": 34.062,
+ "gap_median_mm": 6.631,
+ "max_jump_px": 17.54499999999996,
+ "jump_p95_px": 7.119,
+ "n_impacts": 8,
+ "impact_interval_median_s": 1.5275900000000036,
+ "impact_rate_hz": 0.6546259140214309,
+ "e_median": 0.6914,
+ "e_min": 0.1297,
+ "e_max": 1.2531,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -55.51773077005426,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 7,
+ "flight_acc_min": -67.3381,
+ "flight_acc_max": -29.7856,
+ "flight_rms_median": 0.6053,
+ "flight_rel_err_median": 0.08781643562015809,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -3.21,
+ "table_v_max": 1.86,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_validate.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_validate.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_validate_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag validate --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 8; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_validate.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_validate.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix validate
+ИТОГ: WARN
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 8, 'impacts_csv': 8, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 7.119, 'max_jump_px': 17.54499999999996, 'p95_over_r': 0.5932499999999999, 'max_over_r': 1.4620833333333298}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 24, 'first_valid_s': 120.00662, 'last_valid_s': 134.96866}
+  [OK] параболичность полёта: {'n_flights': 7, 'rms_median_mm': 0.6053, 'acc_range': [-67.3381, -29.7856]}
+  [WARN] ускорение полёта vs g: {'acc_video_mm_s2': -55.51773077005426, 'acc_real_mm_s2': -14212.53907713389, 'ratio_to_g': 1.4487807418077359, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 13.292866723205885, 'ratio': 0.8308041702003678}
+  [WARN] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 3.477073780338566, 'ratio': 0.6902355692223217}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.689030000000642}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342077388}
+  [OK] e ударов: {'n_impacts': 8, 'n_e_valid': 2, 'e_median': 0.6914, 'e_min': 0.1297, 'e_max': 1.2531}
+  [OK] интервалы ударов: {'median_s': 1.5275900000000036, 'min_s': 0.2892999999999972, 'max_s': 3.186569999999989, 'rate_video_hz': 0.6546259140214309}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 0, 'impact_count': 8}
+  [OK] размеченные кадры: {'found': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png'], 'expected': ['track_validate_start.png', 'track_validate_mid.png', 'track_validate_end.png', 'track_validate_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/validate/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_validate.svg
+[ok]
+$ python3 track_ball.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/rectified.mp4 /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --u-max 180 --u-min 30 --x-tol 25
+  кадр 100/435
+  кадр 200/435
+  кадр 300/435
+  кадр 400/435
+порог отклика: 15.7 (p70=44.7)
+DP-траектория: высота над кромкой 21..121 px, медиана 50 px
+  привязка 100/435
+  привязка 200/435
+  привязка 300/435
+  привязка 400/435
+шарик подтверждён: кадры 0..434 (15.00 с из 15.00)
+кадров 435, видимых 435, интерполировано 24, отсутствует 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+[ok]
+$ python3 build_measurements.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --table /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/table.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --k 16.0
+контакт: u0=33.35 px (медиана 26 минимумов), дно выемки = кромка + -21.35 px
+ударов (минимум зазора + полёт >=2 мм до/после): 8
+свободный полёт: участков 7, a_video=-55.518 мм/с², MAD 4.875, k_traj=13.29; принято k=16.0
+{
+ "video": "rectified.mp4",
+ "t0": 120.0,
+ "t1": 135.0,
+ "n_frames": 435,
+ "fps": 29.0067,
+ "s_px_per_mm": 2.4,
+ "ball_r_px": 12.0,
+ "table_period_s": 1.5362,
+ "table_freq_hz": 0.6509,
+ "table_stroke_mm": 23.5513,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 33.35,
+ "recess_offset_px": -21.35,
+ "n_valid_ball": 435,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 24,
+ "first_valid_s": 120.0066,
+ "last_valid_s": 134.9687,
+ "n_impacts": 8,
+ "impact_rate_hz": 0.5347,
+ "e_median": 0.6914,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 13.2929,
+ "acc_video_median_mm_s2": -55.5177,
+ "acc_video_mad": 4.8754,
+ "acc_real_median_mm_s2": -14212.5391,
+ "n_flight_fits": 7,
+ "ball_fit_rms_median": NaN
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv
+[ok]
+$ python3 analyze.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --summary /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/summary.json --out /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+{
+ "video": "rectified.mp4",
+ "tag": "calib",
+ "n_frames": 435,
+ "valid_frac": 1.0,
+ "valid_frames": 435,
+ "sources": {
+  "interp": 24,
+  "visible": 411
+ },
+ "table_edge_std_px": 19.671893636258947,
+ "table_edge_range_px": 56.523000000000025,
+ "table_period_track_s": 1.689030000000642,
+ "ball_y_range_px": 70.21199999999999,
+ "ball_y_range_mm": 29.254999999999995,
+ "gap_max_mm": 34.062,
+ "gap_median_mm": 6.631,
+ "max_jump_px": 17.54499999999996,
+ "jump_p95_px": 7.119,
+ "n_impacts": 8,
+ "impact_interval_median_s": 1.5275900000000036,
+ "impact_rate_hz": 0.6546259140214309,
+ "e_median": 0.6914,
+ "e_min": 0.1297,
+ "e_max": 1.2531,
+ "n_e_valid": 2,
+ "slow_motion_k": 16.0,
+ "acc_video_median_mm_s2": -55.51773077005426,
+ "acc_expected_mm_s2": -38.3203125,
+ "flight_n": 7,
+ "flight_acc_min": -67.3381,
+ "flight_acc_max": -29.7856,
+ "flight_rms_median": 0.6053,
+ "flight_rel_err_median": 0.08781643562015809,
+ "ball_v_min": null,
+ "ball_v_max": null,
+ "table_v_min": -3.21,
+ "table_v_max": 1.86,
+ "caveats": [
+  "k=16 задано пользователем; k_trajectory по свободному полёту — диагностика",
+  "масштаб px/мм взят по видимому диаметру чёрного шарика (Ø10 мм)",
+  "при частичном перекрытии шарика кромкой видимый радиус может быть занижен",
+  "удар = минимум высоты шарика над столом (относительной координаты)",
+  "кадры absent (шарика нет в кадре) в таблицу и на график не попадают"
+ ]
+}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/analysis.json
+[ok]
+$ python3 figures.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0 --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --ball /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/ball.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/positions_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/positions_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/impacts_active.svg
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/impacts_active.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_start.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_mid.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_impact.png
+записано /home/ignat/projects/boomboom/stages/movie04/video4/pic/track_active_end.png
+[ok]
+$ python3 figures_extra.py /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --impacts /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/impacts.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --k 16.0
+дополнительные графики записаны в /home/ignat/projects/boomboom/stages/movie04/video4/fig и /home/ignat/projects/boomboom/stages/movie04/video4/pic
+[ok]
+$ python3 series_check.py --calib /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/calib.json --measurements /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/measurements.csv --outdir /home/ignat/projects/boomboom/stages/movie04/video4 --tag active --slow-motion 16.0 --min-impacts 3 --period-tol 0.1 --phase-tol 20.0 --near-phase-max 25.0
+ударов 8; интервалов в допуске 0; окон-кандидатов 0; выбрано серий 0; near-miss 0
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/series_active.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/series_active.svg
+[ok]
+$ python3 check_adequacy.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --prefix active
+ИТОГ: WARN
+  [OK] целостность строк: {'frame_rows': 435, 'measurement_impact_rows': 8, 'impacts_csv': 8, 'summary_n_frames': 435, 'analysis_n_frames': 435}
+  [OK] удары: порядок и зазор: {'sorted': True, 'max_abs_gap_mm': 0.0}
+  [OK] непрерывность трека: {'p95_jump_px': 7.119, 'max_jump_px': 17.54499999999996, 'p95_over_r': 0.5932499999999999, 'max_over_r': 1.4620833333333298}
+  [OK] покрытие шарика: {'valid_frac': 1.0, 'n_valid': 435, 'n_absent': 0, 'n_interp': 24, 'first_valid_s': 120.00662, 'last_valid_s': 134.96866}
+  [OK] параболичность полёта: {'n_flights': 7, 'rms_median_mm': 0.6053, 'acc_range': [-67.3381, -29.7856]}
+  [WARN] ускорение полёта vs g: {'acc_video_mm_s2': -55.51773077005426, 'acc_real_mm_s2': -14212.53907713389, 'ratio_to_g': 1.4487807418077359, 'k': 16.0}
+  [WARN] k_traj vs k: {'k': 16.0, 'k_traj': 13.292866723205885, 'ratio': 0.8308041702003678}
+  [WARN] масштаб: шарик vs g: {'s_px_per_mm': 2.4, 'ball_r_px': 12.0, 's_required_by_g': 3.477073780338566, 'ratio': 0.6902355692223217}
+  [OK] частота стола: {'period_video_s': 1.5362296919162415, 'freq_video_hz': 0.650944325098048, 'freq_real_hz': 10.415109201568768, 'period_track_s': 1.689030000000642}
+  [OK] период: калибровка vs трек: {'rel_diff': 0.09946449342077388}
+  [OK] e ударов: {'n_impacts': 8, 'n_e_valid': 2, 'e_median': 0.6914, 'e_min': 0.1297, 'e_max': 1.2531}
+  [OK] интервалы ударов: {'median_s': 1.5275900000000036, 'min_s': 0.2892999999999972, 'max_s': 3.186569999999989, 'rate_video_hz': 0.6546259140214309}
+  [WARN] серии через 1T: {'selected_series': 0, 'near_miss': 0, 'valid_intervals': 0, 'impact_count': 8}
+  [OK] размеченные кадры: {'found': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png'], 'expected': ['track_active_start.png', 'track_active_mid.png', 'track_active_end.png', 'track_active_impact.png']}
+записано /home/ignat/projects/boomboom/stages/movie04/video4/cad/active/adequacy.json
+записано /home/ignat/projects/boomboom/stages/movie04/video4/fig/adequacy_active.svg
+[ok]
+$ python3 make_report.py --dir /home/ignat/projects/boomboom/stages/movie04/video4 --force
+записано /home/ignat/projects/boomboom/stages/movie04/video4/params.csv
+записано /home/ignat/projects/boomboom/stages/movie04/video4/README.md
+записано /home/ignat/projects/boomboom/stages/movie04/video4/Report.md
+[ok]
+готово: /home/ignat/projects/boomboom/stages/movie04/video4
