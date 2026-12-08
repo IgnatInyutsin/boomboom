@@ -1,0 +1,24 @@
+{
+ "video": "video8.mp4",
+ "t0": 0.0,
+ "t1": 480.0,
+ "x_ref": 350.0,
+ "angle_median_deg": 1.1394,
+ "angle_std_deg": 2.2516247297356804,
+ "angle_mad_deg": 0.5908,
+ "n_valid": 14077,
+ "n_frames": 14077,
+ "n_interp": 0,
+ "edge_y_min": 597.809,
+ "edge_y_max": 743.247,
+ "rectified": {
+  "path": "/home/ignat/projects/boomboom/stages/movie04/video8/cad/rectified.mp4",
+  "frames": 14077,
+  "fps": 29.327264676504207,
+  "x_ref": 350.0,
+  "t0": 0.0,
+  "t1": 480.0,
+  "angle_deg": 1.1394
+ },
+ "rectify_angle_deg": 1.1394
+}

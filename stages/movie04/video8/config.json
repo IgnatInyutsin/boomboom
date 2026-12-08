@@ -1,0 +1,82 @@
+{
+ "name": "video8",
+ "video": "video8.mp4",
+ "video_path": "/home/ignat/projects/boomboom/measurement/video8.mp4",
+ "width": 720,
+ "height": 1280,
+ "fps": 29.327264676504207,
+ "n_frames": 14240,
+ "duration_s": 485.555,
+ "calib": {
+  "t0": 20.0,
+  "t1": 35.0,
+  "step": 2,
+  "radius_min": 6,
+  "radius_max": 32,
+  "edge_y": [
+   600,
+   780
+  ],
+  "overrides": {
+   "table_edge_y": 681.5,
+   "table_polarity": 1,
+   "ball_x": 350,
+   "ball_r_px": 10,
+   "s_px_per_mm": 2.0,
+   "table_period_s": 1.9997,
+   "table_freq_hz": 0.50007,
+   "table_edge_y_min": 630,
+   "table_edge_y_max": 745,
+   "table_y_min": 600,
+   "table_y_max": 780,
+   "table_local": true,
+   "table_half": 18,
+   "table_jump_max": 22,
+   "table_x_min": 230,
+   "table_x_max": 480
+  }
+ },
+ "validate": {
+  "t0": 20.0,
+  "t1": 35.0
+ },
+ "track": {
+  "t0": 20.0,
+  "t1": 480.0,
+  "u_max": 220,
+  "x_tol": 25
+ },
+ "k": 16.0,
+ "select": null,
+ "tilt": {
+  "enabled": true,
+  "x_ref": 350.0,
+  "ball_x": 350,
+  "ball_r_px": 10,
+  "s_px_per_mm": 2.0,
+  "u_max": 220,
+  "u_min": 10,
+  "x_tol": 25,
+  "period_s": 1.9997,
+  "validate_u_min": 10
+ },
+ "active_interval": [
+  20.0,
+  480.0
+ ],
+ "samples": [
+  {
+   "name": "active",
+   "t0": 100.0,
+   "t1": 115.0
+  }
+ ],
+ "series": {
+  "min_impacts": 3,
+  "period_tol": 0.1,
+  "phase_tol": 20.0,
+  "near_phase_max": 25.0
+ },
+ "status": "FAIL",
+ "reason": "неадекватный трек: p95/max скачка 21/121 px, интерполяций 12.2%, 15-секундные окна без валидного e; полные числа диагностические"
+}
