@@ -1,0 +1,22 @@
+{
+ "video": "rectified.mp4",
+ "window": [
+  0.0,
+  110.0
+ ],
+ "slow_motion": 12.7,
+ "min_impacts": 4,
+ "period_tol": 0.1,
+ "phase_tol": 20.0,
+ "near_phase_max": 25.0,
+ "impact_count": 48,
+ "interval_count": 47,
+ "period_valid_intervals": 6,
+ "period_runs": 6,
+ "candidate_windows": 0,
+ "selected_series": 0,
+ "near_miss_series": 0,
+ "table_period_video_s": 1.694637283882578,
+ "table_freq_real_hz": 7.49422907237298,
+ "series": []
+}
