@@ -10,37 +10,37 @@ table_edge_valid;3163;кадров;edge_line;валидных кадров кр�
 table_edge_interp;0;кадров;edge_line;заполнено провалов
 frames_source;3312;шт;config.json;исходный файл
 frames_active;3163;шт;videocap;активный интервал
-k_slow_motion;12.70;×;movie03;официальное замедление
-scale;2.400;px/мм;шарик Ø10 мм;видимый радиус
-ball_r;12;px;автокалибровка;
+k_slow_motion;16.00;×;movie03;официальное замедление
+scale;3.900;px/мм;D_px=39;полный диаметр
+ball_r;19.5;px;измерение полного диска;D=39 px
 table_period;1.6694;с видео;config/track;принят по треку кромки
-table_freq_real;7.607;Гц;×k;требование 5…15 Гц
-table_stroke;21.95;мм;трекинг;ход дна выемки
-impacts_full;48;шт;анализ;весь файл
-e_median_full;0.266;—;удары;валидных 11
-impacts_15s;4;шт;анализ;валидационное окно
-e_median_15s;—;—;удары;валидных 0
-acc_real_15s;-9.142;м/с²;полёт;
-k_traj_15s;13.16;—;полёт;диагностика
-valid_frac_full;1.000;—;трекинг;доля кадров с шариком
+table_freq_real;9.584;Гц;×k;требование 5…15 Гц
+table_stroke;13.51;мм;трекинг;ход дна выемки
+impacts_full;35;шт;анализ;весь файл
+e_median_full;0.545;—;удары;валидных 14
+impacts_15s;5;шт;анализ;валидационное окно
+e_median_15s;0.597;—;удары;валидных 1
+acc_real_15s;-7.265;м/с²;полёт;
+k_traj_15s;18.59;—;полёт;диагностика
+valid_frac_full;0.996;—;трекинг;доля кадров с шариком
 series_min_impacts;3;шт;config;порог серии
-series_full;0;шт;movie02_exp;серии через 1T
-series_min4;0;шт;movie02_exp;серии при пороге 4
+series_full;1;шт;movie02_exp;серии через 1T
+series_min4;1;шт;movie02_exp;серии при пороге 4
 near_miss_full;0;шт;movie02_exp;фаза 20…25°
 series_15s;0;шт;movie02_exp;валидационное окно
 validate_verdict;WARN;—;check_adequacy;окно 45…60 с
 full_verdict;WARN;—;check_adequacy;полное видео
 active_interval;0.0…110.0;с;config.json;активная часть
-impacts_active;48;шт;анализ;активная часть
-e_median_active;0.266;—;удары;валидных 11
-k_traj_active;12.74;—;полёт;диагностика
-acc_real_active;-9.75;м/с²;полёт;
-ratio_g_active;0.99;—;полёт;1 = g
-rms_flight_active;0.92;мм;полёт;параболы свободного полёта
+impacts_active;35;шт;анализ;активная часть
+e_median_active;0.546;—;удары;валидных 14
+k_traj_active;14.52;—;полёт;диагностика
+acc_real_active;-11.90;м/с²;полёт;
+ratio_g_active;1.21;—;полёт;1 = g
+rms_flight_active;0.43;мм;полёт;параболы свободного полёта
 table_period_active;1.695;с видео;фаза стола;по переходам
-table_freq_active;7.49;Гц;×k;
-table_stroke_active;12.6;мм;активная часть;медиана локальных ходов
-sample_impacts;11;шт;образец;60…75 с
-sample_e_median;—;—;образец;валидных 0
-sample_k_traj;13.26;—;образец;
-sample_acc_real;-8.99;м/с²;образец;
+table_freq_active;9.44;Гц;×k;
+table_stroke_active;7.8;мм;активная часть;медиана локальных ходов
+sample_impacts;5;шт;образец;60…75 с
+sample_e_median;0.502;—;образец;валидных 2
+sample_k_traj;14.92;—;образец;
+sample_acc_real;-11.28;м/с²;образец;

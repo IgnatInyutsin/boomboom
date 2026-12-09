@@ -21,8 +21,8 @@
    "table_edge_y": 596.0,
    "table_polarity": 1,
    "ball_x": 355,
-   "ball_r_px": 12,
-   "s_px_per_mm": 2.4,
+   "ball_r_px": 19.5,
+   "s_px_per_mm": 3.9,
    "table_period_s": 1.66944,
    "table_freq_hz": 0.5990032585777266,
    "table_edge_y_min": 556,
@@ -46,19 +46,20 @@
   "u_max": 200,
   "x_tol": 20
  },
- "k": 12.7,
+ "k": 16.0,
  "select": null,
  "tilt": {
   "enabled": true,
   "x_ref": 350.0,
   "ball_x": 355,
-  "ball_r_px": 12,
-  "s_px_per_mm": 2.4,
+  "ball_r_px": 19.5,
+  "s_px_per_mm": 3.9,
   "u_max": 200,
   "u_min": 10,
   "x_tol": 20,
   "period_s": 1.66944,
-  "validate_u_min": 10
+  "validate_u_min": 10,
+  "x_shift": 0.0
  },
  "active_interval": [
   0.0,

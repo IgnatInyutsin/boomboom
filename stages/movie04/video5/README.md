@@ -4,7 +4,7 @@
 адаптированным для этапа [movie04](../README.md).
 
 - Полное видео: 115.19 с,
-  3312 кадров, 28.75 fps, k=12.7.
+  3312 кадров, 28.75 fps, k=16.0.
 - Обработано кадров: 3163.
 - Обработано: 0.0…110.0 с
   (ректифицированный клип `cad/rectified.mp4`, генерируется `run.sh`).
@@ -13,12 +13,19 @@
   активный образец: 60…75 с.
 - Наклон кромки: **2.170°**
   (std 0.590°); валидных кадров кромки
-  3163 / 3163.
+  3163 / 3163. Ректификация сохранена (`cad/rectified.mp4`).
+- Шарик: полный диаметр **D=39 px**, **r=19.5 px**, **s=3.9 px/мм**
+  (`cad/ball_diameter.json`). Трекер — [pipeline/track_ball_v6.py](./pipeline/track_ball_v6.py)
+  с prior `cad/prior_core.csv`; покрытие 0.996, `interp` 2.0 %.
+- Физика: `k=16`, `k_traj=14.52`, `a_real=-11.90 м/с²` (1.21 g),
+  35 ударов, `e=0.545` (14), 1 серия 1T. Низкоэнергетический старт
+  0…15 с — в `cad/archive/`.
 - Результат: [Report.md](./Report.md), параметры: [params.csv](./params.csv),
-  воспроизведение: `./run.sh` (с ректификацией) или `./run_unrectified.sh`.
+  воспроизведение: `./run.sh` (с ректификацией).
 
 ## Быстрый просмотр
 
+- Полный силуэт: [pic/ball_diameter.png](./pic/ball_diameter.png).
 - Наклон и ректификация: [fig/tilt_track.svg](./fig/tilt_track.svg),
   [pic/tilt_full_compare.png](./pic/tilt_full_compare.png),
   [cad/edge_line.csv](./cad/edge_line.csv), [cad/tilt.json](./cad/tilt.json).
