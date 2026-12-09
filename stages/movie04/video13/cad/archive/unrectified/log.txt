@@ -1,0 +1,31 @@
+
+==============================================================================
+запуск 2026-12-09T10:12:23
+видео video13.mp4 (/home/ignat/projects/boomboom/measurement/video13.mp4)
+шаги: ['calib']
+$ python3 autocalib.py /home/ignat/projects/boomboom/measurement/video13.mp4 --t0 20.0 --t1 35.0 --step 2 --radius-min 8 --radius-max 40 --edge-y-min 620 --edge-y-max 740 --out /home/ignat/projects/boomboom/stages/movie04/video13/cad/calib_calib.json
+видео video13.mp4: 720x1280, 28.93 fps, 20008 кадров (691.7 с)
+полярность кромки: тёмное->светлое (score 23.2 vs 18.3)
+кромка стола: медиана y=674.5 px, размах 644.2..709.0 px
+период стола: 1.664 с (0.601 Гц), когерентность 0.61
+дрейф камеры: dx -0.6..3.8 px, dy -6.6..1.0 px
+поиск коридора шарика по радиусам [8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40] ...
+коридор шарика: x=315 px, видимый радиус r=16 px (3.20 px/мм), качество 64.9, амплитуда относительно стола 198.0 px, у стола 0.32
+  кандидат r=16 x= 320 quality=  64.9 amp=198.0 near=0.32 cov=0.84 score=  82716.9
+  кандидат r=16 x= 324 quality=  69.8 amp= 98.8 near=0.47 cov=0.92 score=  51077.2
+  кандидат r=16 x= 328 quality=  68.1 amp= 96.0 near=0.53 cov=0.86 score=  45316.3
+  кандидат r=14 x= 484 quality=  61.7 amp=129.9 near=0.30 cov=1.00 score=  44536.6
+  кандидат r=20 x= 252 quality=  61.0 amp=161.6 near=0.54 cov=0.76 score=  44520.1
+  кандидат r= 8 x= 488 quality=  65.9 amp=111.3 near=0.40 cov=1.00 score=  41414.9
+  кандидат r=20 x= 248 quality=  62.4 amp=148.8 near=0.75 cov=0.66 score=  36250.0
+  кандидат r=26 x= 480 quality=  45.9 amp=158.7 near=0.13 cov=0.97 score=  34513.4
+  кандидат r=26 x= 476 quality=  46.0 amp=159.8 near=0.26 cov=0.86 score=  31546.5
+  кандидат r=16 x= 284 quality=  64.7 amp=194.5 near=0.65 cov=0.29 score=  25333.9
+записано /home/ignat/projects/boomboom/stages/movie04/video13/cad/calib_calib.json
+[ok] 73.9 с
+$ python3 prepare_run.py /home/ignat/projects/boomboom/stages/movie04/video13/cad/calib_calib.json --config /home/ignat/projects/boomboom/stages/movie04/video13/config.json --out /home/ignat/projects/boomboom/stages/movie04/video13/cad/calib.json --out-validate /home/ignat/projects/boomboom/stages/movie04/video13/cad/validate/calib.json
+калибровка: 20.00..35.00 с; валидация: 20.00..35.00 с; трекинг: 20.00..681.00 с из 691.67 с
+записано /home/ignat/projects/boomboom/stages/movie04/video13/cad/calib.json
+записано /home/ignat/projects/boomboom/stages/movie04/video13/cad/validate/calib.json
+[ok] 0.1 с
+готово: /home/ignat/projects/boomboom/stages/movie04/video13
