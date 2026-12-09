@@ -243,8 +243,16 @@ class Tracker:
         return (self.x + self.vx, self.y + self.vy)
 
     def step(self, gray, e, prior=None):
+        if prior is not None and self.y is not None:
+            # prior не может перескакивать на трубку/раму: ворота по центру
+            lim = max(2.5 * self.r, 45.0)
+            if abs(float(prior[1]) - self.y) > lim or abs(float(prior[0]) - self.x) > lim:
+                prior = None
         if prior is not None:
             px, py = float(prior[0]), float(prior[1])
+            wimg = gray.shape[1]
+            if not (0.15 * wimg < px < 0.85 * wimg):
+                prior = None
             # локальное уточнение вокруг prior; без ухода на трубку
             cands = disc_peaks(gray, e, px, py, self.r,
                                dx=min(12.0, self.x_tol), dy=18.0,
@@ -253,13 +261,17 @@ class Tracker:
                      min(12.0, self.x_tol))
             if c is not None:
                 cx, cy = center_from_blob(c, self.r, self.x_shift)
-                if abs(cx - px) <= 12 and abs(cy - py) <= 18:
+                if not (0.42 * gray.shape[1] < cx < 0.57 * gray.shape[1]):
+                    c = None
+                if c is not None and abs(cx - px) <= 12 and abs(cy - py) <= 18:
                     self.x, self.y = cx, cy
                     self.vx = self.vy = 0.0
                     c = dict(c); c['cx'], c['cy'] = cx, cy
                     return c
             m = measure_1d(gray, px, py, e, self.r, self.u_min, self.u_max,
                            ysearch=14.0)
+            if m is not None and not (0.42 * gray.shape[1] < m['cx'] < 0.57 * gray.shape[1]):
+                m = None
             if m is not None and abs(m['cy'] - py) <= 14:
                 self.x, self.y = m['cx'], m['cy']
                 self.vx = self.vy = 0.0
@@ -339,10 +351,14 @@ class Tracker:
             if c is None:
                 m = measure_1d(gray, px, py, e, self.r, self.u_min, self.u_max,
                                ysearch=max(16.0, 0.9 * self.r))
+                if m is not None and not (0.42 * gray.shape[1] < m['cx'] < 0.57 * gray.shape[1]):
+                    m = None
                 if m is None:
                     m = measure_1d(gray, self.x, self.y + np.clip(self.vy, -8, 8),
                                    e, self.r, self.u_min, self.u_max,
                                    ysearch=max(18.0, 1.1 * self.r))
+                    if m is not None and not (0.42 * gray.shape[1] < m['cx'] < 0.57 * gray.shape[1]):
+                        m = None
                 if m is None:
                     return None
                 c = m
@@ -353,6 +369,8 @@ class Tracker:
                 self.hold = 0
                 return c
         cx, cy = center_from_blob(c, self.r, self.x_shift)
+        if not (0.42 * gray.shape[1] < cx < 0.57 * gray.shape[1]):
+            return None
         if abs(cx - self.x) <= 8:
             cx = 0.5 * cx + 0.5 * self.x
         dx = cx - self.x
@@ -454,6 +472,24 @@ def main():
                 rows[q]['valid'] = 1
                 rows[q]['source'] = 'interp'
         k = j
+    # Hampel: одиночные скачки центра > 3.5r — выбросы prior/кандидата
+    yv = np.array([float(row['y_center']) if row['y_center'] != '' else np.nan for row in rows])
+    xv = np.array([float(row['x']) if row['x'] != '' else np.nan for row in rows])
+    good = np.isfinite(yv) & np.isfinite(xv)
+    thr = max(3.5 * r, 60.0)
+    for i in range(2, len(rows) - 2):
+        if not good[i]:
+            continue
+        idx = [j for j in range(i - 2, i + 3) if good[j] and j != i]
+        if len(idx) < 2:
+            continue
+        my = float(np.median(yv[idx])); mx = float(np.median(xv[idx]))
+        if abs(yv[i] - my) > thr or abs(xv[i] - mx) > thr:
+            yv[i] = my; xv[i] = mx
+            rows[i]['y_center'] = round(my, 3)
+            rows[i]['x'] = round(mx, 2)
+            if rows[i]['source'] == 'visible':
+                rows[i]['source'] = 'interp'
     write_csv(args.out, rows)
     nv = sum(1 for row in rows if row['source'] == 'visible')
     ni = sum(1 for row in rows if row['source'] == 'interp')

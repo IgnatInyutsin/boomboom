@@ -13,8 +13,8 @@
    "status": "OK",
    "value": {
     "frame_rows": 440,
-    "measurement_impact_rows": 2,
-    "impacts_csv": 2,
+    "measurement_impact_rows": 1,
+    "impacts_csv": 1,
     "summary_n_frames": 440,
     "analysis_n_frames": 440
    },
@@ -35,10 +35,10 @@
    "name": "непрерывность трека",
    "status": "OK",
    "value": {
-    "p95_jump_px": 7.0,
-    "max_jump_px": 21.0,
-    "p95_over_r": 0.358974358974359,
-    "max_over_r": 1.0769230769230769
+    "p95_jump_px": 12.874899999999986,
+    "max_jump_px": 34.5,
+    "p95_over_r": 0.6602512820512814,
+    "max_over_r": 1.7692307692307692
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -47,11 +47,11 @@
    "name": "покрытие шарика",
    "status": "OK",
    "value": {
-    "valid_frac": 0.5272727272727272,
-    "n_valid": 232,
-    "n_absent": 208,
-    "n_interp": 25,
-    "first_valid_s": 20.62927,
+    "valid_frac": 1.0,
+    "n_valid": 440,
+    "n_absent": 0,
+    "n_interp": 10,
+    "first_valid_s": 20.0155,
     "last_valid_s": 34.98451
    },
    "criterion": "valid_frac >= 0.3; ниже 0.05 — FAIL",
@@ -61,9 +61,9 @@
    "name": "шарик выше платформы",
    "status": "OK",
    "value": {
-    "frac_above_2mm": 0.8103448275862069,
-    "gap_median_mm": 7.1925,
-    "max_contact_run_s": 0.4773999999999816
+    "frac_above_2mm": 0.5568181818181818,
+    "gap_median_mm": 3.121,
+    "max_contact_run_s": 1.2616999999999514
    },
    "criterion": "доля кадров gap>2 мм >= 0.5; непрерывное касание <= 2 с",
    "note": ""
@@ -73,10 +73,10 @@
    "status": "OK",
    "value": {
     "n_flights": 1,
-    "rms_median_mm": 0.3312,
+    "rms_median_mm": 1.4391,
     "acc_range": [
-     -60.6861,
-     -60.6861
+     -37.015,
+     -37.015
     ]
    },
    "criterion": "RMS медиана <= 1.5 мм (WARN до 2.5)",
@@ -84,11 +84,11 @@
   },
   {
    "name": "ускорение полёта vs g",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "acc_video_mm_s2": -60.68609699507844,
-    "acc_real_mm_s2": -15535.64083074008,
-    "ratio_to_g": 1.5836534995657574,
+    "acc_video_mm_s2": -37.015035246940286,
+    "acc_real_mm_s2": -9475.849023216713,
+    "ratio_to_g": 0.9659377189823357,
     "k": 16.0
    },
    "criterion": "|a_real|/g в [0.75, 1.3]; WARN до [0.6, 1.6]",
@@ -96,23 +96,23 @@
   },
   {
    "name": "k_traj vs k",
-   "status": "WARN",
+   "status": "OK",
    "value": {
     "k": 16.0,
-    "k_traj": 12.714225219458653,
-    "ratio": 0.7946390762161658
+    "k_traj": 16.27966335979644,
+    "ratio": 1.0174789599872776
    },
    "criterion": "|k_traj/k-1| <= 0.15; WARN до 0.25",
    "note": ""
   },
   {
    "name": "масштаб: шарик vs g",
-   "status": "WARN",
+   "status": "OK",
    "value": {
     "s_px_per_mm": 3.9,
     "ball_r_px": 19.5,
-    "s_required_by_g": 6.176248648306454,
-    "ratio": 0.6314512614496814
+    "s_required_by_g": 3.767157104031109,
+    "ratio": 1.035263434016792
    },
    "criterion": "g/|a_real| в [0.75, 1.3]; вне — масштаб по видимому шарику сомнителен",
    "note": ""
@@ -124,16 +124,16 @@
     "period_video_s": 1.9997,
     "freq_video_hz": 0.5000750112516877,
     "freq_real_hz": 8.001200180027004,
-    "period_track_s": 0.37509999999998556
+    "period_track_s": 2.045999999999921
    },
    "criterion": "реально 5.0..15.0 Гц при k=16.0",
    "note": ""
   },
   {
    "name": "период: калибровка vs трек",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "rel_diff": 0.8124218632794992
+    "rel_diff": 0.023153473020913726
    },
    "criterion": "расхождение <= 10 %",
    "note": ""
@@ -142,7 +142,7 @@
    "name": "e ударов",
    "status": "WARN",
    "value": {
-    "n_impacts": 2,
+    "n_impacts": 1,
     "n_e_valid": 0,
     "e_median": NaN,
     "e_min": null,
@@ -153,21 +153,16 @@
   },
   {
    "name": "интервалы ударов",
-   "status": "OK",
-   "value": {
-    "median_s": 3.9646799999999978,
-    "min_s": 3.9646799999999978,
-    "max_s": 3.9646799999999978,
-    "rate_video_hz": 0.25222716587467353
-   },
-   "criterion": "информационно",
+   "status": "N/A",
+   "value": {},
+   "criterion": "ударов меньше двух",
    "note": ""
   },
   {
    "name": "серии через 1T",
    "status": "N/A",
    "value": {
-    "impact_count": 2
+    "impact_count": 1
    },
    "criterion": "нужно >= 3 ударов",
    "note": "серии не считаются"

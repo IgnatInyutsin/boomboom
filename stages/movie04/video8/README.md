@@ -5,29 +5,35 @@
 [movie04](../README.md).
 
 - Полное видео: 485.56 с, 14240 кадров, 29.33 fps, k=16.
-- Обработано: 20…480 с (13490 кадров); ректификация **1.139°**
-  сохранена.
-- Шарик: полный диаметр **D=39 px**, **r=19.5 px**, **s=3.9 px/мм**
-  ([cad/ball_diameter.json](./cad/ball_diameter.json)). Трекер —
-  [pipeline/track_ball_v6.py](./pipeline/track_ball_v6.py);
-  `u_min=20`, `u_max=200`, `x_tol=15`.
-- Полный прогон: покрытие **0.761** (10265 видимых, 3167 absent,
-  479 interp = 3.55 %), p95/max скачка **7/34 px**, **135 ударов**,
-  `e=0.325` (58), `k_traj=15.06` при `k=16`,
-  `a_real=-11.07 м/с²` (1.13 g), 89 полётов RMS 0.509 мм.
-  Полный `check_adequacy` — **OK** (прежний FAIL снят).
-- Валидация 20…35 с: 2 удара, e нет (WARN). Активный 100…115 даёт
-  e>1, поэтому выбран поздний устойчивый участок **440…455 с**:
-  5 ударов, e=0.780 (3), `k_traj=15.13`, 1.12 g, покрытие 0.861.
+- Обработано: 20…480 с (13490 кадров); ректификация **1.1394°**
+  (фиксированная).
+- Кромка стола (ревизия 2026-12-09): полосы вне шара 100–290 и 420–620,
+  полярность **+1** (тёмная полоса → светлая плита), y=620…760;
+  робастная медиана + ворота ±12 px + синусоида 2.0 с + Hampel/SavGol.
+  Период **2.012 с** (полный), 2.046 (validate), 1.910 (active);
+  rel_diff 0.006/0.023/0.045 — не 0.375, кромка не на шаре.
+- Шарик: полный диаметр **D=39 px**, **r=19.5**, **s=3.9 px/мм**
+  ([cad/ball_diameter.json](./cad/ball_diameter.json)); трекер —
+  [pipeline/track_ball_v6.py](./pipeline/track_ball_v6.py) с prior
+  `cad/prior_core.csv` (DP r=10).
+- Полный прогон: покрытие **1.0** (26 interp), p95/max скачка
+  **13.5/59 px**, **132 удара**, `e=0.405` (74), `k_traj=15.21`,
+  `a_real=-10.86 м/с²` (1.11 g), 66 полётных фитов, 4 серии 1T.
+  Полный `check_adequacy` — **FAIL** только по пункту «шарик выше
+  платформы»: касание 3.38 с (в конце 472…479 с шар лежит/катится по
+  столу); трек/кромка/физика OK, но полный статус честно **FAIL**.
+- Валидация 20…35: 1 удар, e нет (WARN). Активный 100…115: 2 удара,
+  e=1.104 (1), `k_traj=14.54`, 1.21 g (WARN по e/сериям).
 - Результат: [Report.md](./Report.md), параметры: [params.csv](./params.csv),
   воспроизведение: `./run.sh`.
 
 ## Быстрый просмотр
 
+- Кромка/период: [fig/tilt_track.svg](./fig/tilt_track.svg),
+  [pic/tilt_full_compare.png](./pic/tilt_full_compare.png),
+  [cad/edge_line.csv](./cad/edge_line.csv).
 - Полный силуэт: [pic/ball_diameter.png](./pic/ball_diameter.png).
-- Наклон/ректификация: [fig/tilt_track.svg](./fig/tilt_track.svg),
-  [pic/tilt_full_compare.png](./pic/tilt_full_compare.png).
-- Движение: [fig/positions.svg](./fig/positions.svg)
+- Движение: [fig/positions.svg](./fig/positions.svg),
+  [fig/positions_validate.svg](./fig/positions_validate.svg),
+  [fig/positions_active.svg](./fig/positions_active.svg).
 - Удары/e: [fig/impacts.svg](./fig/impacts.svg), [fig/e_vs_impact.svg](./fig/e_vs_impact.svg)
-- Адекватность: [fig/adequacy_validate.svg](./fig/adequacy_validate.svg),
-  [fig/adequacy_active.svg](./fig/adequacy_active.svg).
