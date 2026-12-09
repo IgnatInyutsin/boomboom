@@ -122,4 +122,5 @@
 - Валидация 20…35: 1 удар, e нет (WARN). Активный 100…115: 2 удара,
   e=1.104 (1), k_traj=14.54, 1.21 g (WARN по e/сериям).
 - FROZEN SHA: `8eeade37390f71dedfc7528ad6c6c62a3d840d21209838a1927f9f3caf46e745`.
-- Коммит: `video8: fix table edge tracker (ball lock)` (локальный, без push).
+- Коммит: `e3d1c8e` (`video8: fix table edge tracker (ball lock)`,
+  локальный, без push).
