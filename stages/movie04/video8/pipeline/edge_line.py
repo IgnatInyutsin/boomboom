@@ -28,9 +28,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from common import Video, row_edge_score, edge_subpix  # noqa: E402
 
-BANDS = ((230, 255), (265, 290), (300, 325),
-         (380, 405), (415, 440), (450, 475))
-Y_LO, Y_HI = 600, 760
+BANDS = ((280, 305), (310, 335), (340, 365),
+         (385, 410), (415, 440), (445, 470))
+Y_LO, Y_HI = 510, 640
 TABLE_PERIOD_S = 1.7125
 
 
@@ -189,7 +189,7 @@ def fill_gaps(rows, max_gap=40, period_s=TABLE_PERIOD_S):
     return rows
 
 
-def rectify(video_path, out_path, rows, x_ref, t0, t1, fixed_angle=None):
+def rectify(video_path, out_path, rows, x_ref, t0, t1):
     """Ректификация: поворот вокруг точки кромки (x_ref, y)."""
     cap = cv2.VideoCapture(video_path)
     fps = float(cap.get(cv2.CAP_PROP_FPS)) or 30.0
@@ -202,13 +202,6 @@ def rectify(video_path, out_path, rows, x_ref, t0, t1, fixed_angle=None):
     for _ in range(i0):
         if not cap.grab():
             break
-    if fixed_angle is None:
-        angles = [float(r['angle_deg']) for r in rows if r['angle_deg']]
-        if not angles:
-            angles = [float(r['m']) for r in rows if r['m']]
-        fixed_angle = float(np.degrees(np.arctan(np.median(angles))))
-    th = np.radians(fixed_angle)
-    c, s = np.cos(th), np.sin(th)
     by_frame = {int(r['frame']): r for r in rows}
     last = rows[0]
     for i in range(i0, i1):
@@ -220,7 +213,10 @@ def rectify(video_path, out_path, rows, x_ref, t0, t1, fixed_angle=None):
         if r['y'] == '':
             out.write(im)
             continue
+        m = float(r['m']) if r['m'] != '' else 0.09
+        th = np.arctan(m)
         y = float(r['y'])
+        c, s = np.cos(th), np.sin(th)
         M = np.array([[c, s, x_ref - c * x_ref - s * y],
                       [-s, c, y + s * x_ref - c * y]], np.float64)
         out.write(cv2.warpAffine(im, M, (w, h), flags=cv2.INTER_LINEAR,
@@ -228,7 +224,7 @@ def rectify(video_path, out_path, rows, x_ref, t0, t1, fixed_angle=None):
     cap.release()
     out.release()
     return dict(path=os.path.abspath(out_path), frames=i1 - i0, fps=fps,
-                x_ref=x_ref, t0=t0, t1=t1, angle_deg=fixed_angle)
+                x_ref=x_ref, t0=t0, t1=t1)
 
 
 def main():
@@ -266,8 +262,7 @@ def main():
         json.dump(tilt, f, indent=1, ensure_ascii=False)
 
     clip = rectify(args.video, os.path.join(args.outdir, 'rectified.mp4'),
-                   rows, args.x_ref, args.t0, args.t1,
-                   fixed_angle=tilt['angle_median_deg'])
+                   rows, args.x_ref, args.t0, args.t1)
     tilt['rectified'] = clip
     with open(os.path.join(args.outdir, 'tilt.json'), 'w') as f:
         json.dump(tilt, f, indent=1, ensure_ascii=False)

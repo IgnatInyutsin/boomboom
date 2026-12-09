@@ -1,4 +1,4 @@
 #!/bin/bash
-echo "video8: этап FAIL/SKIPPED — трек с большими скачками и 12 % интерполяций; 15-секундные окна без валидного e"
-echo "полные числа — только диагностические, см. Report.md"
-exit 0
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/pipeline/run_tilted.py" "$DIR" --only tilt,full,validate,active,reports "$@"
