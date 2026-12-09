@@ -191,12 +191,15 @@ def main():
                      slow_motion_k=k, time_offset_s=0.0,
                      tilt=tilt)
         save(os.path.join(cad, 'calib.json'), calib)
-        run(log, ['python3', 'track_ball.py', rect_video,
+        run(log, ['python3', 'track_ball_v6.py', rect_video,
                   os.path.join(cad, 'calib.json'),
                   os.path.join(cad, 'table.csv'),
                   '--out', os.path.join(cad, 'ball.csv'),
-                  '--u-max', str(u_max), '--u-min', str(u_min),
-                  '--x-tol', str(x_tol)])
+                  '--r', str(tcfg.get('ball_r_px', 20)),
+                  '--u-min', str(u_min), '--u-max', str(u_max),
+                  '--x-tol', str(x_tol),
+                  '--x-shift', str(tcfg.get('x_shift', 0.0)),
+                  '--seed-t', str(t0), '--seed-x', str(ball_x)])
         run(log, ['python3', 'build_measurements.py',
                   os.path.join(cad, 'calib.json'),
                   '--table', os.path.join(cad, 'table.csv'),
@@ -261,12 +264,15 @@ def main():
         calib['t1'] = wt1
         save(os.path.join(wdir, 'calib.json'), calib)
         wu_min = int(tcfg.get('validate_u_min', 30)) if name == 'validate' else u_min
-        run(log, ['python3', 'track_ball.py', rect_video,
+        run(log, ['python3', 'track_ball_v6.py', rect_video,
                   os.path.join(wdir, 'calib.json'),
                   os.path.join(wdir, 'table.csv'),
                   '--out', os.path.join(wdir, 'ball.csv'),
-                  '--u-max', str(u_max), '--u-min', str(wu_min),
-                  '--x-tol', str(x_tol)])
+                  '--r', str(tcfg.get('ball_r_px', 20)),
+                  '--u-min', str(wu_min), '--u-max', str(u_max),
+                  '--x-tol', str(x_tol),
+                  '--x-shift', str(tcfg.get('x_shift', 0.0)),
+                  '--seed-t', str(wt0), '--seed-x', str(ball_x)])
         run(log, ['python3', 'build_measurements.py',
                   os.path.join(wdir, 'calib.json'),
                   '--table', os.path.join(wdir, 'table.csv'),
