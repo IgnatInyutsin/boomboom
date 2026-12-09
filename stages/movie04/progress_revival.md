@@ -34,7 +34,7 @@
 - Артефакты: `pic/ball_diameter.png`, `pic/track_*.png`;
   трекер `pipeline/track_ball_v6.py`; FROZEN SHA
   `f9153367b5b77fbcfb1d8c133c4cedfc99dc8ecc78b4fceb7660927417131272`.
-- Коммит: после коммита.
+- Коммит: `ab080e1` (локальный, без push).
 - Блокеры: нет.
 
 ## video11…video13
