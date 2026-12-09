@@ -13,7 +13,28 @@
   "step": 3,
   "radius_min": 6,
   "radius_max": 32,
-  "edge_y": null
+  "edge_y": [
+   480,
+   660
+  ],
+  "overrides": {
+   "table_edge_y": 600.0,
+   "table_polarity": 1,
+   "ball_x": 365,
+   "ball_r_px": 12,
+   "s_px_per_mm": 2.4,
+   "table_period_s": 1.7,
+   "table_freq_hz": 0.5882352941176471,
+   "table_edge_y_min": 500,
+   "table_edge_y_max": 660,
+   "table_y_min": 470,
+   "table_y_max": 680,
+   "table_local": true,
+   "table_half": 16,
+   "table_jump_max": 20,
+   "table_x_min": 240,
+   "table_x_max": 500
+  }
  },
  "validate": {
   "t0": 0.0,
@@ -21,14 +42,40 @@
  },
  "track": {
   "t0": 0.0,
-  "t1": 160.0
+  "t1": 160.0,
+  "u_max": 90,
+  "x_tol": 12
  },
  "k": 16.0,
  "select": null,
- "status": "SKIPPED",
- "reason": "шар удерживается в трубке рукой; устойчивых свободных полётов и ударов нет",
+ "tilt": {
+  "enabled": true,
+  "x_ref": 380.0,
+  "ball_x": 365,
+  "ball_r_px": 12,
+  "s_px_per_mm": 2.4,
+  "u_max": 90,
+  "u_min": 0,
+  "x_tol": 12,
+  "x_shift": 0.0,
+  "period_s": 1.7,
+  "validate_u_min": 0
+ },
  "active_interval": [
-  null,
-  null
- ]
+  0.0,
+  160.0
+ ],
+ "samples": [
+  {
+   "name": "active",
+   "t0": 60.0,
+   "t1": 75.0
+  }
+ ],
+ "series": {
+  "min_impacts": 3,
+  "period_tol": 0.1,
+  "phase_tol": 20.0,
+  "near_phase_max": 25.0
+ }
 }
