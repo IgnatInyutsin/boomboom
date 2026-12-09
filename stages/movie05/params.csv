@@ -1,0 +1,43 @@
+Параметр;Значение;Ед.;Источник;Примечание
+stage;movie05;—;—;график фазы 1T-удара от частоты стола
+task;phase of 1T impact vs frequency;—;пользователь;без аппроксимации
+x;f_hz;Гц;series.csv;измеренная локальная частота f=16/T
+x_nominal;f_nominal_hz;Гц;params.csv;номинальная частота видео, только для справки
+y;phase_deg;°;series.csv;0° — переход стола снизу вверх через среднее
+k_slow_motion;16.00;×;movie03;официальное замедление
+series_points_total;36;шт;расчёт;одна точка на 1T-серию
+impact_points_total;119;шт;расчёт;одна точка на удар в 1T-серии
+movie04_series;33;шт;movie04/series.csv;13 видео, video12 — 0 серий
+movie04_impacts;107;шт;movie04/series_impacts.csv;
+movie02_exp_series;3;шт;movie02_exp/cad/series.csv;min_impacts=4
+movie02_exp_impacts;12;шт;movie02_exp/cad/series_impacts.csv;
+movie03_series;0;шт;movie03/cad/measurements_v1/v2.csv;1T-серий >=3 нет
+freq_min;6.392;Гц;series.csv;video8
+freq_max;10.786;Гц;series.csv;video9
+phase_min;1.290;°;series.csv;video7
+phase_max;354.900;°;series.csv;video10
+series_min_impacts_movie04;3;шт;movie04/config;порог серии
+series_min_impacts_movie02_exp;4;шт;movie02_exp;порог серии
+period_tol;0.10;—;movie02_exp;|dt/T-1| <= 0.10
+phase_tol;20;°;movie02_exp;макс. отклонение фазы серии
+near_phase_max;25;°;movie02_exp;near-miss не включён
+approximation;none;—;решение;только точки
+video6;diagnostic;—;movie04/video6;свободного полёта нет
+video12;0 series;—;movie04/video12;1T-серий нет
+movie03;excluded;—;решение;1T-серий нет
+folded_red;0 <= phase <= 90;°;folded;красные точки, phase как есть
+folded_blue;270 <= phase <= 360;°;folded;синие точки, 360 - phase
+folded_omitted;90 < phase < 270;°;folded;не наносятся
+folded_series_red;18;шт;folded_summary.json;
+folded_series_blue;8;шт;folded_summary.json;
+folded_series_omitted;10;шт;folded_summary.json;
+folded_impacts_red;55;шт;folded_summary.json;
+folded_impacts_blue;27;шт;folded_summary.json;
+folded_impacts_omitted;37;шт;folded_summary.json;
+linearized_x;1 / f^2;с²;linearized;без g и A
+linearized_y;cos(phi_folded);—;linearized;phi 0..90°
+linearized_uses_g;no;—;linearized;
+linearized_uses_A;no;—;linearized;
+linearized_uses_e;no;—;linearized;
+linearized_points_series;26;шт;linearized_summary.json;18 красных + 8 синих
+linearized_points_impacts;82;шт;linearized_summary.json;55 красных + 27 синих

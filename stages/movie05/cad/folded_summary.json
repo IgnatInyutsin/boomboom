@@ -1,0 +1,93 @@
+{
+ "mapping": {
+  "red": "0 <= phase <= 90: folded = phase",
+  "blue": "270 <= phase <= 360: folded = 360 - phase",
+  "omitted": "90 < phase < 270: not plotted"
+ },
+ "counts": {
+  "series": {
+   "red": 18,
+   "blue": 8,
+   "omitted": 10,
+   "total": 36
+  },
+  "impacts": {
+   "red": 55,
+   "blue": 27,
+   "omitted": 37,
+   "total": 119
+  }
+ },
+ "excluded_series": [
+  {
+   "video": "video1",
+   "series_id": "2",
+   "phase_deg": "103.170000",
+   "f_hz": "8.778100",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video6",
+   "series_id": "1",
+   "phase_deg": "213.290000",
+   "f_hz": "8.522600",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video8",
+   "series_id": "1",
+   "phase_deg": "198.920000",
+   "f_hz": "6.392000",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video8",
+   "series_id": "2",
+   "phase_deg": "200.260000",
+   "f_hz": "6.527300",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video9",
+   "series_id": "1",
+   "phase_deg": "140.850000",
+   "f_hz": "10.342100",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "2",
+   "phase_deg": "189.000000",
+   "f_hz": "10.315300",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "3",
+   "phase_deg": "126.900000",
+   "f_hz": "10.786200",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "4",
+   "phase_deg": "106.530000",
+   "f_hz": "10.190400",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video11",
+   "series_id": "1",
+   "phase_deg": "227.320000",
+   "f_hz": "7.746200",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video11",
+   "series_id": "4",
+   "phase_deg": "198.810000",
+   "f_hz": "7.635500",
+   "full_verdict": "WARN"
+  }
+ ]
+}

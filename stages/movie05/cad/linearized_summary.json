@@ -1,0 +1,16 @@
+{
+ "mapping": {
+  "x": "1 / f^2",
+  "y": "cos(phi_folded)"
+ },
+ "uses_g": false,
+ "uses_A": false,
+ "uses_e": false,
+ "counts": {
+  "series": 26,
+  "impacts": 82,
+  "series_text": "18 красных + 8 синих",
+  "impacts_text": "55 красных + 27 синих"
+ },
+ "note": "Только замена координат; без аппроксимации."
+}
