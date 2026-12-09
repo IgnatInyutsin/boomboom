@@ -53,7 +53,7 @@
   validate WARN (k_traj 18.97, 6 полётов), active WARN (серии).
 - Артефакты: `pic/ball_diameter.png`; FROZEN SHA
   `3d605076b1de4a13957d4e7dbed599e0f9088dd914e75da2699e5302fab3e3ee`.
-- Коммит: после коммита.
+- Коммит: `64108ff` (локальный, без push).
 - Блокеры: нет.
 
 ## video12…video13
