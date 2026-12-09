@@ -13,22 +13,69 @@
   "step": 3,
   "radius_min": 6,
   "radius_max": 32,
-  "edge_y": null
+  "edge_y": [
+   500,
+   660
+  ],
+  "overrides": {
+   "table_edge_y": 600.0,
+   "table_polarity": 1,
+   "ball_x": 344,
+   "ball_r_px": 18,
+   "s_px_per_mm": 3.6,
+   "table_period_s": 2.03,
+   "table_freq_hz": 0.49261083743842365,
+   "table_edge_y_min": 520,
+   "table_edge_y_max": 660,
+   "table_y_min": 490,
+   "table_y_max": 680,
+   "table_local": true,
+   "table_half": 16,
+   "table_jump_max": 20,
+   "table_x_min": 240,
+   "table_x_max": 520
+  }
  },
  "validate": {
-  "t0": 0.0,
-  "t1": 35.0
+  "t0": 500.0,
+  "t1": 515.0
  },
  "track": {
   "t0": 0.0,
-  "t1": 520.0
+  "t1": 520.0,
+  "u_max": 150,
+  "x_tol": 20
  },
  "k": 16.0,
  "select": null,
- "status": "SKIPPED",
- "reason": "шар/трубка удерживаются рукой; периодических отскоков и ударов нет",
+ "tilt": {
+  "enabled": true,
+  "x_ref": 400.0,
+  "ball_x": 344,
+  "ball_r_px": 18,
+  "s_px_per_mm": 3.6,
+  "u_max": 150,
+  "u_min": 10,
+  "x_tol": 20,
+  "x_shift": 0.0,
+  "period_s": 2.03,
+  "validate_u_min": 10
+ },
  "active_interval": [
-  null,
-  null
- ]
+  0.0,
+  520.0
+ ],
+ "samples": [
+  {
+   "name": "active",
+   "t0": 505.0,
+   "t1": 520.0
+  }
+ ],
+ "series": {
+  "min_impacts": 3,
+  "period_tol": 0.1,
+  "phase_tol": 20.0,
+  "near_phase_max": 25.0
+ }
 }
