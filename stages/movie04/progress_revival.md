@@ -93,5 +93,5 @@
   k_traj=15.84, active k_traj=15.01.
 - Артефакты: `pic/ball_diameter.png`; FROZEN SHA
   `c2fae7fe1581e91e765b1189350f8e20500277cc062fec6df15b6b79054ea402`.
-- Коммит: после коммита.
+- Коммит: `a5989ce` (локальный, без push).
 - Блокеры: нет.
