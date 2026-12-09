@@ -28,16 +28,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from common import Video, row_edge_score, edge_subpix  # noqa: E402
 
-BANDS = ((280, 305), (310, 335), (340, 365),
-         (385, 410), (415, 440), (445, 470))
-Y_LO, Y_HI = 510, 640
-TABLE_PERIOD_S = 1.7125
+BANDS = ((140, 170), (180, 210), (220, 250),
+         (430, 460), (470, 500), (510, 540))
+Y_LO, Y_HI = 530, 630
+TABLE_PERIOD_S = 2.03
 
 
 def band_measurements(g, bands=BANDS, y_lo=Y_LO, y_hi=Y_HI):
     xs, ys, ws = [], [], []
     for xa, xb in bands:
-        sc, d, _ = row_edge_score(g, -1, x_lo=xa, x_hi=xb)
+        sc, d, _ = row_edge_score(g, +1, x_lo=xa, x_hi=xb)
         k = y_lo + int(np.argmax(sc[y_lo:y_hi + 1]))
         strength = float(sc[k])
         if strength < 3.0:
@@ -114,7 +114,7 @@ def track(video_path, t0, t1, x_ref=420.0, bands=BANDS,
                 y_new = y_med
             coherent = (keep.sum() >= 5 and mad < 1.5)
             ok_jump = (y_prev is None or abs(y_new - y_prev) < 12.0)
-            if (coherent or ok_jump) and 560.0 < y_new < 790.0:
+            if (coherent or ok_jump) and 545.0 < y_new < 640.0:
                 y = y_new
                 y_prev = y_new
                 angle = float(np.degrees(np.arctan(m_smooth)))
@@ -227,6 +227,24 @@ def rectify(video_path, out_path, rows, x_ref, t0, t1):
                 x_ref=x_ref, t0=t0, t1=t1)
 
 
+def smooth_table(rows, window=11, poly=2):
+    """Hampel + Savitzky-Golay по y; сохраняет колебание периода ~2 с."""
+    from scipy.signal import medfilt, savgol_filter
+    y = np.array([float(r['y']) if r['y'] != '' else np.nan for r in rows])
+    if np.isfinite(y).sum() < window + 2:
+        return rows
+    idx = np.arange(len(y))
+    good = np.isfinite(y)
+    y = np.interp(idx, idx[good], y[good])
+    med = medfilt(y, 5)
+    mad = np.median(np.abs(y - med)) + 1e-6
+    y = np.where(np.abs(y - med) > max(1.5, 4.0 * mad), med, y)
+    y = savgol_filter(y, window, poly)
+    for k, r in enumerate(rows):
+        r['y'] = round(float(y[k]), 3)
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('video')
@@ -240,6 +258,7 @@ def main():
     os.makedirs(args.outdir, exist_ok=True)
     rows = fill_gaps(track(args.video, args.t0, args.t1, x_ref=args.x_ref),
                      period_s=args.period)
+    rows = smooth_table(rows)
     csv_path = os.path.join(args.outdir, 'edge_line.csv')
     with open(csv_path, 'w', newline='') as f:
         wr = csv.DictWriter(f, fieldnames=list(rows[0]))
@@ -248,11 +267,19 @@ def main():
 
     active = [r for r in rows if r['valid'] and r['angle_deg'] != '']
     angles = np.array([float(r['angle_deg']) for r in active])
+    angle_med = float(np.median(angles)) if len(angles) else 0.0
+    m_fixed = float(np.tan(np.radians(angle_med)))
+    # постоянный угол ректификации; y кромки в x_ref остаётся пофреймовым
+    for r in rows:
+        if r['y'] != '':
+            r['m'] = round(m_fixed, 6)
+            r['angle_deg'] = round(angle_med, 4)
     tilt = dict(video=os.path.basename(args.video), t0=args.t0, t1=args.t1,
                 x_ref=args.x_ref,
-                angle_median_deg=float(np.median(angles)),
+                angle_median_deg=angle_med,
+                angle_fixed_deg=angle_med,
                 angle_std_deg=float(np.std(angles)),
-                angle_mad_deg=float(np.median(np.abs(angles - np.median(angles)))),
+                angle_mad_deg=float(np.median(np.abs(angles - angle_med))),
                 n_valid=int(sum(r['valid'] for r in rows)),
                 n_frames=len(rows),
                 n_interp=int(sum(r['interpolated'] for r in rows)),

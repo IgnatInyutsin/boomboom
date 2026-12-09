@@ -243,6 +243,11 @@ class Tracker:
         return (self.x + self.vx, self.y + self.vy)
 
     def step(self, gray, e, prior=None):
+        if prior is not None and self.y is not None:
+            # prior не может перескакивать на трубку/раму: ворота по центру
+            lim = max(2.5 * self.r, 45.0)
+            if abs(float(prior[1]) - self.y) > lim or abs(float(prior[0]) - self.x) > lim:
+                prior = None
         if prior is not None:
             px, py = float(prior[0]), float(prior[1])
             # локальное уточнение вокруг prior; без ухода на трубку
@@ -454,6 +459,24 @@ def main():
                 rows[q]['valid'] = 1
                 rows[q]['source'] = 'interp'
         k = j
+    # Hampel: одиночные скачки центра > 3.5r — выбросы prior/кандидата
+    yv = np.array([float(row['y_center']) if row['y_center'] != '' else np.nan for row in rows])
+    xv = np.array([float(row['x']) if row['x'] != '' else np.nan for row in rows])
+    good = np.isfinite(yv) & np.isfinite(xv)
+    thr = max(3.5 * r, 60.0)
+    for i in range(2, len(rows) - 2):
+        if not good[i]:
+            continue
+        idx = [j for j in range(i - 2, i + 3) if good[j] and j != i]
+        if len(idx) < 2:
+            continue
+        my = float(np.median(yv[idx])); mx = float(np.median(xv[idx]))
+        if abs(yv[i] - my) > thr or abs(xv[i] - mx) > thr:
+            yv[i] = my; xv[i] = mx
+            rows[i]['y_center'] = round(my, 3)
+            rows[i]['x'] = round(mx, 2)
+            if rows[i]['source'] == 'visible':
+                rows[i]['source'] = 'interp'
     write_csv(args.out, rows)
     nv = sum(1 for row in rows if row['source'] == 'visible')
     ni = sum(1 for row in rows if row['source'] == 'interp')

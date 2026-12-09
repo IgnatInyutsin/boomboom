@@ -12,11 +12,11 @@
    "name": "целостность строк",
    "status": "OK",
    "value": {
-    "frame_rows": 442,
-    "measurement_impact_rows": 8,
-    "impacts_csv": 8,
-    "summary_n_frames": 442,
-    "analysis_n_frames": 442
+    "frame_rows": 441,
+    "measurement_impact_rows": 3,
+    "impacts_csv": 3,
+    "summary_n_frames": 441,
+    "analysis_n_frames": 441
    },
    "criterion": "число кадров и ударов совпадает во всех файлах",
    "note": ""
@@ -35,10 +35,10 @@
    "name": "непрерывность трека",
    "status": "OK",
    "value": {
-    "p95_jump_px": 6.0,
-    "max_jump_px": 38.0,
-    "p95_over_r": 0.3333333333333333,
-    "max_over_r": 2.111111111111111
+    "p95_jump_px": 5.0,
+    "max_jump_px": 20.0,
+    "p95_over_r": 0.2777777777777778,
+    "max_over_r": 1.1111111111111112
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -48,22 +48,22 @@
    "status": "OK",
    "value": {
     "valid_frac": 1.0,
-    "n_valid": 442,
+    "n_valid": 441,
     "n_absent": 0,
-    "n_interp": 2,
+    "n_interp": 1,
     "first_valid_s": 505.0005,
-    "last_valid_s": 519.9985
+    "last_valid_s": 519.96449
    },
    "criterion": "valid_frac >= 0.3; ниже 0.05 — FAIL",
    "note": ""
   },
   {
    "name": "шарик выше платформы",
-   "status": "OK",
+   "status": "WARN",
    "value": {
-    "frac_above_2mm": 0.6538461538461539,
-    "gap_median_mm": 6.0595,
-    "max_contact_run_s": 0.9862899999990304
+    "frac_above_2mm": 0.4897959183673469,
+    "gap_median_mm": 1.88,
+    "max_contact_run_s": 1.7685199999982615
    },
    "criterion": "доля кадров gap>2 мм >= 0.5; непрерывное касание <= 2 с",
    "note": ""
@@ -72,11 +72,11 @@
    "name": "параболичность полёта",
    "status": "OK",
    "value": {
-    "n_flights": 8,
-    "rms_median_mm": 0.37825,
+    "n_flights": 5,
+    "rms_median_mm": 0.2055,
     "acc_range": [
-     -64.4821,
-     -41.7096
+     -54.621,
+     -45.0347
     ]
    },
    "criterion": "RMS медиана <= 1.5 мм (WARN до 2.5)",
@@ -84,11 +84,11 @@
   },
   {
    "name": "ускорение полёта vs g",
-   "status": "OK",
+   "status": "WARN",
    "value": {
-    "acc_video_mm_s2": -49.236841893251224,
-    "acc_real_mm_s2": -12604.631524672313,
-    "ratio_to_g": 1.2848757925252103,
+    "acc_video_mm_s2": -50.14959006722727,
+    "acc_real_mm_s2": -12838.295057210182,
+    "ratio_to_g": 1.3086947051182651,
     "k": 16.0
    },
    "criterion": "|a_real|/g в [0.75, 1.3]; WARN до [0.6, 1.6]",
@@ -99,8 +99,8 @@
    "status": "OK",
    "value": {
     "k": 16.0,
-    "k_traj": 14.115277128914954,
-    "ratio": 0.8822048205571846
+    "k_traj": 13.986234643374049,
+    "ratio": 0.874139665210878
    },
    "criterion": "|k_traj/k-1| <= 0.15; WARN до 0.25",
    "note": ""
@@ -111,8 +111,8 @@
    "value": {
     "s_px_per_mm": 3.6,
     "ball_r_px": 18.0,
-    "s_required_by_g": 4.625552853090757,
-    "ratio": 0.7782853454143344
+    "s_required_by_g": 4.7113009384257545,
+    "ratio": 0.764120154294986
    },
    "criterion": "g/|a_real| в [0.75, 1.3]; вне — масштаб по видимому шарику сомнителен",
    "note": ""
@@ -124,16 +124,16 @@
     "period_video_s": 2.03,
     "freq_video_hz": 0.4926108374384237,
     "freq_real_hz": 7.881773399014779,
-    "period_track_s": 0.37410999999963224
+    "period_track_s": 1.9385699999980943
    },
    "criterion": "реально 5.0..15.0 Гц при k=16.0",
    "note": ""
   },
   {
    "name": "период: калибровка vs трек",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "rel_diff": 0.8157093596060925
+    "rel_diff": 0.04503940886793374
    },
    "criterion": "расхождение <= 10 %",
    "note": ""
@@ -142,11 +142,11 @@
    "name": "e ударов",
    "status": "OK",
    "value": {
-    "n_impacts": 8,
-    "n_e_valid": 3,
-    "e_median": 0.4382,
-    "e_min": 0.2244,
-    "e_max": 0.848
+    "n_impacts": 3,
+    "n_e_valid": 1,
+    "e_median": 0.6702,
+    "e_min": 0.6702,
+    "e_max": 0.6702
    },
    "criterion": "медиана e в [0.2, 0.9]; e — при надёжных скоростях до/после",
    "note": ""
@@ -155,10 +155,10 @@
    "name": "интервалы ударов",
    "status": "OK",
    "value": {
-    "median_s": 1.9154999999999518,
-    "min_s": 0.35327999999998383,
-    "max_s": 5.658800000000042,
-    "rate_video_hz": 0.5220569042025712
+    "median_s": 4.9730849999999975,
+    "min_s": 2.636480000000006,
+    "max_s": 7.309689999999989,
+    "rate_video_hz": 0.20108242670294205
    },
    "criterion": "информационно",
    "note": ""
@@ -169,8 +169,8 @@
    "value": {
     "selected_series": 0,
     "near_miss": 0,
-    "valid_intervals": 1,
-    "impact_count": 8
+    "valid_intervals": 0,
+    "impact_count": 3
    },
    "criterion": ">= 3 ударов, dt/T ±10 %, фаза ±20°; наличие серий желательно",
    "note": ""
