@@ -11,12 +11,29 @@
  "near_phase_max": 25.0,
  "impact_count": 8,
  "interval_count": 7,
- "period_valid_intervals": 0,
- "period_runs": 0,
- "candidate_windows": 0,
- "selected_series": 0,
+ "period_valid_intervals": 2,
+ "period_runs": 1,
+ "candidate_windows": 1,
+ "selected_series": 1,
  "near_miss_series": 0,
- "table_period_video_s": 1.7663681302557563,
- "table_freq_real_hz": 9.0581344431771,
- "series": []
+ "table_period_video_s": 1.7663653867089124,
+ "table_freq_real_hz": 9.058148512415746,
+ "series": [
+  {
+   "series_id": 1,
+   "impact_from": "4",
+   "impact_to": "6",
+   "n_impacts": 3,
+   "t0_video": 225.8766,
+   "t1_video": 229.5659,
+   "period_video_s": 1.83126,
+   "period_real_s": 0.114454,
+   "freq_real_hz": 8.7372,
+   "ratio_mean": 1.00582,
+   "ratio_std": 0.04255,
+   "phase_mean_deg": 159.54,
+   "phase_max_dev_deg": 18.07,
+   "phase_std_deg": 12.88
+  }
+ ]
 }
