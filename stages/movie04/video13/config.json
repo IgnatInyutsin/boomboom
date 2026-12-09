@@ -20,7 +20,7 @@
   "overrides": {
    "table_edge_y": 674.5,
    "table_polarity": 1,
-   "ball_x": 320,
+   "ball_x": 330,
    "ball_r_px": 16,
    "s_px_per_mm": 3.2,
    "table_period_s": 1.664,
@@ -67,8 +67,8 @@
  "samples": [
   {
    "name": "active",
-   "t0": 305.0,
-   "t1": 320.0
+   "t0": 30.0,
+   "t1": 45.0
   }
  ],
  "series": {

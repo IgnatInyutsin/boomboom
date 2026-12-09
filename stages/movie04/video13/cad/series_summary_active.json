@@ -1,8 +1,8 @@
 {
  "video": "video13.mp4",
  "window": [
-  305.0,
-  320.0
+  30.0,
+  45.0
  ],
  "slow_motion": 16.0,
  "min_impacts": 3,
@@ -11,12 +11,12 @@
  "near_phase_max": 25.0,
  "impact_count": 5,
  "interval_count": 4,
- "period_valid_intervals": 0,
- "period_runs": 0,
+ "period_valid_intervals": 1,
+ "period_runs": 1,
  "candidate_windows": 0,
  "selected_series": 0,
  "near_miss_series": 0,
- "table_period_video_s": 1.6118407791769016,
- "table_freq_real_hz": 9.926538778954654,
+ "table_period_video_s": 1.5770585395835681,
+ "table_freq_real_hz": 10.145469935583302,
  "series": []
 }

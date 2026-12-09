@@ -13,8 +13,8 @@
    "status": "OK",
    "value": {
     "frame_rows": 19120,
-    "measurement_impact_rows": 278,
-    "impacts_csv": 278,
+    "measurement_impact_rows": 93,
+    "impacts_csv": 93,
     "summary_n_frames": 19120,
     "analysis_n_frames": 19120
    },
@@ -33,12 +33,12 @@
   },
   {
    "name": "непрерывность трека",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "p95_jump_px": 15.353400000000011,
-    "max_jump_px": 67.0,
-    "p95_over_r": 0.9595875000000007,
-    "max_over_r": 4.1875
+    "p95_jump_px": 5.0,
+    "max_jump_px": 28.0,
+    "p95_over_r": 0.3125,
+    "max_over_r": 1.75
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -47,10 +47,10 @@
    "name": "покрытие шарика",
    "status": "OK",
    "value": {
-    "valid_frac": 0.9989016736401674,
-    "n_valid": 19099,
-    "n_absent": 21,
-    "n_interp": 2981,
+    "valid_frac": 0.7185669456066945,
+    "n_valid": 13739,
+    "n_absent": 5300,
+    "n_interp": 593,
     "first_valid_s": 20.01581,
     "last_valid_s": 680.95229
    },
@@ -61,9 +61,9 @@
    "name": "шарик выше платформы",
    "status": "OK",
    "value": {
-    "frac_above_2mm": 0.8408817215561024,
-    "gap_median_mm": 19.088,
-    "max_contact_run_s": 0.9679600000000619
+    "frac_above_2mm": 0.7879758352136255,
+    "gap_median_mm": 7.447,
+    "max_contact_run_s": 0.6914000000000442
    },
    "criterion": "доля кадров gap>2 мм >= 0.5; непрерывное касание <= 2 с",
    "note": ""
@@ -72,11 +72,11 @@
    "name": "параболичность полёта",
    "status": "OK",
    "value": {
-    "n_flights": 251,
-    "rms_median_mm": 0.1818,
+    "n_flights": 284,
+    "rms_median_mm": 0.2531,
     "acc_range": [
-     -88.9054,
-     -0.0
+     -94.3604,
+     -6.0846
     ]
    },
    "criterion": "RMS медиана <= 1.5 мм (WARN до 2.5)",
@@ -86,9 +86,9 @@
    "name": "ускорение полёта vs g",
    "status": "OK",
    "value": {
-    "acc_video_mm_s2": -37.65539006798379,
-    "acc_real_mm_s2": -9639.77985740385,
-    "ratio_to_g": 0.9826483035070184,
+    "acc_video_mm_s2": -39.83791957956686,
+    "acc_real_mm_s2": -10198.507412369116,
+    "ratio_to_g": 1.0396032020763624,
     "k": 16.0
    },
    "criterion": "|a_real|/g в [0.75, 1.3]; WARN до [0.6, 1.6]",
@@ -99,8 +99,8 @@
    "status": "OK",
    "value": {
     "k": 16.0,
-    "k_traj": 16.14064658442108,
-    "ratio": 1.0087904115263175
+    "k_traj": 15.69228468606382,
+    "ratio": 0.9807677928789887
    },
    "criterion": "|k_traj/k-1| <= 0.15; WARN до 0.25",
    "note": ""
@@ -111,8 +111,8 @@
    "value": {
     "s_px_per_mm": 3.2,
     "ball_r_px": 16.0,
-    "s_required_by_g": 3.144474571222459,
-    "ratio": 1.017658094387437
+    "s_required_by_g": 3.3267302466443596,
+    "ratio": 0.9619054635487229
    },
    "criterion": "g/|a_real| в [0.75, 1.3]; вне — масштаб по видимому шарику сомнителен",
    "note": ""
@@ -142,11 +142,11 @@
    "name": "e ударов",
    "status": "WARN",
    "value": {
-    "n_impacts": 278,
-    "n_e_valid": 78,
-    "e_median": 0.048350000000000004,
-    "e_min": -0.0475,
-    "e_max": 1.2344
+    "n_impacts": 93,
+    "n_e_valid": 33,
+    "e_median": 0.9409,
+    "e_min": 0.1393,
+    "e_max": 1.2699
    },
    "criterion": "медиана e в [0.2, 0.9]; e — при надёжных скоростях до/после",
    "note": ""
@@ -155,10 +155,10 @@
    "name": "интервалы ударов",
    "status": "OK",
    "value": {
-    "median_s": 1.6596400000000102,
-    "min_s": 0.2685100000001057,
-    "max_s": 19.642660000000035,
-    "rate_video_hz": 0.6025403099467317
+    "median_s": 3.3593550000000008,
+    "min_s": 0.29732000000001335,
+    "max_s": 42.289519999999925,
+    "rate_video_hz": 0.2976761908163918
    },
    "criterion": "информационно",
    "note": ""
@@ -167,10 +167,10 @@
    "name": "серии через 1T",
    "status": "OK",
    "value": {
-    "selected_series": 5,
-    "near_miss": 1,
-    "valid_intervals": 47,
-    "impact_count": 278
+    "selected_series": 1,
+    "near_miss": 0,
+    "valid_intervals": 13,
+    "impact_count": 93
    },
    "criterion": ">= 3 ударов, dt/T ±10 %, фаза ±20°; наличие серий желательно",
    "note": ""
@@ -235,8 +235,8 @@
   "near_phase_max": 25.0
  },
  "series": {
-  "selected": 5,
-  "near_miss": 1
+  "selected": 1,
+  "near_miss": 0
  },
  "baseline": {
   "movie02_full": {

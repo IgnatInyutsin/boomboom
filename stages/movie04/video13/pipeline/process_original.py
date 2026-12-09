@@ -1,7 +1,7 @@
 import argparse,csv,json,os,subprocess,sys
 import numpy as np
 from scipy.signal import butter,filtfilt
-ap=argparse.ArgumentParser(); ap.add_argument('N',type=int); ap.add_argument('t1',type=float); ap.add_argument('ball_x',type=int); ap.add_argument('r',type=int); ap.add_argument('s',type=float); ap.add_argument('period',type=float); ap.add_argument('umax',type=int,default=260); ap.add_argument('xtol',type=int,default=30)
+ap=argparse.ArgumentParser(); ap.add_argument('N',type=int); ap.add_argument('t1',type=float); ap.add_argument('ball_x',type=int); ap.add_argument('r',type=float); ap.add_argument('s',type=float); ap.add_argument('period',type=float); ap.add_argument('umax',type=int,default=260); ap.add_argument('xtol',type=int,default=30)
 a=ap.parse_args(); N=a.N; root=f'/home/ignat/projects/boomboom/stages/movie04/video{N}'; cad=f'{root}/cad'; pipe=f'{root}/pipeline'
 rows=list(csv.DictReader(open(cad+'/edge_line.csv')))
 t=np.array([float(r['t']) for r in rows]); y=np.array([float(r['y']) for r in rows]); fps=1/np.median(np.diff(t))
@@ -24,7 +24,7 @@ write_table(list(zip(t,ys)),cad+'/table.csv')
 def run(cmd):
     print('$',' '.join(cmd),flush=True); subprocess.run(cmd,cwd=pipe,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT)
 vid=calib['video_path']
-run(['python3','track_ball.py',vid,cad+'/calib.json',cad+'/table.csv','--out',cad+'/ball.csv','--u-max',str(a.umax),'--u-min','10','--x-tol',str(a.xtol)])
+run(['python3','track_ball_v6.py',vid,cad+'/calib.json',cad+'/table.csv','--out',cad+'/ball.csv','--r',str(a.r)])
 run(['python3','build_measurements.py',cad+'/calib.json','--table',cad+'/table.csv','--ball',cad+'/ball.csv','--out',cad+'/measurements.csv','--k','16'])
 run(['python3','analyze.py',cad+'/calib.json','--measurements',cad+'/measurements.csv','--impacts',cad+'/impacts.csv','--summary',cad+'/summary.json','--out',cad+'/analysis.json'])
 run(['python3','figures.py',cad+'/calib.json','--outdir',root,'--tag','','--k','16','--measurements',cad+'/measurements.csv','--impacts',cad+'/impacts.csv','--ball',cad+'/ball.csv'])
@@ -36,7 +36,7 @@ def window(name,t0,t1):
     wdir=f'{cad}/{name}'; os.makedirs(wdir,exist_ok=True)
     c=dict(calib); c['t0']=t0; c['t1']=t1; json.dump(c,open(wdir+'/calib.json','w'),indent=1,ensure_ascii=False)
     sel=[(tt,yy) for tt,yy in zip(t,ys) if t0<=tt<=t1]; write_table(sel,wdir+'/table.csv')
-    run(['python3','track_ball.py',vid,wdir+'/calib.json',wdir+'/table.csv','--out',wdir+'/ball.csv','--u-max',str(a.umax),'--u-min','10','--x-tol',str(a.xtol)])
+    run(['python3','track_ball_v6.py',vid,wdir+'/calib.json',wdir+'/table.csv','--out',wdir+'/ball.csv','--r',str(a.r)])
     run(['python3','build_measurements.py',wdir+'/calib.json','--table',wdir+'/table.csv','--ball',wdir+'/ball.csv','--out',wdir+'/measurements.csv','--k','16'])
     run(['python3','analyze.py',wdir+'/calib.json','--measurements',wdir+'/measurements.csv','--impacts',wdir+'/impacts.csv','--summary',wdir+'/summary.json','--out',wdir+'/analysis.json'])
     run(['python3','figures.py',wdir+'/calib.json','--outdir',root,'--tag',name,'--k','16','--measurements',wdir+'/measurements.csv','--impacts',wdir+'/impacts.csv','--ball',wdir+'/ball.csv'])

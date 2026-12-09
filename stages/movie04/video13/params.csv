@@ -3,7 +3,7 @@ video;/home/ignat/projects/boomboom/measurement/video13.mp4;—;config.json;ис
 folder;video13;—;basename;папка видео
 fps;28.927;кадр/с;calib;
 duration;691.67;с;видео;всё видео
-processed_interval;20.0…681.0;с;config.json;ректифицированный клип
+processed_interval;20.0…681.0;с;config.json;по исходному видео; кромка сглажена
 tilt_angle;1.862;°;edge_line;медиана наклона кромки
 tilt_std;1.506;°;edge_line;разброс по кадрам
 table_edge_valid;19699;кадров;edge_line;валидных кадров кромки
@@ -11,36 +11,36 @@ table_edge_interp;0;кадров;edge_line;заполнено провалов
 frames_source;20008;шт;config.json;исходный файл
 frames_active;19120;шт;videocap;активный интервал
 k_slow_motion;16.00;×;movie03;официальное замедление
-scale;3.200;px/мм;шарик Ø10 мм;видимый радиус
-ball_r;16;px;автокалибровка;
+scale;3.200;px/мм;D_px=32;полный диаметр
+ball_r;16;px;измерение полного диска;D=32 px
 table_period;1.6640;с видео;config/track;принят по треку кромки
 table_freq_real;9.615;Гц;×k;требование 5…15 Гц
 table_stroke;30.75;мм;трекинг;ход дна выемки
-impacts_full;278;шт;анализ;весь файл
-e_median_full;0.048;—;удары;валидных 78
-impacts_15s;6;шт;анализ;валидационное окно
-e_median_15s;-0.032;—;удары;валидных 1
-acc_real_15s;-7.016;м/с²;полёт;
-k_traj_15s;18.92;—;полёт;диагностика
-valid_frac_full;0.999;—;трекинг;доля кадров с шариком
+impacts_full;93;шт;анализ;весь файл
+e_median_full;0.941;—;удары;валидных 33
+impacts_15s;3;шт;анализ;валидационное окно
+e_median_15s;—;—;удары;валидных 0
+acc_real_15s;-10.012;м/с²;полёт;
+k_traj_15s;15.84;—;полёт;диагностика
+valid_frac_full;0.719;—;трекинг;доля кадров с шариком
 series_min_impacts;3;шт;config;порог серии
-series_full;5;шт;movie02_exp;серии через 1T
-series_min4;2;шт;movie02_exp;серии при пороге 4
-near_miss_full;1;шт;movie02_exp;фаза 20…25°
+series_full;1;шт;movie02_exp;серии через 1T
+series_min4;0;шт;movie02_exp;серии при пороге 4
+near_miss_full;0;шт;movie02_exp;фаза 20…25°
 series_15s;0;шт;movie02_exp;валидационное окно
 validate_verdict;WARN;—;check_adequacy;окно 20…35 с
 full_verdict;WARN;—;check_adequacy;полное видео
 active_interval;20.0…681.0;с;config.json;активная часть
-impacts_active;278;шт;анализ;активная часть
-e_median_active;0.048;—;удары;валидных 78
-k_traj_active;16.14;—;полёт;диагностика
-acc_real_active;-9.64;м/с²;полёт;
-ratio_g_active;0.98;—;полёт;1 = g
-rms_flight_active;0.18;мм;полёт;параболы свободного полёта
+impacts_active;93;шт;анализ;активная часть
+e_median_active;0.941;—;удары;валидных 33
+k_traj_active;15.69;—;полёт;диагностика
+acc_real_active;-10.20;м/с²;полёт;
+ratio_g_active;1.04;—;полёт;1 = g
+rms_flight_active;0.25;мм;полёт;параболы свободного полёта
 table_period_active;1.623;с видео;фаза стола;по переходам
 table_freq_active;9.86;Гц;×k;
 table_stroke_active;16.3;мм;активная часть;медиана локальных ходов
-sample_impacts;5;шт;образец;305…320 с
-sample_e_median;—;—;образец;валидных 0
-sample_k_traj;16.79;—;образец;
-sample_acc_real;-8.91;м/с²;образец;
+sample_impacts;5;шт;образец;30…45 с
+sample_e_median;0.426;—;образец;валидных 1
+sample_k_traj;15.01;—;образец;
+sample_acc_real;-11.14;м/с²;образец;

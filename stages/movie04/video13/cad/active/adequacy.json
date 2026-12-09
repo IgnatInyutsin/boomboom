@@ -2,8 +2,8 @@
  "dir": "/home/ignat/projects/boomboom/stages/movie04/video13",
  "prefix": "active",
  "window": [
-  305.0,
-  320.0
+  30.0,
+  45.0
  ],
  "video": "video13.mp4",
  "overall": "WARN",
@@ -35,10 +35,10 @@
    "name": "непрерывность трека",
    "status": "OK",
    "value": {
-    "p95_jump_px": 16.159399999999998,
-    "max_jump_px": 46.846000000000004,
-    "p95_over_r": 1.0099624999999999,
-    "max_over_r": 2.9278750000000002
+    "p95_jump_px": 6.0,
+    "max_jump_px": 21.0,
+    "p95_over_r": 0.375,
+    "max_over_r": 1.3125
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -47,12 +47,12 @@
    "name": "покрытие шарика",
    "status": "OK",
    "value": {
-    "valid_frac": 1.0,
-    "n_valid": 434,
-    "n_absent": 0,
-    "n_interp": 76,
-    "first_valid_s": 305.00772,
-    "last_valid_s": 319.97636
+    "valid_frac": 0.8525345622119815,
+    "n_valid": 370,
+    "n_absent": 61,
+    "n_interp": 3,
+    "first_valid_s": 30.00643,
+    "last_valid_s": 44.90593
    },
    "criterion": "valid_frac >= 0.3; ниже 0.05 — FAIL",
    "note": ""
@@ -61,9 +61,9 @@
    "name": "шарик выше платформы",
    "status": "OK",
    "value": {
-    "frac_above_2mm": 0.7419354838709677,
-    "gap_median_mm": 8.904,
-    "max_contact_run_s": 1.3827999999989515
+    "frac_above_2mm": 0.8702702702702703,
+    "gap_median_mm": 8.986,
+    "max_contact_run_s": 0.20742000000001326
    },
    "criterion": "доля кадров gap>2 мм >= 0.5; непрерывное касание <= 2 с",
    "note": ""
@@ -72,11 +72,11 @@
    "name": "параболичность полёта",
    "status": "OK",
    "value": {
-    "n_flights": 7,
-    "rms_median_mm": 0.6243,
+    "n_flights": 8,
+    "rms_median_mm": 0.4361,
     "acc_range": [
-     -55.9678,
-     -1.292
+     -68.2131,
+     -15.1193
     ]
    },
    "criterion": "RMS медиана <= 1.5 мм (WARN до 2.5)",
@@ -86,9 +86,9 @@
    "name": "ускорение полёта vs g",
    "status": "OK",
    "value": {
-    "acc_video_mm_s2": -34.78769296288066,
-    "acc_real_mm_s2": -8905.64939849745,
-    "ratio_to_g": 0.9078133943422476,
+    "acc_video_mm_s2": -43.520936392221,
+    "acc_real_mm_s2": -11141.359716408577,
+    "ratio_to_g": 1.1357145480538815,
     "k": 16.0
    },
    "criterion": "|a_real|/g в [0.75, 1.3]; WARN до [0.6, 1.6]",
@@ -99,8 +99,8 @@
    "status": "OK",
    "value": {
     "k": 16.0,
-    "k_traj": 16.792744857444532,
-    "ratio": 1.0495465535902833
+    "k_traj": 15.01361891630694,
+    "ratio": 0.9383511822691838
    },
    "criterion": "|k_traj/k-1| <= 0.15; WARN до 0.25",
    "note": ""
@@ -111,8 +111,8 @@
    "value": {
     "s_px_per_mm": 3.2,
     "ball_r_px": 16.0,
-    "s_required_by_g": 2.9050028618951926,
-    "ratio": 1.1015479681532412
+    "s_required_by_g": 3.634286553772421,
+    "ratio": 0.880502941265975
    },
    "criterion": "g/|a_real| в [0.75, 1.3]; вне — масштаб по видимому шарику сомнителен",
    "note": ""
@@ -124,7 +124,7 @@
     "period_video_s": 1.664,
     "freq_video_hz": 0.6009615384615384,
     "freq_real_hz": 9.615384615384615,
-    "period_track_s": 1.5556499999988205
+    "period_track_s": 1.5210800000000972
    },
    "criterion": "реально 5.0..15.0 Гц при k=16.0",
    "note": ""
@@ -133,20 +133,20 @@
    "name": "период: калибровка vs трек",
    "status": "OK",
    "value": {
-    "rel_diff": 0.0651141826930165
+    "rel_diff": 0.08588942307686459
    },
    "criterion": "расхождение <= 10 %",
    "note": ""
   },
   {
    "name": "e ударов",
-   "status": "WARN",
+   "status": "OK",
    "value": {
     "n_impacts": 5,
-    "n_e_valid": 0,
-    "e_median": NaN,
-    "e_min": null,
-    "e_max": null
+    "n_e_valid": 1,
+    "e_median": 0.4261,
+    "e_min": 0.4261,
+    "e_max": 0.4261
    },
    "criterion": "медиана e в [0.2, 0.9]; e — при надёжных скоростях до/после",
    "note": ""
@@ -155,10 +155,10 @@
    "name": "интервалы ударов",
    "status": "OK",
    "value": {
-    "median_s": 3.1517800000000022,
-    "min_s": 0.7932999999999879,
-    "max_s": 5.762699999999995,
-    "rate_video_hz": 0.31728102849818174
+    "median_s": 2.747399999999999,
+    "min_s": 1.3240899999999982,
+    "max_s": 3.3461300000000023,
+    "rate_video_hz": 0.36398049064570154
    },
    "criterion": "информационно",
    "note": ""
@@ -169,7 +169,7 @@
    "value": {
     "selected_series": 0,
     "near_miss": 0,
-    "valid_intervals": 0,
+    "valid_intervals": 1,
     "impact_count": 5
    },
    "criterion": ">= 3 ударов, dt/T ±10 %, фаза ±20°; наличие серий желательно",
