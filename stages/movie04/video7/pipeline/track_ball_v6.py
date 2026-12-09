@@ -250,6 +250,9 @@ class Tracker:
                 prior = None
         if prior is not None:
             px, py = float(prior[0]), float(prior[1])
+            wimg = gray.shape[1]
+            if not (0.15 * wimg < px < 0.85 * wimg):
+                prior = None
             # локальное уточнение вокруг prior; без ухода на трубку
             cands = disc_peaks(gray, e, px, py, self.r,
                                dx=min(12.0, self.x_tol), dy=18.0,
@@ -258,13 +261,17 @@ class Tracker:
                      min(12.0, self.x_tol))
             if c is not None:
                 cx, cy = center_from_blob(c, self.r, self.x_shift)
-                if abs(cx - px) <= 12 and abs(cy - py) <= 18:
+                if not (0.38 * gray.shape[1] < cx < 0.56 * gray.shape[1]):
+                    c = None
+                if c is not None and abs(cx - px) <= 12 and abs(cy - py) <= 18:
                     self.x, self.y = cx, cy
                     self.vx = self.vy = 0.0
                     c = dict(c); c['cx'], c['cy'] = cx, cy
                     return c
             m = measure_1d(gray, px, py, e, self.r, self.u_min, self.u_max,
                            ysearch=14.0)
+            if m is not None and not (0.38 * gray.shape[1] < m['cx'] < 0.56 * gray.shape[1]):
+                m = None
             if m is not None and abs(m['cy'] - py) <= 14:
                 self.x, self.y = m['cx'], m['cy']
                 self.vx = self.vy = 0.0
@@ -344,10 +351,14 @@ class Tracker:
             if c is None:
                 m = measure_1d(gray, px, py, e, self.r, self.u_min, self.u_max,
                                ysearch=max(16.0, 0.9 * self.r))
+                if m is not None and not (0.38 * gray.shape[1] < m['cx'] < 0.56 * gray.shape[1]):
+                    m = None
                 if m is None:
                     m = measure_1d(gray, self.x, self.y + np.clip(self.vy, -8, 8),
                                    e, self.r, self.u_min, self.u_max,
                                    ysearch=max(18.0, 1.1 * self.r))
+                    if m is not None and not (0.38 * gray.shape[1] < m['cx'] < 0.56 * gray.shape[1]):
+                        m = None
                 if m is None:
                     return None
                 c = m
@@ -358,6 +369,8 @@ class Tracker:
                 self.hold = 0
                 return c
         cx, cy = center_from_blob(c, self.r, self.x_shift)
+        if not (0.38 * gray.shape[1] < cx < 0.56 * gray.shape[1]):
+            return None
         if abs(cx - self.x) <= 8:
             cx = 0.5 * cx + 0.5 * self.x
         dx = cx - self.x

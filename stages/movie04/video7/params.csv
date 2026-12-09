@@ -17,12 +17,12 @@ table_period;2.0300;с видео;config/track;принят по треку кр
 table_freq_real;7.882;Гц;×k;требование 5…15 Гц
 table_stroke;19.16;мм;трекинг;ход дна выемки
 impacts_full;174;шт;анализ;весь файл
-e_median_full;0.598;—;удары;валидных 84
+e_median_full;0.611;—;удары;валидных 81
 impacts_15s;4;шт;анализ;валидационное окно
 e_median_15s;0.546;—;удары;валидных 1
 acc_real_15s;-12.080;м/с²;полёт;
 k_traj_15s;14.42;—;полёт;диагностика
-valid_frac_full;0.992;—;трекинг;доля кадров с шариком
+valid_frac_full;0.995;—;трекинг;доля кадров с шариком
 series_min_impacts;3;шт;config;порог серии
 series_full;4;шт;movie02_exp;серии через 1T
 series_min4;0;шт;movie02_exp;серии при пороге 4
@@ -32,11 +32,11 @@ validate_verdict;WARN;—;check_adequacy;окно 500…515 с
 full_verdict;FAIL;—;check_adequacy;полное видео
 active_interval;0.0…520.0;с;config.json;активная часть
 impacts_active;174;шт;анализ;активная часть
-e_median_active;0.598;—;удары;валидных 84
-k_traj_active;14.09;—;полёт;диагностика
-acc_real_active;-12.65;м/с²;полёт;
-ratio_g_active;1.29;—;полёт;1 = g
-rms_flight_active;0.55;мм;полёт;параболы свободного полёта
+e_median_active;0.611;—;удары;валидных 81
+k_traj_active;14.12;—;полёт;диагностика
+acc_real_active;-12.59;м/с²;полёт;
+ratio_g_active;1.28;—;полёт;1 = g
+rms_flight_active;0.54;мм;полёт;параболы свободного полёта
 table_period_active;1.981;с видео;фаза стола;по переходам
 table_freq_active;8.08;Гц;×k;
 table_stroke_active;12.5;мм;активная часть;медиана локальных ходов
