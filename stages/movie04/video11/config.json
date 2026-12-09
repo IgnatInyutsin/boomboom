@@ -20,9 +20,9 @@
   "overrides": {
    "table_edge_y": 678.0,
    "table_polarity": 1,
-   "ball_x": 350,
-   "ball_r_px": 13,
-   "s_px_per_mm": 2.6,
+   "ball_x": 355,
+   "ball_r_px": 17,
+   "s_px_per_mm": 3.4,
    "table_period_s": 1.5,
    "table_freq_hz": 0.6666666666666666,
    "table_edge_y_min": 620,
@@ -52,8 +52,8 @@
   "enabled": true,
   "x_ref": 350,
   "ball_x": 350,
-  "ball_r_px": 13,
-  "s_px_per_mm": 2.6,
+  "ball_r_px": 17,
+  "s_px_per_mm": 3.4,
   "u_max": 260,
   "u_min": 10,
   "x_tol": 30,
@@ -67,8 +67,8 @@
  "samples": [
   {
    "name": "active",
-   "t0": 426.0,
-   "t1": 441.0
+   "t0": 60.0,
+   "t1": 75.0
   }
  ],
  "series": {

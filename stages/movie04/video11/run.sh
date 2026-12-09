@@ -1,3 +1,4 @@
 #!/bin/bash
-echo "video11: FAIL — трек шара/трубки без свободного полёта; см. Report.md"
-exit 0
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/pipeline/process_original.py" 11 526 355 17 3.4 1.5 260 30 "$@"
