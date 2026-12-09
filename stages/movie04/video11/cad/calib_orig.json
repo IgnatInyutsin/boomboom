@@ -1,0 +1,33 @@
+{
+ "video": "video11.mp4",
+ "video_path": "/home/ignat/projects/boomboom/measurement/video11.mp4",
+ "t0": 20.0,
+ "t1": 526.0,
+ "width": 720,
+ "height": 1280,
+ "fps": 29.958021117869865,
+ "n_frames": 16072,
+ "table_edge_y": 697.397,
+ "table_polarity": 1,
+ "table_period_s": 1.5,
+ "table_freq_hz": 0.6666666666666666,
+ "ball_x": 350,
+ "ball_r_px": 13,
+ "s_px_per_mm": 2.6,
+ "ball_diameter_mm": 10.0,
+ "slow_motion_k": 16.0,
+ "tilt": {
+  "video": "video11.mp4",
+  "t0": 0.0,
+  "t1": 526.0,
+  "x_ref": 350.0,
+  "angle_median_deg": 2.4502,
+  "angle_std_deg": 1.1583080549693887,
+  "angle_mad_deg": 0.7245000000000001,
+  "n_valid": 15758,
+  "n_frames": 15758,
+  "n_interp": 0,
+  "edge_y_min": 621.088,
+  "edge_y_max": 702.884
+ }
+}
