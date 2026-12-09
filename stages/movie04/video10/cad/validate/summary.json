@@ -1,0 +1,41 @@
+{
+ "video": "video10.mp4",
+ "t0": 20.0,
+ "t1": 35.0,
+ "n_frames": 450,
+ "fps": 29.9723521860063,
+ "s_px_per_mm": 3.2,
+ "ball_r_px": 16.0,
+ "table_period_s": 1.81,
+ "table_freq_hz": 0.5524861878453039,
+ "table_stroke_mm": 55.38968750000002,
+ "recess_model": "Y_rec = Y_edge + (r - u0); u0 = min height of center above edge",
+ "contact_u0_px": 66.46200000000005,
+ "recess_offset_px": -50.462000000000046,
+ "n_valid_ball": 450,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 18,
+ "first_valid_s": 20.01845,
+ "last_valid_s": 34.99892,
+ "n_impacts": 2,
+ "impact_rate_hz": 0.13350715965520443,
+ "e_median": 0.7725730999718234,
+ "n_e_valid": 1,
+ "slow_motion_k": 16.0,
+ "k_trajectory": 14.66858506877437,
+ "acc_video_median_mm_s2": -45.5924110751082,
+ "acc_video_mad": 0.0,
+ "acc_real_median_mm_s2": -11671.6572352277,
+ "n_flight_fits": 1,
+ "flight_fits": [
+  {
+   "acc": -45.5924,
+   "n": 40,
+   "rms": 0.6545,
+   "t0": 27.559,
+   "t1": 28.86
+  }
+ ],
+ "ball_fit_rms_median": NaN
+}
