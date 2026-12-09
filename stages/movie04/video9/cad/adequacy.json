@@ -13,8 +13,8 @@
    "status": "OK",
    "value": {
     "frame_rows": 14385,
-    "measurement_impact_rows": 126,
-    "impacts_csv": 126,
+    "measurement_impact_rows": 70,
+    "impacts_csv": 70,
     "summary_n_frames": 14385,
     "analysis_n_frames": 14385
    },
@@ -33,12 +33,12 @@
   },
   {
    "name": "непрерывность трека",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "p95_jump_px": 15.790649999999987,
-    "max_jump_px": 67.30999999999995,
-    "p95_over_r": 1.0527099999999991,
-    "max_over_r": 4.487333333333329
+    "p95_jump_px": 5.0,
+    "max_jump_px": 20.0,
+    "p95_over_r": 0.3125,
+    "max_over_r": 1.25
    },
    "criterion": "p95 <= 1.5r, max <= 3.5r",
    "note": ""
@@ -47,10 +47,10 @@
    "name": "покрытие шарика",
    "status": "OK",
    "value": {
-    "valid_frac": 0.9990267639902677,
-    "n_valid": 14371,
-    "n_absent": 0,
-    "n_interp": 1958,
+    "valid_frac": 0.7993048314216198,
+    "n_valid": 11498,
+    "n_absent": 2887,
+    "n_interp": 315,
     "first_valid_s": 20.02006,
     "last_valid_s": 499.96763
    },
@@ -59,11 +59,11 @@
   },
   {
    "name": "шарик выше платформы",
-   "status": "WARN",
+   "status": "OK",
    "value": {
-    "frac_above_2mm": 0.7336302275415768,
-    "gap_median_mm": 13.217,
-    "max_contact_run_s": 2.0021999999994478
+    "frac_above_2mm": 0.714646025395721,
+    "gap_median_mm": 10.163499999999999,
+    "max_contact_run_s": 1.3347999999996318
    },
    "criterion": "доля кадров gap>2 мм >= 0.5; непрерывное касание <= 2 с",
    "note": ""
@@ -72,11 +72,11 @@
    "name": "параболичность полёта",
    "status": "OK",
    "value": {
-    "n_flights": 140,
-    "rms_median_mm": 0.2367,
+    "n_flights": 192,
+    "rms_median_mm": 0.2079,
     "acc_range": [
-     -139.3521,
-     -0.2742
+     -83.6823,
+     -9.4235
     ]
    },
    "criterion": "RMS медиана <= 1.5 мм (WARN до 2.5)",
@@ -86,9 +86,9 @@
    "name": "ускорение полёта vs g",
    "status": "OK",
    "value": {
-    "acc_video_mm_s2": -31.02534301996502,
-    "acc_real_mm_s2": -7942.487813111045,
-    "ratio_to_g": 0.8096317852304837,
+    "acc_video_mm_s2": -43.27169392598837,
+    "acc_real_mm_s2": -11077.553645053024,
+    "ratio_to_g": 1.1292103613713582,
     "k": 16.0
    },
    "criterion": "|a_real|/g в [0.75, 1.3]; WARN до [0.6, 1.6]",
@@ -99,8 +99,8 @@
    "status": "OK",
    "value": {
     "k": 16.0,
-    "k_traj": 17.78181992160317,
-    "ratio": 1.111363745100198
+    "k_traj": 15.0567956221206,
+    "ratio": 0.9410497263825375
    },
    "criterion": "|k_traj/k-1| <= 0.15; WARN до 0.25",
    "note": ""
@@ -109,10 +109,10 @@
    "name": "масштаб: шарик vs g",
    "status": "OK",
    "value": {
-    "s_px_per_mm": 3.0,
-    "ball_r_px": 15.0,
-    "s_required_by_g": 2.428895355691451,
-    "ratio": 1.2351293739231382
+    "s_px_per_mm": 3.2,
+    "ball_r_px": 16.0,
+    "s_required_by_g": 3.6134731563883467,
+    "ratio": 0.8855745875246487
    },
    "criterion": "g/|a_real| в [0.75, 1.3]; вне — масштаб по видимому шарику сомнителен",
    "note": ""
@@ -142,11 +142,11 @@
    "name": "e ударов",
    "status": "OK",
    "value": {
-    "n_impacts": 126,
-    "n_e_valid": 27,
-    "e_median": 0.4232,
-    "e_min": -0.0221,
-    "e_max": 1.257
+    "n_impacts": 70,
+    "n_e_valid": 19,
+    "e_median": 0.8543,
+    "e_min": 0.0804,
+    "e_max": 1.2399
    },
    "criterion": "медиана e в [0.2, 0.9]; e — при надёжных скоростях до/после",
    "note": ""
@@ -155,10 +155,10 @@
    "name": "интервалы ударов",
    "status": "OK",
    "value": {
-    "median_s": 1.6666699999999999,
-    "min_s": 0.2773200000000031,
-    "max_s": 59.26526000000001,
-    "rate_video_hz": 0.5999988000024
+    "median_s": 3.6601499999999874,
+    "min_s": 1.3851600000000417,
+    "max_s": 67.29744,
+    "rate_video_hz": 0.2732128464680419
    },
    "criterion": "информационно",
    "note": ""
@@ -167,10 +167,10 @@
    "name": "серии через 1T",
    "status": "OK",
    "value": {
-    "selected_series": 5,
+    "selected_series": 4,
     "near_miss": 0,
-    "valid_intervals": 30,
-    "impact_count": 126
+    "valid_intervals": 18,
+    "impact_count": 70
    },
    "criterion": ">= 3 ударов, dt/T ±10 %, фаза ±20°; наличие серий желательно",
    "note": ""
@@ -235,7 +235,7 @@
   "near_phase_max": 25.0
  },
  "series": {
-  "selected": 5,
+  "selected": 4,
   "near_miss": 0
  },
  "baseline": {
