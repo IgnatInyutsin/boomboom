@@ -1,0 +1,1019 @@
+{
+  "method": {
+    "gap": "(table_edge_y - ball_center_y - u0)/s, SavGol(5,2) within finite segments",
+    "gap_threshold_mm": 2.0,
+    "flight_min_s": 0.35,
+    "fit_rms_max_mm": 1.0,
+    "acc_range_mm_s2": [
+      -70.0,
+      -25.0
+    ],
+    "contact_gap_max_s": 0.3,
+    "approach_min_mm_s": 25.0,
+    "table_fit_half_s": 0.3,
+    "e_formula": "(v_ball_post - v_table) / (v_table - v_ball_pre)",
+    "contact_time": "min smoothed gap between the two free-flight fits",
+    "stored_e_used": false
+  },
+  "per_video": [
+    {
+      "video": "video1",
+      "error": null,
+      "stats": {
+        "n": 11,
+        "mean": 0.4814527272727273,
+        "var_sample": 0.029159495541818188,
+        "var_population": 0.026508632310743806,
+        "std_sample": 0.17076151657155716,
+        "std_population": 0.162814717733821,
+        "median": 0.44988,
+        "min": 0.31015,
+        "max": 0.85943,
+        "ci95_t": [
+          0.3667335794801869,
+          0.5961718750652677
+        ]
+      },
+      "used_ids": [
+        20,
+        25,
+        26,
+        28,
+        64,
+        65,
+        68,
+        86,
+        88,
+        90,
+        93
+      ],
+      "used_times": [
+        87.00033,
+        114.70044,
+        117.76712,
+        122.46713,
+        205.90079,
+        207.50079,
+        214.10082,
+        268.16769,
+        269.60103,
+        283.83442,
+        301.50115
+      ],
+      "rejection": {
+        "n_candidates": 58,
+        "used": 11,
+        "pre_fit_missing": 8,
+        "post_fit_missing": 13,
+        "pre_flight_failed": 37,
+        "post_flight_failed": 36,
+        "other": 0
+      }
+    },
+    {
+      "video": "video2",
+      "error": null,
+      "stats": {
+        "n": 8,
+        "mean": 0.33306625,
+        "var_sample": 0.02351296285535714,
+        "var_population": 0.020573842498437498,
+        "std_sample": 0.15333937151089783,
+        "std_population": 0.14343584802425613,
+        "median": 0.28345,
+        "min": 0.14868,
+        "max": 0.56439,
+        "ci95_t": [
+          0.20487132730733854,
+          0.4612611726926615
+        ]
+      },
+      "used_ids": [
+        28,
+        29,
+        30,
+        39,
+        71,
+        72,
+        77,
+        91
+      ],
+      "used_times": [
+        131.44265,
+        133.36102,
+        135.45067,
+        155.14823,
+        220.4756,
+        222.56525,
+        235.2402,
+        276.00558
+      ],
+      "rejection": {
+        "n_candidates": 81,
+        "used": 8,
+        "pre_fit_missing": 16,
+        "post_fit_missing": 28,
+        "pre_flight_failed": 64,
+        "post_flight_failed": 70,
+        "other": 0
+      }
+    },
+    {
+      "video": "video3",
+      "error": null,
+      "stats": {
+        "n": 6,
+        "mean": 0.32795166666666664,
+        "var_sample": 0.008760391536666667,
+        "var_population": 0.007300326280555556,
+        "std_sample": 0.09359696328763378,
+        "std_population": 0.08544194684436654,
+        "median": 0.29059,
+        "min": 0.25203,
+        "max": 0.49605,
+        "ci95_t": [
+          0.22972767760658772,
+          0.42617565572674554
+        ]
+      },
+      "used_ids": [
+        32,
+        37,
+        41,
+        43,
+        50,
+        55
+      ],
+      "used_times": [
+        88.61843,
+        102.38308,
+        118.0557,
+        121.19022,
+        134.6823,
+        144.56286
+      ],
+      "rejection": {
+        "n_candidates": 53,
+        "used": 6,
+        "pre_fit_missing": 11,
+        "post_fit_missing": 14,
+        "pre_flight_failed": 39,
+        "post_flight_failed": 38,
+        "other": 0
+      }
+    },
+    {
+      "video": "video4",
+      "error": null,
+      "stats": {
+        "n": 10,
+        "mean": 0.6360279999999999,
+        "var_sample": 0.24682210101777777,
+        "var_population": 0.222139890916,
+        "std_sample": 0.49681193727383177,
+        "std_population": 0.4713171871638037,
+        "median": 0.46779499999999996,
+        "min": 0.23413,
+        "max": 1.95311,
+        "ci95_t": [
+          0.28063014970249966,
+          0.9914258502975002
+        ]
+      },
+      "used_ids": [
+        8,
+        9,
+        13,
+        18,
+        25,
+        26,
+        27,
+        38,
+        47,
+        52
+      ],
+      "used_times": [
+        138.27824,
+        140.3812,
+        152.17157,
+        165.47882,
+        177.51051,
+        180.54429,
+        183.33674,
+        210.22705,
+        235.0144,
+        246.97714
+      ],
+      "rejection": {
+        "n_candidates": 23,
+        "used": 10,
+        "pre_fit_missing": 2,
+        "post_fit_missing": 5,
+        "pre_flight_failed": 7,
+        "post_flight_failed": 10,
+        "other": 0
+      }
+    },
+    {
+      "video": "video5",
+      "error": null,
+      "stats": {
+        "n": 1,
+        "mean": 1.06155,
+        "var_sample": null,
+        "var_population": 0.0,
+        "std_sample": null,
+        "std_population": 0.0,
+        "median": 1.06155,
+        "min": 1.06155,
+        "max": 1.06155,
+        "ci95_t": null
+      },
+      "used_ids": [
+        13
+      ],
+      "used_times": [
+        33.63163
+      ],
+      "rejection": {
+        "n_candidates": 22,
+        "used": 1,
+        "pre_fit_missing": 4,
+        "post_fit_missing": 7,
+        "pre_flight_failed": 12,
+        "post_flight_failed": 16,
+        "other": 0
+      }
+    },
+    {
+      "video": "video6",
+      "error": null,
+      "stats": {
+        "n": 0,
+        "mean": null,
+        "var_sample": null,
+        "var_population": null,
+        "std_sample": null,
+        "std_population": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "used_ids": [],
+      "used_times": [],
+      "rejection": {
+        "n_candidates": 38,
+        "used": 0,
+        "pre_fit_missing": 23,
+        "post_fit_missing": 22,
+        "pre_flight_failed": 37,
+        "post_flight_failed": 37,
+        "other": 0
+      }
+    },
+    {
+      "video": "video7",
+      "error": null,
+      "stats": {
+        "n": 9,
+        "mean": 0.39309666666666665,
+        "var_sample": 0.013343597325,
+        "var_population": 0.0118609754,
+        "std_sample": 0.11551448967553811,
+        "std_population": 0.10890810529983523,
+        "median": 0.41703,
+        "min": 0.16735,
+        "max": 0.50617,
+        "ci95_t": [
+          0.3043043697107367,
+          0.4818889636225966
+        ]
+      },
+      "used_ids": [
+        24,
+        54,
+        68,
+        74,
+        81,
+        108,
+        111,
+        112,
+        140
+      ],
+      "used_times": [
+        78.28885,
+        143.07611,
+        182.76468,
+        199.80322,
+        221.39897,
+        300.84413,
+        308.53017,
+        310.46869,
+        390.83209
+      ],
+      "rejection": {
+        "n_candidates": 157,
+        "used": 9,
+        "pre_fit_missing": 29,
+        "post_fit_missing": 62,
+        "pre_flight_failed": 105,
+        "post_flight_failed": 132,
+        "other": 0
+      }
+    },
+    {
+      "video": "video8",
+      "error": null,
+      "stats": {
+        "n": 5,
+        "mean": 0.5334899999999999,
+        "var_sample": 0.12852591749999998,
+        "var_population": 0.10282073399999998,
+        "std_sample": 0.35850511502627125,
+        "std_population": 0.3206567229920495,
+        "median": 0.60973,
+        "min": 0.1177,
+        "max": 1.03114,
+        "ci95_t": [
+          0.0883471054999796,
+          0.9786328945000202
+        ]
+      },
+      "used_ids": [
+        27,
+        56,
+        88,
+        113,
+        128
+      ],
+      "used_times": [
+        129.60636,
+        225.89901,
+        369.07636,
+        411.8011,
+        454.08258
+      ],
+      "rejection": {
+        "n_candidates": 100,
+        "used": 5,
+        "pre_fit_missing": 23,
+        "post_fit_missing": 43,
+        "pre_flight_failed": 78,
+        "post_flight_failed": 87,
+        "other": 0
+      }
+    },
+    {
+      "video": "video9",
+      "error": null,
+      "stats": {
+        "n": 17,
+        "mean": 0.8566611764705881,
+        "var_sample": 0.24362125326102946,
+        "var_population": 0.2292905913044983,
+        "std_sample": 0.49358003734047984,
+        "std_population": 0.47884297144731935,
+        "median": 0.76943,
+        "min": 0.09676,
+        "max": 1.98993,
+        "ci95_t": [
+          0.602885738304082,
+          1.1104366146370943
+        ]
+      },
+      "used_ids": [
+        8,
+        19,
+        29,
+        33,
+        36,
+        37,
+        38,
+        41,
+        41,
+        42,
+        44,
+        44,
+        46,
+        46,
+        47,
+        48,
+        58
+      ],
+      "used_times": [
+        42.37579,
+        82.78295,
+        123.42367,
+        135.33561,
+        163.09676,
+        172.27262,
+        185.95299,
+        201.43517,
+        203.17024,
+        216.78388,
+        238.33882,
+        240.27409,
+        250.75125,
+        255.4226,
+        266.30017,
+        278.97954,
+        320.05403
+      ],
+      "rejection": {
+        "n_candidates": 58,
+        "used": 17,
+        "pre_fit_missing": 2,
+        "post_fit_missing": 2,
+        "pre_flight_failed": 16,
+        "post_flight_failed": 24,
+        "other": 0
+      }
+    },
+    {
+      "video": "video10",
+      "error": null,
+      "stats": {
+        "n": 14,
+        "mean": 0.4206464285714286,
+        "var_sample": 0.09494657697857142,
+        "var_population": 0.08816467862295918,
+        "std_sample": 0.30813402437668486,
+        "std_population": 0.2969253755120286,
+        "median": 0.33353999999999995,
+        "min": 0.21013,
+        "max": 1.43734,
+        "ci95_t": [
+          0.24273513968479862,
+          0.5985577174580585
+        ]
+      },
+      "used_ids": [
+        17,
+        18,
+        19,
+        28,
+        31,
+        33,
+        35,
+        36,
+        42,
+        53,
+        54,
+        59,
+        60,
+        61
+      ],
+      "used_times": [
+        96.98938,
+        98.82441,
+        100.75953,
+        117.90866,
+        131.68803,
+        135.69172,
+        141.5638,
+        143.59901,
+        161.64897,
+        189.50798,
+        191.64328,
+        199.28366,
+        201.35223,
+        203.38744
+      ],
+      "rejection": {
+        "n_candidates": 50,
+        "used": 14,
+        "pre_fit_missing": 10,
+        "post_fit_missing": 12,
+        "pre_flight_failed": 25,
+        "post_flight_failed": 29,
+        "other": 0
+      }
+    },
+    {
+      "video": "video11",
+      "error": null,
+      "stats": {
+        "n": 17,
+        "mean": 0.5858941176470589,
+        "var_sample": 0.1677512626757353,
+        "var_population": 0.15788354134186852,
+        "std_sample": 0.40957448977656713,
+        "std_population": 0.3973456195075875,
+        "median": 0.44517,
+        "min": 0.01472,
+        "max": 1.37894,
+        "ci95_t": [
+          0.37531034654293716,
+          0.7964778887511806
+        ]
+      },
+      "used_ids": [
+        1,
+        1,
+        23,
+        26,
+        33,
+        36,
+        37,
+        40,
+        42,
+        47,
+        54,
+        57,
+        64,
+        76,
+        78,
+        85,
+        89
+      ],
+      "used_times": [
+        25.70263,
+        27.50515,
+        99.1721,
+        108.61866,
+        126.74402,
+        134.32129,
+        136.55775,
+        141.69828,
+        148.04049,
+        157.5538,
+        176.24662,
+        189.76554,
+        211.09538,
+        299.25208,
+        327.29131,
+        470.02437,
+        523.4992
+      ],
+      "rejection": {
+        "n_candidates": 55,
+        "used": 17,
+        "pre_fit_missing": 3,
+        "post_fit_missing": 14,
+        "pre_flight_failed": 23,
+        "post_flight_failed": 32,
+        "other": 0
+      }
+    },
+    {
+      "video": "video12",
+      "error": null,
+      "stats": {
+        "n": 20,
+        "mean": 0.5290305,
+        "var_sample": 0.12140276294184207,
+        "var_population": 0.11533262479474997,
+        "std_sample": 0.3484289926826441,
+        "std_population": 0.33960657354466794,
+        "median": 0.430585,
+        "min": 0.00898,
+        "max": 1.47807,
+        "ci95_t": [
+          0.3659607118101418,
+          0.6921002881898581
+        ]
+      },
+      "used_ids": [
+        12,
+        21,
+        33,
+        35,
+        36,
+        39,
+        52,
+        53,
+        71,
+        72,
+        78,
+        87,
+        88,
+        89,
+        90,
+        95,
+        95,
+        98,
+        99,
+        100
+      ],
+      "used_times": [
+        62.65748,
+        96.08155,
+        139.98234,
+        145.2207,
+        151.10117,
+        162.15241,
+        194.79918,
+        196.59036,
+        232.0084,
+        237.44953,
+        253.29977,
+        271.14397,
+        273.13792,
+        274.9291,
+        280.03228,
+        290.67796,
+        292.26637,
+        305.24397,
+        307.06894,
+        308.86012
+      ],
+      "rejection": {
+        "n_candidates": 79,
+        "used": 20,
+        "pre_fit_missing": 10,
+        "post_fit_missing": 16,
+        "pre_flight_failed": 43,
+        "post_flight_failed": 51,
+        "other": 0
+      }
+    },
+    {
+      "video": "video13",
+      "error": null,
+      "stats": {
+        "n": 7,
+        "mean": 0.35632428571428576,
+        "var_sample": 0.023169455795238093,
+        "var_population": 0.01985953353877551,
+        "std_sample": 0.15221516282958833,
+        "std_population": 0.14092385723778464,
+        "median": 0.32694,
+        "min": 0.15649,
+        "max": 0.63491,
+        "ci95_t": [
+          0.21554873954180218,
+          0.4970998318867693
+        ]
+      },
+      "used_ids": [
+        16,
+        19,
+        20,
+        21,
+        37,
+        45,
+        50
+      ],
+      "used_times": [
+        70.72943,
+        77.43594,
+        79.3027,
+        80.99661,
+        143.04907,
+        192.51819,
+        215.3687
+      ],
+      "rejection": {
+        "n_candidates": 36,
+        "used": 7,
+        "pre_fit_missing": 3,
+        "post_fit_missing": 5,
+        "pre_flight_failed": 15,
+        "post_flight_failed": 24,
+        "other": 0
+      }
+    }
+  ],
+  "overall": {
+    "n": 125,
+    "mean": 0.53634192,
+    "var_sample": 0.1370137049140258,
+    "var_population": 0.13591759527471362,
+    "std_sample": 0.370153623397132,
+    "std_population": 0.3686700357700821,
+    "median": 0.43171,
+    "min": 0.00898,
+    "max": 1.98993,
+    "ci95_t": [
+      0.47081281138154313,
+      0.601871028618457
+    ],
+    "ci95_bootstrap": [
+      0.475326822,
+      0.6038320880000001
+    ],
+    "bounded_0_1": {
+      "n": 109,
+      "mean": 0.4215071559633028,
+      "var_sample": 0.038437087985355084,
+      "var_population": 0.03808445415062705,
+      "std_sample": 0.19605378850038854,
+      "std_population": 0.1951523869970005,
+      "median": 0.41621,
+      "min": 0.00898,
+      "max": 0.94944,
+      "ci95_t": [
+        0.38428481765974626,
+        0.45872949426685933
+      ],
+      "ci95_bootstrap": [
+        0.3855932798165138,
+        0.45915007568807337
+      ]
+    },
+    "outliers_mad": [
+      {
+        "video": "video10",
+        "id": 42,
+        "t_video": 161.64897,
+        "e": 1.43734,
+        "robust_z": 4.452
+      },
+      {
+        "video": "video11",
+        "id": 33,
+        "t_video": 126.74402,
+        "e": 1.37894,
+        "robust_z": 4.193
+      },
+      {
+        "video": "video12",
+        "id": 78,
+        "t_video": 253.29977,
+        "e": 1.47807,
+        "robust_z": 4.632
+      },
+      {
+        "video": "video4",
+        "id": 26,
+        "t_video": 180.54429,
+        "e": 1.95311,
+        "robust_z": 6.735
+      },
+      {
+        "video": "video9",
+        "id": 19,
+        "t_video": 82.78295,
+        "e": 1.25233,
+        "robust_z": 3.633
+      },
+      {
+        "video": "video9",
+        "id": 29,
+        "t_video": 123.42367,
+        "e": 1.76346,
+        "robust_z": 5.895
+      },
+      {
+        "video": "video9",
+        "id": 33,
+        "t_video": 135.33561,
+        "e": 1.98993,
+        "robust_z": 6.898
+      }
+    ],
+    "e_gt_1": [
+      {
+        "video": "video10",
+        "id": 42,
+        "t_video": 161.64897,
+        "e": 1.43734,
+        "sigma_e": 0.16981
+      },
+      {
+        "video": "video11",
+        "id": 26,
+        "t_video": 108.61866,
+        "e": 1.05407,
+        "sigma_e": 0.05027
+      },
+      {
+        "video": "video11",
+        "id": 33,
+        "t_video": 126.74402,
+        "e": 1.37894,
+        "sigma_e": 0.04449
+      },
+      {
+        "video": "video11",
+        "id": 36,
+        "t_video": 134.32129,
+        "e": 1.16895,
+        "sigma_e": 0.02515
+      },
+      {
+        "video": "video11",
+        "id": 76,
+        "t_video": 299.25208,
+        "e": 1.22055,
+        "sigma_e": 0.02268
+      },
+      {
+        "video": "video12",
+        "id": 78,
+        "t_video": 253.29977,
+        "e": 1.47807,
+        "sigma_e": 0.01848
+      },
+      {
+        "video": "video12",
+        "id": 87,
+        "t_video": 271.14397,
+        "e": 1.00361,
+        "sigma_e": 0.03458
+      },
+      {
+        "video": "video4",
+        "id": 26,
+        "t_video": 180.54429,
+        "e": 1.95311,
+        "sigma_e": 0.11964
+      },
+      {
+        "video": "video5",
+        "id": 13,
+        "t_video": 33.63163,
+        "e": 1.06155,
+        "sigma_e": 0.17153
+      },
+      {
+        "video": "video8",
+        "id": 113,
+        "t_video": 411.8011,
+        "e": 1.03114,
+        "sigma_e": 0.24639
+      },
+      {
+        "video": "video9",
+        "id": 8,
+        "t_video": 42.37579,
+        "e": 1.07334,
+        "sigma_e": 0.05328
+      },
+      {
+        "video": "video9",
+        "id": 19,
+        "t_video": 82.78295,
+        "e": 1.25233,
+        "sigma_e": 0.05248
+      },
+      {
+        "video": "video9",
+        "id": 29,
+        "t_video": 123.42367,
+        "e": 1.76346,
+        "sigma_e": 0.05052
+      },
+      {
+        "video": "video9",
+        "id": 33,
+        "t_video": 135.33561,
+        "e": 1.98993,
+        "sigma_e": 0.19015
+      },
+      {
+        "video": "video9",
+        "id": 44,
+        "t_video": 238.33882,
+        "e": 1.21101,
+        "sigma_e": 0.05258
+      },
+      {
+        "video": "video9",
+        "id": 46,
+        "t_video": 255.4226,
+        "e": 1.02106,
+        "sigma_e": 0.05196
+      }
+    ],
+    "e_lt_0": [],
+    "outlier_free": {
+      "n": 118,
+      "mean": 0.4727928813559322,
+      "var_sample": 0.0680848724736781,
+      "var_population": 0.06750788202898592,
+      "std_sample": 0.2609307810007821,
+      "std_population": 0.25982278966439015,
+      "median": 0.42449499999999996,
+      "min": 0.00898,
+      "max": 1.22055,
+      "ci95_t": [
+        0.4252212914601221,
+        0.5203644712517423
+      ],
+      "ci95_bootstrap": [
+        0.4268735995762712,
+        0.5208427669491524
+      ]
+    }
+  },
+  "rejection_by_video": {
+    "video1": {
+      "n_candidates": 58,
+      "used": 11,
+      "pre_fit_missing": 8,
+      "post_fit_missing": 13,
+      "pre_flight_failed": 37,
+      "post_flight_failed": 36,
+      "other": 0
+    },
+    "video2": {
+      "n_candidates": 81,
+      "used": 8,
+      "pre_fit_missing": 16,
+      "post_fit_missing": 28,
+      "pre_flight_failed": 64,
+      "post_flight_failed": 70,
+      "other": 0
+    },
+    "video3": {
+      "n_candidates": 53,
+      "used": 6,
+      "pre_fit_missing": 11,
+      "post_fit_missing": 14,
+      "pre_flight_failed": 39,
+      "post_flight_failed": 38,
+      "other": 0
+    },
+    "video4": {
+      "n_candidates": 23,
+      "used": 10,
+      "pre_fit_missing": 2,
+      "post_fit_missing": 5,
+      "pre_flight_failed": 7,
+      "post_flight_failed": 10,
+      "other": 0
+    },
+    "video5": {
+      "n_candidates": 22,
+      "used": 1,
+      "pre_fit_missing": 4,
+      "post_fit_missing": 7,
+      "pre_flight_failed": 12,
+      "post_flight_failed": 16,
+      "other": 0
+    },
+    "video6": {
+      "n_candidates": 38,
+      "used": 0,
+      "pre_fit_missing": 23,
+      "post_fit_missing": 22,
+      "pre_flight_failed": 37,
+      "post_flight_failed": 37,
+      "other": 0
+    },
+    "video7": {
+      "n_candidates": 157,
+      "used": 9,
+      "pre_fit_missing": 29,
+      "post_fit_missing": 62,
+      "pre_flight_failed": 105,
+      "post_flight_failed": 132,
+      "other": 0
+    },
+    "video8": {
+      "n_candidates": 100,
+      "used": 5,
+      "pre_fit_missing": 23,
+      "post_fit_missing": 43,
+      "pre_flight_failed": 78,
+      "post_flight_failed": 87,
+      "other": 0
+    },
+    "video9": {
+      "n_candidates": 58,
+      "used": 17,
+      "pre_fit_missing": 2,
+      "post_fit_missing": 2,
+      "pre_flight_failed": 16,
+      "post_flight_failed": 24,
+      "other": 0
+    },
+    "video10": {
+      "n_candidates": 50,
+      "used": 14,
+      "pre_fit_missing": 10,
+      "post_fit_missing": 12,
+      "pre_flight_failed": 25,
+      "post_flight_failed": 29,
+      "other": 0
+    },
+    "video11": {
+      "n_candidates": 55,
+      "used": 17,
+      "pre_fit_missing": 3,
+      "post_fit_missing": 14,
+      "pre_flight_failed": 23,
+      "post_flight_failed": 32,
+      "other": 0
+    },
+    "video12": {
+      "n_candidates": 79,
+      "used": 20,
+      "pre_fit_missing": 10,
+      "post_fit_missing": 16,
+      "pre_flight_failed": 43,
+      "post_flight_failed": 51,
+      "other": 0
+    },
+    "video13": {
+      "n_candidates": 36,
+      "used": 7,
+      "pre_fit_missing": 3,
+      "post_fit_missing": 5,
+      "pre_flight_failed": 15,
+      "post_flight_failed": 24,
+      "other": 0
+    }
+  }
+}

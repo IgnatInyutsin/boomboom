@@ -1,0 +1,110 @@
+{
+  "source_video": "stages/movie04/video8",
+  "method": {
+    "gap": "(table_edge_y - ball_center_y - u0)/3.9, SavGol(5,2)",
+    "u0_px": 61.065499999999986,
+    "gap_threshold_mm": 2.0,
+    "flight_min_s": 0.35,
+    "fit_rms_max_mm": 1.0,
+    "acc_range_mm_s2": [
+      -70.0,
+      -25.0
+    ],
+    "contact_gap_max_s": 0.3,
+    "approach_min_mm_s": 2.0,
+    "table_fit_half_s": 0.3,
+    "e_formula": "(v_ball_post - v_table) / (v_table - v_ball_pre)",
+    "contact_time": "min smoothed gap between the two free-flight fits"
+  },
+  "used_ids": [
+    27,
+    56,
+    88,
+    113,
+    128
+  ],
+  "used_times": [
+    129.60636,
+    225.89901,
+    369.07636,
+    411.8011,
+    454.08258
+  ],
+  "e_all": {
+    "n": 5,
+    "mean": 0.5334899999999999,
+    "var_sample": 0.12852591749999998,
+    "var_population": 0.10282073399999998,
+    "std_sample": 0.35850511502627125,
+    "std_population": 0.3206567229920495,
+    "median": 0.60973,
+    "min": 0.1177,
+    "max": 1.03114,
+    "ci95_t": [
+      0.0883471054999796,
+      0.9786328945000202
+    ],
+    "ci95_bootstrap": [
+      0.252396,
+      0.80046
+    ],
+    "outliers_mad": []
+  },
+  "e_le_1": {
+    "n": 4,
+    "mean": 0.4090775,
+    "var_sample": 0.06817808895833333,
+    "var_population": 0.051133566718749995,
+    "std_sample": 0.2611093429165899,
+    "std_population": 0.2261273241312292,
+    "median": 0.435095,
+    "min": 0.1177,
+    "max": 0.64842,
+    "ci95_t": [
+      -0.00640573181997911,
+      0.824560731819979
+    ]
+  },
+  "per_impact": [
+    {
+      "id": 27,
+      "t_video": 129.60636,
+      "e": 0.1177,
+      "sigma_e": 0.01081,
+      "flight_pre_s": 1.5344,
+      "flight_post_s": 1.8072
+    },
+    {
+      "id": 56,
+      "t_video": 225.89901,
+      "e": 0.26046,
+      "sigma_e": 0.03291,
+      "flight_pre_s": 1.5003,
+      "flight_post_s": 0.3751
+    },
+    {
+      "id": 88,
+      "t_video": 369.07636,
+      "e": 0.60973,
+      "sigma_e": 0.12866,
+      "flight_pre_s": 0.5797,
+      "flight_post_s": 0.6138
+    },
+    {
+      "id": 113,
+      "t_video": 411.8011,
+      "e": 1.03114,
+      "sigma_e": 0.24639,
+      "flight_pre_s": 0.4433,
+      "flight_post_s": 0.9206
+    },
+    {
+      "id": 128,
+      "t_video": 454.08258,
+      "e": 0.64842,
+      "sigma_e": 0.18313,
+      "flight_pre_s": 0.5115,
+      "flight_post_s": 0.3751
+    }
+  ]
+}

@@ -85,6 +85,54 @@
   — `inv_f2` и `cos_phase`;
 - [`cad/linearized_summary.json`](./cad/linearized_summary.json) — сводка.
 
+## Фильтр по скорости платформы
+
+Отдельный график, где точки отсеиваются не по фазовому окну `90…270°`,
+а по знаку скорости платформы в момент удара:
+
+- оставляем удар только при `v_table > 0` (стол движется вверх);
+- серия остаётся, только если **все** её удары проходят этот признак;
+- если хотя бы один удар серии не проходит — серия и её точки-удары
+  выбрасываются.
+
+Осталось **26 серий** из 36 и **83 удара** из 119. Исключено **10 серий**:
+`video6` S1, `video7` S2, `video8` S1/S2, `video9` S1…S4,
+`video11` S1/S4.
+
+Фаза остаётся исходной: `x = 1/f²`, `y = cos φ`. Поэтому
+`video1` S2 с фазой `103.2°`, прошедшая по `v_table`, остаётся и даёт
+`cos φ < 0` — на графике она зелёная.
+
+Файлы:
+
+- [`fig/phase_vs_freq_velocity_filtered.svg`](./fig/phase_vs_freq_velocity_filtered.svg)
+  — серии;
+- [`fig/phase_vs_freq_velocity_filtered_impacts.svg`](./fig/phase_vs_freq_velocity_filtered_impacts.svg)
+  — удары;
+- [`pic/phase_vs_freq_velocity_filtered.png`](./pic/phase_vs_freq_velocity_filtered.png)
+  — превью;
+- [`cad/phase_vs_freq_velocity_series.csv`](./cad/phase_vs_freq_velocity_series.csv),
+  [`cad/phase_vs_freq_velocity_impacts.csv`](./cad/phase_vs_freq_velocity_impacts.csv)
+  — точки с `v_table` и флагом фильтра;
+- [`cad/velocity_filter_summary.json`](./cad/velocity_filter_summary.json) —
+  счётчики и список исключённых серий.
+
+## Независимый пересчёт `e`
+
+В [`e_recalc_all/`](./e_recalc_all/Report.md) лежит отдельный пересчёт `e`
+по всем `video1…video13` без использования сохранённых в проекте значений:
+
+- метод: свободный полёт `gap > 2 мм`, время полёта до/после ≥ 0.35 с,
+  параболический фит `RMS ≤ 1.0 мм`, контактный разрыв ≤ 0.30 с;
+- всего валидных событий: **125**;
+- среднее `e = 0.5363`, выборочная дисперсия `0.1370`, медиана `0.4317`;
+- физическое подмножество `0 ≤ e ≤ 1`: **109** событий, среднее `0.4215`,
+  выборочная дисперсия `0.0384`;
+- `video6` — 0 валидных ударов; `video5` — всего 1.
+
+Подробности, разбивка по видео и выбросы:
+[`e_recalc_all/Report.md`](./e_recalc_all/Report.md).
+
 ## Пометки качества
 
 - `video6` — диагностика: свободного полёта нет, серия формальная; на графике
@@ -104,6 +152,8 @@
   свёрнутая фаза `0…90°` / `270…360°` и отдельный график.
 - [`cad/plot_phase_vs_freq_linearized.py`](./cad/plot_phase_vs_freq_linearized.py)
   — `cos φ` от `1/f²`, без `g/A/e`.
+- [`cad/filter_velocity_and_plot.py`](./cad/filter_velocity_and_plot.py) —
+  фильтр `v_table > 0` и графики по нему.
 - [`cad/phase_vs_freq_series.csv`](./cad/phase_vs_freq_series.csv) — 36 точек
   уровня серии.
 - [`cad/phase_vs_freq_impacts.csv`](./cad/phase_vs_freq_impacts.csv) — 119

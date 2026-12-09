@@ -1,0 +1,106 @@
+{
+ "threshold_v_table": 0.0,
+ "series_total": 36,
+ "series_kept": 26,
+ "series_dropped": 10,
+ "impacts_total": 119,
+ "impacts_kept": 83,
+ "impacts_dropped": 36,
+ "kept_by_branch": {
+  "red": 18,
+  "blue": 7,
+  "green": 1
+ },
+ "dropped_series": [
+  {
+   "video": "video6",
+   "series_id": "1",
+   "phase_deg": "213.290000",
+   "f_hz": "8.522600",
+   "min_v_table": "-0.170000",
+   "bad_impacts": "25:-0.170000;27:-0.060000",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video7",
+   "series_id": "2",
+   "phase_deg": "273.780000",
+   "f_hz": "8.256700",
+   "min_v_table": "-0.030000",
+   "bad_impacts": "83:-0.030000",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video8",
+   "series_id": "1",
+   "phase_deg": "198.920000",
+   "f_hz": "6.392000",
+   "min_v_table": "-0.000000",
+   "bad_impacts": "117:-0.000000",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video8",
+   "series_id": "2",
+   "phase_deg": "200.260000",
+   "f_hz": "6.527300",
+   "min_v_table": "-0.000000",
+   "bad_impacts": "113:-0.000000",
+   "full_verdict": "FAIL"
+  },
+  {
+   "video": "video9",
+   "series_id": "1",
+   "phase_deg": "140.850000",
+   "f_hz": "10.342100",
+   "min_v_table": "-0.830000",
+   "bad_impacts": "50:-0.830000;51:-0.810000;52:-0.610000;53:-0.670000",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "2",
+   "phase_deg": "189.000000",
+   "f_hz": "10.315300",
+   "min_v_table": "-0.570000",
+   "bad_impacts": "38:-0.400000;39:-0.570000;40:-0.400000",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "3",
+   "phase_deg": "126.900000",
+   "f_hz": "10.786200",
+   "min_v_table": "-0.940000",
+   "bad_impacts": "14:-0.240000;15:-0.940000;16:-0.530000",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video9",
+   "series_id": "4",
+   "phase_deg": "106.530000",
+   "f_hz": "10.190400",
+   "min_v_table": "-0.740000",
+   "bad_impacts": "21:-0.740000;22:-0.610000",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video11",
+   "series_id": "1",
+   "phase_deg": "227.320000",
+   "f_hz": "7.746200",
+   "min_v_table": "-0.630000",
+   "bad_impacts": "17:-0.630000;18:-0.320000;19:-0.080000;21:-0.100000",
+   "full_verdict": "WARN"
+  },
+  {
+   "video": "video11",
+   "series_id": "4",
+   "phase_deg": "198.810000",
+   "f_hz": "7.635500",
+   "min_v_table": "-0.660000",
+   "bad_impacts": "7:-0.660000;8:-0.510000;9:-0.270000",
+   "full_verdict": "WARN"
+  }
+ ]
+}

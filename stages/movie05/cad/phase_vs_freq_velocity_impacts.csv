@@ -1,0 +1,84 @@
+dataset,source,video,video_num,series_id,impact_id,order,t_video_s,t_real_s,f_hz,phase_deg,phase_dev_from_mean_deg,f_inst_real_hz,full_verdict,diagnostic,quality_note,v_table,v_table_sign,passes_impact_velocity,series_passes_velocity_filter
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,1,45,1,166.90898,10.431811,9.980900,11.290000,-1.890000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.650000,+,1,1
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,1,46,2,168.54899,10.534312,9.980900,16.696000,3.516000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.800000,+,1,1
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,1,47,3,170.1163,10.632269,9.980900,11.549000,-1.631000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.630000,+,1,1
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,2,20,1,86.96026,5.435016,8.778100,110.273000,7.103000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.750000,+,1,1
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,2,21,2,88.77493,5.548433,8.778100,98.987000,-4.183000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.550000,+,1,1
+movie04,stages/movie04/video1/cad/series_impacts.csv,video1,1,2,22,3,90.50035,5.656272,8.778100,100.261000,-2.909000,,WARN,0,WARN check_adequacy; серии 1T приняты,0.350000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,1,27,1,129.61756,8.101097,8.415700,344.351000,7.831000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.740000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,1,28,2,131.45603,8.216002,8.415700,330.224000,-6.296000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.750000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,1,29,3,133.37095,8.335685,8.415700,335.000000,-1.520000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.750000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,2,33,1,139.03478,8.689674,8.490600,324.205000,-11.245000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.820000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,2,34,2,141.08726,8.817953,8.490600,340.023000,4.573000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.500000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,2,35,3,142.90766,8.931728,8.490600,342.072000,6.622000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.650000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,3,38,1,153.54376,9.596485,8.907700,297.821000,-12.169000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.870000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,3,39,2,155.1484,9.696775,8.907700,326.654000,16.664000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.730000,+,1,1
+movie04,stages/movie04/video2/cad/series_impacts.csv,video2,2,3,40,3,156.87514,9.804696,8.907700,305.641000,-4.349000,,FAIL,0,полный FAIL из-за подготовки 0…40 с; серии 1T из рабочей части,0.540000,+,1,1
+movie04,stages/movie04/video3/cad/series_impacts.csv,video3,3,1,53,1,140.9001,8.806256,8.732900,36.596000,-4.484000,,WARN,0,WARN; серии 1T приняты,0.840000,+,1,1
+movie04,stages/movie04/video3/cad/series_impacts.csv,video3,3,1,54,2,142.71987,8.919992,8.732900,42.669000,1.589000,,WARN,0,WARN; серии 1T приняты,0.870000,+,1,1
+movie04,stages/movie04/video3/cad/series_impacts.csv,video3,3,1,55,3,144.59275,9.037047,8.732900,43.981000,2.901000,,WARN,0,WARN; серии 1T приняты,0.940000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,1,45,1,231.48544,14.46784,8.922500,29.215000,7.305000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.760000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,1,46,2,233.16356,14.572722,8.922500,6.737000,-15.173000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.970000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,1,47,3,235.01699,14.688562,8.922500,17.690000,-4.220000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.800000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,1,48,4,236.86182,14.803864,8.922500,33.943000,12.033000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.740000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,2,21,1,170.86428,10.679017,9.067900,43.262000,8.322000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.450000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,2,22,2,172.51856,10.78241,9.067900,25.570000,-9.370000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.890000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,2,23,3,174.35853,10.897408,9.067900,35.964000,1.024000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.540000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,3,30,1,189.74843,11.859277,9.248100,26.895000,-12.715000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.680000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,3,31,2,191.57447,11.973405,9.248100,44.381000,4.771000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.360000,+,1,1
+movie04,stages/movie04/video4/cad/series_impacts.csv,video4,4,3,32,3,193.31266,12.082042,9.248100,47.483000,7.873000,,WARN,0,WARN (сырая e>0.9); серии 1T приняты,0.550000,+,1,1
+movie04,stages/movie04/video5/cad/series_impacts.csv,video5,5,1,15,1,36.8502,2.303138,9.846800,17.786000,2.236000,,WARN,0,WARN (низкоэнергетический старт); серия 1T принята,0.250000,+,1,1
+movie04,stages/movie04/video5/cad/series_impacts.csv,video5,5,1,16,2,38.57767,2.411105,9.846800,24.385000,8.835000,,WARN,0,WARN (низкоэнергетический старт); серия 1T принята,0.540000,+,1,1
+movie04,stages/movie04/video5/cad/series_impacts.csv,video5,5,1,17,3,40.03794,2.502371,9.846800,23.160000,7.610000,,WARN,0,WARN (низкоэнергетический старт); серия 1T принята,0.160000,+,1,1
+movie04,stages/movie04/video5/cad/series_impacts.csv,video5,5,1,18,4,41.62397,2.601498,9.846800,356.583000,-18.967000,,WARN,0,WARN (низкоэнергетический старт); серия 1T принята,0.950000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,1,128,1,357.96694,22.372934,9.566800,43.072000,7.442000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.110000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,1,129,2,359.51567,22.469729,9.566800,33.685000,-1.945000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.730000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,1,130,3,361.2772,22.579825,9.566800,30.153000,-5.477000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.810000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,3,146,1,400.58531,25.036582,9.227000,16.959000,-8.971000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.840000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,3,147,2,402.43968,25.15248,9.227000,23.108000,-2.822000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.920000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,3,148,3,404.15786,25.259866,9.227000,37.768000,11.838000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.680000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,4,86,1,237.25159,14.828224,8.203400,3.968000,2.678000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.900000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,4,87,2,239.28626,14.955391,8.203400,15.897000,14.607000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.930000,+,1,1
+movie04,stages/movie04/video7/cad/series_impacts.csv,video7,7,4,88,3,241.04429,15.065268,8.203400,343.885000,-17.405000,,FAIL,0,полный FAIL по длительному касанию; трек/физика/серии OK,0.580000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,3,31,1,140.76473,8.797795,8.611800,1.954000,-10.666000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,1.140000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,3,32,2,142.71413,8.919633,8.611800,25.543000,12.923000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,1.190000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,3,33,3,144.51616,9.03226,8.611800,10.416000,-2.204000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,1.160000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,4,26,1,127.91686,7.994804,8.558600,62.174000,12.864000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,0.870000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,4,27,2,129.6431,8.102694,8.558600,30.547000,-18.763000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,1.260000,+,1,1
+movie04,stages/movie04/video8/cad/series_impacts.csv,video8,8,4,28,3,131.61719,8.226074,8.558600,54.997000,5.687000,,FAIL,0,полный FAIL по касанию в конце 472…479 с; трек/физика/серии OK,1.000000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,1,31,1,131.71061,8.231913,7.994400,59.552000,3.832000,,OK,0,OK; серии 1T приняты,0.740000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,1,32,2,133.66967,8.354354,7.994400,49.797000,-5.923000,,OK,0,OK; серии 1T приняты,0.880000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,1,33,3,135.70832,8.48177,7.994400,57.818000,2.098000,,OK,0,OK; серии 1T приняты,0.720000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,2,35,1,141.58457,8.849036,8.023500,34.714000,-7.776000,,OK,0,OK; серии 1T приняты,0.870000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,2,36,2,143.6092,8.975575,8.023500,43.211000,0.721000,,OK,0,OK; серии 1T приняты,0.780000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,2,37,3,145.65605,9.103503,8.023500,49.546000,7.056000,,OK,0,OK; серии 1T приняты,0.710000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,3,17,1,97.01018,6.063136,8.330200,36.125000,9.415000,,OK,0,OK; серии 1T приняты,0.870000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,3,18,2,98.83513,6.177195,8.330200,23.354000,-3.356000,,OK,0,OK; серии 1T приняты,0.780000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,3,19,3,100.77186,6.298241,8.330200,20.687000,-6.023000,,OK,0,OK; серии 1T приняты,0.710000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,4,27,1,116.2653,7.266582,8.754300,45.915000,0.475000,,OK,0,OK; серии 1T приняты,0.880000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,4,28,2,117.92958,7.370598,8.754300,29.450000,-15.990000,,OK,0,OK; серии 1T приняты,0.900000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,4,29,3,120.02971,7.501857,8.754300,60.929000,15.489000,,OK,0,OK; серии 1T приняты,0.830000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,5,51,1,185.63906,11.602441,8.197800,341.636000,-13.264000,,OK,0,OK; серии 1T приняты,0.900000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,5,52,2,187.66412,11.729008,8.197800,11.544000,16.644000,,OK,0,OK; серии 1T приняты,0.840000,+,1,1
+movie04,stages/movie04/video10/cad/series_impacts.csv,video10,10,5,53,3,189.51962,11.844976,8.197800,351.641000,-3.259000,,OK,0,OK; серии 1T приняты,0.870000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,2,55,1,185.74375,11.608984,8.012100,332.037000,-5.933000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.600000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,2,56,2,187.84264,11.740165,8.012100,348.825000,10.855000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.680000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,2,57,3,189.74932,11.859333,8.012100,333.098000,-4.872000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.640000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,3,46,1,155.72328,9.732705,8.330300,325.465000,9.075000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.690000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,3,47,2,157.57228,9.848267,8.330300,320.750000,4.360000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.560000,+,1,1
+movie04,stages/movie04/video11/cad/series_impacts.csv,video11,11,3,48,3,159.41601,9.963501,8.330300,302.884000,-13.506000,,WARN,0,WARN (покрытие 0.776); серии 1T приняты,0.250000,+,1,1
+movie04,stages/movie04/video13/cad/series_impacts.csv,video13,13,1,75,1,416.10614,26.006634,9.733200,54.484000,-2.606000,,WARN,0,WARN (сырая e>0.941); серия 1T принята,0.490000,+,1,1
+movie04,stages/movie04/video13/cad/series_impacts.csv,video13,13,1,76,2,417.75352,26.109595,9.733200,51.966000,-5.124000,,WARN,0,WARN (сырая e>0.941); серия 1T принята,0.530000,+,1,1
+movie04,stages/movie04/video13/cad/series_impacts.csv,video13,13,1,77,3,419.436,26.21475,9.733200,64.826000,7.736000,,WARN,0,WARN (сырая e>0.941); серия 1T принята,0.370000,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S1,28,1,39.88027,2.492517,9.401800,39.672000,-3.627000,9.468800,published,0,"movie02_exp: min_impacts=4, k=16",27.953010,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S1,29,2,41.54901,2.596813,9.401800,37.639000,-5.660000,9.318400,published,0,"movie02_exp: min_impacts=4, k=16",27.948660,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S1,30,3,43.36505,2.710316,9.401800,55.224000,11.925000,9.478400,published,0,"movie02_exp: min_impacts=4, k=16",19.507250,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S1,31,4,44.97454,2.810909,9.401800,40.734000,-2.565000,9.352000,published,0,"movie02_exp: min_impacts=4, k=16",26.375800,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S2,66,1,92.63333,5.789583,9.173000,359.048000,-2.966000,9.200000,published,0,"movie02_exp: min_impacts=4, k=16",36.420310,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S2,67,2,94.36667,5.897917,9.173000,349.845000,-12.169000,9.168000,published,0,"movie02_exp: min_impacts=4, k=16",35.406230,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S2,68,3,96.13703,6.008564,9.173000,2.882000,0.868000,9.152000,published,0,"movie02_exp: min_impacts=4, k=16",36.636920,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S2,69,4,97.98950,6.124344,9.173000,16.339000,14.325000,9.198400,published,0,"movie02_exp: min_impacts=4, k=16",35.212280,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S3,60,1,85.44936,5.340585,9.177200,311.598000,16.059000,9.291200,published,0,"movie02_exp: min_impacts=4, k=16",8.537240,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S3,61,2,87.07812,5.442382,9.177200,282.826000,-12.713000,9.033600,published,0,"movie02_exp: min_impacts=4, k=16",0.085490,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S3,62,3,88.88097,5.555061,9.177200,299.669000,4.130000,9.307200,published,0,"movie02_exp: min_impacts=4, k=16",1.978740,+,1,1
+movie02_exp,stages/movie02_exp/cad/series_impacts.csv,movie02_exp,,S3,63,4,90.58183,5.661364,9.177200,288.152000,-7.387000,9.100800,published,0,"movie02_exp: min_impacts=4, k=16",2.934430,+,1,1

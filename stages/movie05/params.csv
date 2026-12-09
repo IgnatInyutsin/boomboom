@@ -41,3 +41,16 @@ linearized_uses_A;no;—;linearized;
 linearized_uses_e;no;—;linearized;
 linearized_points_series;26;шт;linearized_summary.json;18 красных + 8 синих
 linearized_points_impacts;82;шт;linearized_summary.json;55 красных + 27 синих
+velocity_filter;v_table > 0;—;velocity_filter;стол движется вверх
+velocity_filter_series_kept;26;шт;velocity_filter_summary.json;
+velocity_filter_series_dropped;10;шт;velocity_filter_summary.json;
+velocity_filter_impacts_kept;83;шт;velocity_filter_summary.json;
+velocity_filter_impacts_dropped;36;шт;velocity_filter_summary.json;
+velocity_filter_green;1;шт;velocity_filter_summary.json;video1 S2, phase 103.2°
+e_recalc_all_n;125;шт;e_recalc_all/summary.json;все видео movie04
+e_recalc_all_mean;0.5363;—;e_recalc_all/summary.json;
+e_recalc_all_var_sample;0.1370;—;e_recalc_all/summary.json;
+e_recalc_all_median;0.4317;—;e_recalc_all/summary.json;
+e_0_1_n;109;шт;e_recalc_all/summary.json;0 <= e <= 1
+e_0_1_mean;0.4215;—;e_recalc_all/summary.json;
+e_0_1_var_sample;0.0384;—;e_recalc_all/summary.json;

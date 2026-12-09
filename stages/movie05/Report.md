@@ -232,6 +232,67 @@
   — `inv_f2` и `cos_phase`;
 - [`cad/linearized_summary.json`](./cad/linearized_summary.json) — сводка.
 
+### 4.4. Фильтр по скорости платформы
+
+Отдельный график, где отсев идёт не по фазовому окну `90…270°`, а по
+скорости платформы в момент удара:
+
+- оставляем удар только при `v_table > 0` (стол движется вверх);
+- серия остаётся, только если **все** её удары проходят этот критерий;
+- если хотя бы один удар серии не проходит — серия и её точки-удары
+  выбрасываются.
+
+Результат: **26 серий из 36** и **83 удара из 119**. Исключено **10 серий**.
+По исходной фазе: 18 красных (`0…90°`), 7 синих (`270…360°`) и 1 зелёная
+(`90…270°`, `video1` S2 — она проходит по `v_table`, поэтому остаётся).
+
+Исключённые серии:
+
+| Видео | Серия | Фаза, ° | min v_table | Причина |
+|---|---:|---:|---:|---|
+| video6 | 1 | 213.3 | −0.170 | v_table ≤ 0 |
+| video7 | 2 | 273.8 | −0.030 | v_table ≤ 0 |
+| video8 | 1 | 198.9 | −0.000 | v_table ≤ 0 |
+| video8 | 2 | 200.3 | −0.000 | v_table ≤ 0 |
+| video9 | 1 | 140.8 | −0.830 | v_table ≤ 0 |
+| video9 | 2 | 189.0 | −0.570 | v_table ≤ 0 |
+| video9 | 3 | 126.9 | −0.940 | v_table ≤ 0 |
+| video9 | 4 | 106.5 | −0.740 | v_table ≤ 0 |
+| video11 | 1 | 227.3 | −0.630 | v_table ≤ 0 |
+| video11 | 4 | 198.8 | −0.660 | v_table ≤ 0 |
+
+Файлы:
+
+- [`fig/phase_vs_freq_velocity_filtered.svg`](./fig/phase_vs_freq_velocity_filtered.svg)
+  — серии;
+- [`fig/phase_vs_freq_velocity_filtered_impacts.svg`](./fig/phase_vs_freq_velocity_filtered_impacts.svg)
+  — удары;
+- [`pic/phase_vs_freq_velocity_filtered.png`](./pic/phase_vs_freq_velocity_filtered.png)
+  — превью;
+- [`cad/phase_vs_freq_velocity_series.csv`](./cad/phase_vs_freq_velocity_series.csv),
+  [`cad/phase_vs_freq_velocity_impacts.csv`](./cad/phase_vs_freq_velocity_impacts.csv)
+  — точки с `v_table` и флагом фильтра;
+- [`cad/velocity_filter_summary.json`](./cad/velocity_filter_summary.json) —
+  счётчики и список исключённых серий.
+
+### 4.5. Независимый пересчёт `e` по всем видео
+
+В [`e_recalc_all/Report.md`](./e_recalc_all/Report.md) выполнен отдельный
+пересчёт `e` для `video1…video13` без использования сохранённых значений:
+
+- критерий: `gap > 2 мм`, время полёта до/после ≥ 0.35 с, RMS параболы
+  ≤ 1.0 мм, контактный разрыв ≤ 0.30 с, сближение ≥ 25 мм/с;
+- общий набор: **n = 125**, среднее **0.5363**, выборочная дисперсия
+  **0.1370**, медиана **0.4317**;
+- подмножество `0 ≤ e ≤ 1`: **n = 109**, среднее **0.4215**, выборочная
+  дисперсия **0.0384**;
+- `video6` — 0 валидных ударов, `video5` — 1.
+
+Файлы: [`summary.json`](./e_recalc_all/summary.json),
+[`per_video.csv`](./e_recalc_all/per_video.csv),
+[`all_impacts.csv`](./e_recalc_all/all_impacts.csv),
+[`Report.md`](./e_recalc_all/Report.md).
+
 ## 5. Проверки
 
 | Проверка | Результат |
@@ -248,6 +309,8 @@
 | Свёрнутая фаза, удары | 55 красных + 27 синих; 37 исключено |
 | Границы свёртки | 90° — красная, 270° — синяя, 360° → 0° |
 | Линеаризованный масштаб | `x=1/f²`, `y=cos φ`; `g/A/e` не используются |
+| Фильтр по `v_table` | 26/36 серий, 83/119 ударов; 10 серий исключено |
+| Независимый пересчёт `e` | n=125, mean 0.5363; `0≤e≤1`: n=109, mean 0.4215 |
 | Запись вне `stages/movie05` | нет |
 
 ## 6. Ограничения
