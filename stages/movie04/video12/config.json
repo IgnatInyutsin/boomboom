@@ -1,0 +1,80 @@
+{
+ "name": "video12",
+ "video": "video12.mp4",
+ "video_path": "/home/ignat/projects/boomboom/measurement/video12.mp4",
+ "width": 720,
+ "height": 1280,
+ "fps": 29.589446430773023,
+ "n_frames": 9736,
+ "duration_s": 329.03623333333337,
+ "calib": {
+  "t0": 20.0,
+  "t1": 35.0,
+  "step": 2,
+  "radius_min": 8,
+  "radius_max": 40,
+  "edge_y": [
+   590,
+   710
+  ],
+  "overrides": {
+   "table_edge_y": 648.0,
+   "table_polarity": 1,
+   "ball_x": 416,
+   "ball_r_px": 16,
+   "s_px_per_mm": 3.2,
+   "table_period_s": 1.524,
+   "table_freq_hz": 0.6561679790026247,
+   "table_edge_y_min": 590,
+   "table_edge_y_max": 710,
+   "table_y_min": 590,
+   "table_y_max": 710,
+   "table_local": true,
+   "table_half": 18,
+   "table_jump_max": 22,
+   "table_x_min": 200,
+   "table_x_max": 550
+  }
+ },
+ "validate": {
+  "t0": 20.0,
+  "t1": 35.0
+ },
+ "track": {
+  "t0": 20.0,
+  "t1": 319.0,
+  "u_max": 260,
+  "x_tol": 30
+ },
+ "k": 16.0,
+ "select": null,
+ "tilt": {
+  "enabled": true,
+  "x_ref": 416,
+  "ball_x": 416,
+  "ball_r_px": 16,
+  "s_px_per_mm": 3.2,
+  "u_max": 260,
+  "u_min": 10,
+  "x_tol": 30,
+  "period_s": 1.524,
+  "validate_u_min": 10
+ },
+ "active_interval": [
+  20.0,
+  319.0
+ ],
+ "samples": [
+  {
+   "name": "active",
+   "t0": 219.0,
+   "t1": 234.0
+  }
+ ],
+ "series": {
+  "min_impacts": 3,
+  "period_tol": 0.1,
+  "phase_tol": 20.0,
+  "near_phase_max": 25.0
+ }
+}

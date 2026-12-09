@@ -1,0 +1,33 @@
+{
+ "interval": [
+  20.0,
+  319.0
+ ],
+ "video": "video12.mp4",
+ "n_frames": 8847,
+ "fps": 29.589446430773023,
+ "valid_frac": 1.0,
+ "n_absent": 0,
+ "n_interp": 1681,
+ "first_valid_s": 20.00713,
+ "last_valid_s": 318.96508,
+ "jump_p95_px": 14.509250000000023,
+ "jump_max_px": 55.942999999999984,
+ "n_impacts": 121,
+ "impact_rate_video_hz": 0.40473919492691196,
+ "n_e_valid": 35,
+ "e_median": 0.6325,
+ "e_min": -0.006,
+ "e_max": 1.2371,
+ "n_flight_fits": 127,
+ "flight_rms_median_mm": 0.2828,
+ "acc_video_median_mm_s2": -45.8195,
+ "acc_real_m_s2": -11.729792,
+ "ratio_to_g": 1.1956974515800203,
+ "k_traj": 14.632189966161604,
+ "table_period_video_s": 1.808574910715663,
+ "table_freq_real_hz": 8.846744420262201,
+ "table_stroke_median_mm": 10.059,
+ "table_stroke_max_mm": 19.701,
+ "ball_y_range_px": 207.159
+}
