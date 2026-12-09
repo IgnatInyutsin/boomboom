@@ -1,0 +1,32 @@
+{
+ "source": "e_recalc_all/all_impacts.csv",
+ "filter": "e < 1",
+ "k": 16.0,
+ "x": "approach_real = (v_table - v_ball_pre) * k / 1000, м/с",
+ "n_total": 125,
+ "n_used": 109,
+ "n_excluded_e_ge_1": 16,
+ "approach_real_m_s": {
+  "min": 0.59176,
+  "max": 1.331072,
+  "median": 0.920656
+ },
+ "e": {
+  "min": 0.00898,
+  "max": 0.94944,
+  "median": 0.41621
+ },
+ "per_video_n": {
+  "video1": 11,
+  "video2": 8,
+  "video3": 6,
+  "video4": 9,
+  "video7": 9,
+  "video8": 4,
+  "video9": 11,
+  "video10": 13,
+  "video11": 13,
+  "video12": 18,
+  "video13": 7
+ }
+}

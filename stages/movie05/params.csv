@@ -54,3 +54,9 @@ e_recalc_all_median;0.4317;—;e_recalc_all/summary.json;
 e_0_1_n;109;шт;e_recalc_all/summary.json;0 <= e <= 1
 e_0_1_mean;0.4215;—;e_recalc_all/summary.json;
 e_0_1_var_sample;0.0384;—;e_recalc_all/summary.json;
+e_vs_approach_points;109;шт;e_vs_approach_summary.json;только e<1
+e_vs_approach_excluded;16;шт;e_vs_approach_summary.json;e>=1
+e_vs_approach_v_min;0.592;м/с;e_vs_approach_summary.json;v_rel real, k=16
+e_vs_approach_v_max;1.331;м/с;e_vs_approach_summary.json;
+e_vs_approach_e_min;0.009;—;e_vs_approach_summary.json;
+e_vs_approach_e_max;0.949;—;e_vs_approach_summary.json;
