@@ -60,3 +60,8 @@ e_vs_approach_v_min;0.592;м/с;e_vs_approach_summary.json;v_rel real, k=16
 e_vs_approach_v_max;1.331;м/с;e_vs_approach_summary.json;
 e_vs_approach_e_min;0.009;—;e_vs_approach_summary.json;
 e_vs_approach_e_max;0.949;—;e_vs_approach_summary.json;
+e_ols_slope;-0.627575;—;e_vs_approach_summary.json;e = slope*v + intercept
+e_ols_intercept;1.011353;—;e_vs_approach_summary.json;
+e_ols_pearson_r;-0.506939;—;e_vs_approach_summary.json;
+e_ols_r2;0.256987;—;e_vs_approach_summary.json;
+e_ols_residual_std;0.169783;—;e_vs_approach_summary.json;
