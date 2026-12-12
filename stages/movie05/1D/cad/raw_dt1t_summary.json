@@ -1,0 +1,150 @@
+{
+ "method": {
+  "source": "movie04 raw table.csv/edge_line.csv",
+  "filter": "ratio=dt/T_avg; |ratio-1|<=0.10",
+  "one_side": "impact has at least one 1T neighbor interval",
+  "both": "both adjacent intervals are 1T (endpoints need existing side)",
+  "near_zero": "|phi|<=30 or >=330, f<8.6 excluded from OLS"
+ },
+ "per_video": {
+  "video1": {
+   "source": "table.csv",
+   "impacts": 101,
+   "valid": 99,
+   "one_side": 29,
+   "both": 4
+  },
+  "video2": {
+   "source": "table.csv",
+   "impacts": 94,
+   "valid": 92,
+   "one_side": 26,
+   "both": 2
+  },
+  "video3": {
+   "source": "table.csv",
+   "impacts": 89,
+   "valid": 87,
+   "one_side": 28,
+   "both": 5
+  },
+  "video4": {
+   "source": "table.csv",
+   "impacts": 54,
+   "valid": 52,
+   "one_side": 26,
+   "both": 4
+  },
+  "video5": {
+   "source": "table.csv",
+   "impacts": 35,
+   "valid": 33,
+   "one_side": 13,
+   "both": 3
+  },
+  "video6": {
+   "source": "table.csv",
+   "impacts": 44,
+   "valid": 42,
+   "one_side": 12,
+   "both": 1
+  },
+  "video7": {
+   "source": "edge_line.csv",
+   "impacts": 174,
+   "valid": 172,
+   "one_side": 51,
+   "both": 3
+  },
+  "video8": {
+   "source": "edge_line.csv",
+   "impacts": 132,
+   "valid": 129,
+   "one_side": 39,
+   "both": 9
+  },
+  "video9": {
+   "source": "edge_line.csv",
+   "impacts": 70,
+   "valid": 68,
+   "one_side": 19,
+   "both": 1
+  },
+  "video10": {
+   "source": "edge_line.csv",
+   "impacts": 83,
+   "valid": 81,
+   "one_side": 45,
+   "both": 11
+  },
+  "video11": {
+   "source": "edge_line.csv",
+   "impacts": 89,
+   "valid": 87,
+   "one_side": 34,
+   "both": 6
+  },
+  "video12": {
+   "source": "edge_line.csv",
+   "impacts": 105,
+   "valid": 103,
+   "one_side": 19,
+   "both": 1
+  },
+  "video13": {
+   "source": "edge_line.csv",
+   "impacts": 93,
+   "valid": 91,
+   "one_side": 18,
+   "both": 2
+  }
+ },
+ "ols": {
+  "one_side": {
+   "n": 359,
+   "near_zero": 47,
+   "upper": {
+    "n": 203,
+    "a": -17.50732927159285,
+    "b": 0.9129061371091182,
+    "r": -0.14265355711992564,
+    "r2": 0.020350037358967888
+   },
+   "lower": {
+    "n": 109,
+    "a": -4.674368776540681,
+    "b": -0.5160954707519748,
+    "r": -0.08896961311579066,
+    "r2": 0.007915592057973469
+   },
+   "groups": {
+    "upper": 203,
+    "lower": 109,
+    "near_zero": 47
+   }
+  },
+  "both": {
+   "n": 52,
+   "near_zero": 8,
+   "upper": {
+    "n": 32,
+    "a": -37.04725030729945,
+    "b": 1.2139371617559058,
+    "r": -0.28902419614268704,
+    "r2": 0.08353498595592643
+   },
+   "lower": {
+    "n": 12,
+    "a": -10.435690956488612,
+    "b": -0.4330948634987004,
+    "r": -0.40237357555765446,
+    "r2": 0.16190449430705148
+   },
+   "groups": {
+    "upper": 32,
+    "lower": 12,
+    "near_zero": 8
+   }
+  }
+ }
+}

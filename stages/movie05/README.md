@@ -64,13 +64,17 @@
 Ещё один отдельный график — чистая замена координат:
 
 - **X:** `1/f²`, с²;
-- **Y:** `cos φ`, где `φ` — свёрнутая фаза `0…90°`;
+- **Y:** `cos φ`, где `φ` — исходная фаза `0…360°`;
 - сверху — обычная частота `f`, Гц;
-- справа — фаза `φ`, °.
+- справа — `φ (cos-эквивалент)`, °, диапазон `0…180°`.
 
-Ни `g`, ни `A`, ни `e` в этом масштабе **не используются**; теоретических
-линий и подгонки нет. На графике 26 серий (18 красных + 8 синих) и
-82 удара (55 + 27).
+Использованы **все точки**: **36 серий** и **119 ударов**, без фильтра
+по `plotted`, без деления на `branch` и без отбрасывания `90…270°`.
+Функция `cos φ` сама склеивает `φ` и `360−φ`: у зеркальных фаз один и
+тот же `cos φ`, поэтому на графике они сливаются в одну точку.
+Отрицательный `cos φ` — нормальный случай (движение платформы вниз).
+Ни `g`, ни `A`, ни `e` в этом масштабе **не используются**;
+теоретических линий и аппроксимации нет.
 
 Файлы:
 
@@ -156,6 +160,79 @@
 - [`cad/e_vs_approach.csv`](./cad/e_vs_approach.csv);
 - [`cad/e_vs_approach_summary.json`](./cad/e_vs_approach_summary.json).
 
+## Фрагменты по частоте стола
+
+Отдельный анализ в [`frequency_fragments/`](./frequency_fragments/README.md):
+видео `movie04` делятся на участки с малой вариацией частоты стола, для
+каждого участка считается круговая медиана фазы удара.
+
+- блоки частоты — по 10 с видео, границы на переходах стола;
+- единый порог смены режима — **5 %** по частоте;
+- фрагмент — **≥ 20 с**;
+- основные точки — **≥ 10 ударов**, полые — 5…9;
+- `video6` исключён.
+
+Результат: **36** основных фрагментов (676 ударов), **25** полых и **23**
+фрагмента с < 5 ударами (только в CSV). Медиана длительности основного
+фрагмента — **45.7 с**.
+
+- [`fig/phase_median_vs_freq.svg`](./frequency_fragments/fig/phase_median_vs_freq.svg) —
+  медиана фазы от реальной частоты;
+- [`pic/phase_median_vs_freq.png`](./frequency_fragments/pic/phase_median_vs_freq.png) —
+  превью;
+- [`cad/fragments.csv`](./frequency_fragments/cad/fragments.csv) — все фрагменты;
+- [`frequency_fragments/Report.md`](./frequency_fragments/Report.md) — отчёт.
+
+## Фаза и косинус фазы от номера удара
+
+По каждому видео строятся **два отдельных графика** — `cos φ` и `φ` от
+**номера удара** (id из `impacts.csv`). Наложенных overlay-графиков нет.
+Дополнительно есть **одна общая картинка-grid**: сетка small multiples
+`4×4`, по панели на видео (последняя ячейка пустая), — это не наложение
+всех видео на одни оси.
+
+- **Почему `cos φ`.** Фаза `φ` и `360−φ` физически дают одно и то же
+  положение платформы, поэтому `cos φ` склеивает их в одну точку и убирает
+  искусственный разрыв на `0°/360°`. На графике `cos φ` горизонтали
+  `0`, `+1`, `−1`.
+- **График фазы.** `X = impact_id`, `Y = φ` в `0…360°`, только удары
+  своего видео; точки и тонкая линия между последовательными ударами;
+  горизонтали `0°` и `360°` (одна и та же фаза), сетка. В заголовке —
+  видео, медианная реальная частота стола `f_real = 16/T` и число точек.
+  `video6` — пунктир, маркер `×` и подпись «диагностическое».
+- **Фаза пересчитана по `table.csv`**, а не взята из impact-строк
+  `measurements.csv`: там найден баг интерполяции через `360→0`
+  (34 удара около `0°` испорчены). Пересчёт повторяет
+  [`frequency_fragments/cad/build_fragments.py`](./frequency_fragments/cad/build_fragments.py):
+  `y` сглаживается Hampel(`k=2`), `z = −(y − mean(y))`, ищутся переходы
+  `z` снизу вверх `C[k]`, затем
+  `φ = 360°·(t − C[k]) / (C[k+1] − C[k])` при `C[k] ≤ t < C[k+1]`.
+- **Пропуски.** Если удар не охвачен двумя соседними переходами, он не
+  наносится, а причина пишется в CSV: `before first upward crossing` или
+  `after last upward crossing`.
+- **`video6` — диагностическое**: свободного полёта нет; графики
+  помечены оранжевым цветом.
+
+Итог: 1163 удара, 1155 точек с фазой, 8 пропущено; `φ` в
+`0.294668…359.920224°`, `cos φ` в `−1.000000…0.999999`, `cos φ < 0`
+у 459 точек, около `0°/360°` (`φ < 10°` или `φ ≥ 350°`) — 104 точки.
+Графиков: 13 `cos φ` + 13 `φ` + 1 общий grid = 27.
+
+- [`fig/cos_phase_vs_impact_videoN.svg`](./fig/cos_phase_vs_impact_video1.svg),
+  [`pic/cos_phase_vs_impact_videoN.png`](./pic/cos_phase_vs_impact_video1.png) —
+  13 графиков `cos φ`;
+- [`fig/phase_vs_impact_videoN.svg`](./fig/phase_vs_impact_video1.svg),
+  [`pic/phase_vs_impact_videoN.png`](./pic/phase_vs_impact_video1.png) —
+  13 графиков фазы `φ` с частотой и числом точек в заголовке;
+- [`fig/phase_vs_impact_grid.svg`](./fig/phase_vs_impact_grid.svg),
+  [`pic/phase_vs_impact_grid.png`](./pic/phase_vs_impact_grid.png) —
+  общий grid `4×4` из 13 панелей фазы (общие подписи осей, `n` и
+  `f_real` в заголовке каждой панели);
+- [`cad/cos_phase_vs_impact.csv`](./cad/cos_phase_vs_impact.csv) — все точки
+  (`video, impact_id, t_video, phase_deg, cos_phase, used, reason`);
+- [`cad/cos_phase_vs_impact_summary.json`](./cad/cos_phase_vs_impact_summary.json) —
+  счётчики по видео, общие и медианные частоты.
+
 ## Пометки качества
 
 - `video6` — диагностика: свободного полёта нет, серия формальная; на графике
@@ -174,9 +251,19 @@
 - [`cad/plot_phase_vs_freq_folded.py`](./cad/plot_phase_vs_freq_folded.py) —
   свёрнутая фаза `0…90°` / `270…360°` и отдельный график.
 - [`cad/plot_phase_vs_freq_linearized.py`](./cad/plot_phase_vs_freq_linearized.py)
-  — `cos φ` от `1/f²`, без `g/A/e`.
+  — все точки, `cos φ` от `1/f²`, без фильтра и без `g/A/e`;
+  `φ` и `360−φ` дают один `cos φ`.
 - [`cad/filter_velocity_and_plot.py`](./cad/filter_velocity_and_plot.py) —
   фильтр `v_table > 0` и графики по нему.
+- [`cad/plot_cos_phase_vs_impact.py`](./cad/plot_cos_phase_vs_impact.py) —
+  `cos φ` от номера удара по видео, пересчёт фазы по `table.csv`.
+- [`cad/plot_phase_vs_impact.py`](./cad/plot_phase_vs_impact.py) —
+  отдельные графики фазы `φ` `0…360°` по видео с частотой в заголовке.
+- `fig/cos_phase_vs_impact_videoN.svg` и
+  `fig/phase_vs_impact_videoN.svg` — по графику на каждое видео
+  (13 `cos φ` + 13 `φ`);
+  [`fig/phase_vs_impact_grid.svg`](./fig/phase_vs_impact_grid.svg) —
+  общий grid `4×4` из 13 панелей фазы.
 - [`cad/phase_vs_freq_series.csv`](./cad/phase_vs_freq_series.csv) — 36 точек
   уровня серии.
 - [`cad/phase_vs_freq_impacts.csv`](./cad/phase_vs_freq_impacts.csv) — 119

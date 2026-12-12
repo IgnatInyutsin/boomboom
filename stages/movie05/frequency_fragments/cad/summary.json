@@ -1,0 +1,227 @@
+{
+ "method": {
+  "source": "stages/movie04 video*/cad/{table,impacts,measurements,summary}",
+  "phase_zero": "переход стола снизу вверх через среднее",
+  "frequency": "f_real = 16/T, T по переходам вверх",
+  "min_duration_s": 20.0,
+  "min_impacts_main": 10,
+  "min_impacts_low": 5,
+  "period_range_s": [
+   1.0,
+   3.0
+  ],
+  "gap_s": 0.25,
+  "block_target_s": 10.0,
+  "delta_rel": 0.05,
+  "delta_rule": "единый 5% на все видео: порог смены режима частоты между 10-с блоками",
+  "videos": [
+   "video1",
+   "video2",
+   "video3",
+   "video4",
+   "video5",
+   "video7",
+   "video8",
+   "video9",
+   "video10",
+   "video11",
+   "video12",
+   "video13"
+  ],
+  "excluded_videos": {
+   "video6": "исключён: нет свободного полёта"
+  }
+ },
+ "noise": {
+  "per_video": {
+   "video1": 0.04209867805287896,
+   "video2": 0.039488715444748336,
+   "video3": 0.06621724357149031,
+   "video4": 0.02908654907478361,
+   "video5": 0.0630864411030874,
+   "video7": 0.045627832921615215,
+   "video8": 0.03605282734383105,
+   "video9": 0.054769710416882625,
+   "video10": 0.010979142408028816,
+   "video11": 0.027749435861229514,
+   "video12": 0.10414865779184138,
+   "video13": 0.03413016858021407
+  },
+  "block_per_video": {
+   "video1": 0.010117869260932026,
+   "video2": 0.03066869491445901,
+   "video3": 0.02711957565199474,
+   "video4": 0.007408173850436558,
+   "video5": 0.01710904481268218,
+   "video7": 0.0258692808013494,
+   "video8": 0.01167145723354792,
+   "video9": 0.022424715934284148,
+   "video10": 0.014324112655300624,
+   "video11": 0.022093977314683128,
+   "video12": 0.03217139161660731,
+   "video13": 0.020862684299522944
+  },
+  "median": 0.04079369674881365,
+  "block_median": 0.021478330807103034,
+  "block_p95": 0.03134490843042574
+ },
+ "sensitivity": [
+  {
+   "delta_rel": 0.02,
+   "n_fragments": 79,
+   "n_main": 29,
+   "n_low": 29,
+   "median_duration": 23.1901286601516,
+   "median_rel_spread": 0.012420440698569294
+  },
+  {
+   "delta_rel": 0.03,
+   "n_fragments": 87,
+   "n_main": 32,
+   "n_low": 31,
+   "median_duration": 23.309078217230308,
+   "median_rel_spread": 0.02061283885217432
+  },
+  {
+   "delta_rel": 0.04,
+   "n_fragments": 87,
+   "n_main": 38,
+   "n_low": 26,
+   "median_duration": 33.07909019520469,
+   "median_rel_spread": 0.027900944503482714
+  },
+  {
+   "delta_rel": 0.05,
+   "n_fragments": 84,
+   "n_main": 36,
+   "n_low": 25,
+   "median_duration": 33.01137388778162,
+   "median_rel_spread": 0.037072782435143364
+  },
+  {
+   "delta_rel": 0.06,
+   "n_fragments": 73,
+   "n_main": 35,
+   "n_low": 19,
+   "median_duration": 42.859270790226844,
+   "median_rel_spread": 0.038871646943593546
+  },
+  {
+   "delta_rel": 0.07,
+   "n_fragments": 65,
+   "n_main": 39,
+   "n_low": 11,
+   "median_duration": 47.019693516278096,
+   "median_rel_spread": 0.05203147015373179
+  }
+ ],
+ "by_video": {
+  "video1": {
+   "n_fragments": 13,
+   "n_main": 3,
+   "n_low": 3,
+   "n_excluded": 7,
+   "duration_total": 294.064,
+   "impacts_total": 93
+  },
+  "video2": {
+   "n_fragments": 11,
+   "n_main": 4,
+   "n_low": 0,
+   "n_excluded": 7,
+   "duration_total": 245.841,
+   "impacts_total": 90
+  },
+  "video3": {
+   "n_fragments": 5,
+   "n_main": 2,
+   "n_low": 2,
+   "n_excluded": 1,
+   "duration_total": 197.957,
+   "impacts_total": 83
+  },
+  "video4": {
+   "n_fragments": 4,
+   "n_main": 1,
+   "n_low": 1,
+   "n_excluded": 2,
+   "duration_total": 131.149,
+   "impacts_total": 50
+  },
+  "video5": {
+   "n_fragments": 2,
+   "n_main": 2,
+   "n_low": 0,
+   "n_excluded": 0,
+   "duration_total": 107.597,
+   "impacts_total": 34
+  },
+  "video7": {
+   "n_fragments": 15,
+   "n_main": 9,
+   "n_low": 2,
+   "n_excluded": 4,
+   "duration_total": 516.863,
+   "impacts_total": 174
+  },
+  "video8": {
+   "n_fragments": 13,
+   "n_main": 5,
+   "n_low": 1,
+   "n_excluded": 7,
+   "duration_total": 437.391,
+   "impacts_total": 129
+  },
+  "video9": {
+   "n_fragments": 22,
+   "n_main": 2,
+   "n_low": 3,
+   "n_excluded": 17,
+   "duration_total": 459.992,
+   "impacts_total": 67
+  },
+  "video10": {
+   "n_fragments": 8,
+   "n_main": 3,
+   "n_low": 3,
+   "n_excluded": 2,
+   "duration_total": 251.029,
+   "impacts_total": 77
+  },
+  "video11": {
+   "n_fragments": 16,
+   "n_main": 3,
+   "n_low": 3,
+   "n_excluded": 10,
+   "duration_total": 439.352,
+   "impacts_total": 80
+  },
+  "video12": {
+   "n_fragments": 20,
+   "n_main": 1,
+   "n_low": 2,
+   "n_excluded": 17,
+   "duration_total": 231.071,
+   "impacts_total": 84
+  },
+  "video13": {
+   "n_fragments": 23,
+   "n_main": 1,
+   "n_low": 5,
+   "n_excluded": 17,
+   "duration_total": 658.184,
+   "impacts_total": 92
+  }
+ },
+ "totals": {
+  "n_fragments": 152,
+  "n_main": 36,
+  "n_low": 25,
+  "n_excluded": 91,
+  "n_phase_checks": 1053,
+  "n_phase_check_wrap_bug": 34,
+  "phase_check_median_abs_deg": 0.0006202949858220563,
+  "phase_check_max_abs_deg": 4.9936764832866345,
+  "phase_check_max_abs_deg_including_wrap": 176.32835764275694
+ }
+}

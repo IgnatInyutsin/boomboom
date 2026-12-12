@@ -1,0 +1,94 @@
+{
+ "n_used_with_phase": 1122,
+ "median_abs_dphase_deg": 5.379158,
+ "p95_abs_dphase_deg": 48.798074000000035,
+ "max_abs_dphase_deg": 139.442706,
+ "frac_abs_lt_10": 0.6532976827094474,
+ "frac_abs_lt_20": 0.8128342245989305,
+ "per_video": {
+  "movie02": {
+   "n": 12,
+   "median_abs_deg": 1.4082135,
+   "p95_abs_deg": 25.537353549999995,
+   "frac_abs_lt_10": 0.75
+  },
+  "video1": {
+   "n": 94,
+   "median_abs_deg": 4.753687,
+   "p95_abs_deg": 37.31230679999999,
+   "frac_abs_lt_10": 0.7553191489361702
+  },
+  "video10": {
+   "n": 83,
+   "median_abs_deg": 2.281238,
+   "p95_abs_deg": 7.74562,
+   "frac_abs_lt_10": 0.9518072289156626
+  },
+  "video11": {
+   "n": 79,
+   "median_abs_deg": 5.965129,
+   "p95_abs_deg": 27.418418199999927,
+   "frac_abs_lt_10": 0.6962025316455697
+  },
+  "video12": {
+   "n": 98,
+   "median_abs_deg": 5.858654,
+   "p95_abs_deg": 41.007735999999994,
+   "frac_abs_lt_10": 0.6428571428571429
+  },
+  "video13": {
+   "n": 93,
+   "median_abs_deg": 0.462838,
+   "p95_abs_deg": 6.59168239999998,
+   "frac_abs_lt_10": 0.967741935483871
+  },
+  "video2": {
+   "n": 89,
+   "median_abs_deg": 5.325559,
+   "p95_abs_deg": 42.71427039999999,
+   "frac_abs_lt_10": 0.550561797752809
+  },
+  "video3": {
+   "n": 89,
+   "median_abs_deg": 5.048499,
+   "p95_abs_deg": 44.1802846,
+   "frac_abs_lt_10": 0.6853932584269663
+  },
+  "video4": {
+   "n": 53,
+   "median_abs_deg": 8.086617,
+   "p95_abs_deg": 40.58942939999999,
+   "frac_abs_lt_10": 0.5471698113207547
+  },
+  "video5": {
+   "n": 32,
+   "median_abs_deg": 19.176896999999997,
+   "p95_abs_deg": 94.11486004999999,
+   "frac_abs_lt_10": 0.3125
+  },
+  "video6": {
+   "n": 41,
+   "median_abs_deg": 10.595086,
+   "p95_abs_deg": 51.700312,
+   "frac_abs_lt_10": 0.4878048780487805
+  },
+  "video7": {
+   "n": 169,
+   "median_abs_deg": 10.138226,
+   "p95_abs_deg": 43.031121799999994,
+   "frac_abs_lt_10": 0.4970414201183432
+  },
+  "video8": {
+   "n": 123,
+   "median_abs_deg": 6.564244,
+   "p95_abs_deg": 96.98649789999992,
+   "frac_abs_lt_10": 0.6097560975609756
+  },
+  "video9": {
+   "n": 67,
+   "median_abs_deg": 8.182901,
+   "p95_abs_deg": 40.54005519999999,
+   "frac_abs_lt_10": 0.5671641791044776
+  }
+ }
+}

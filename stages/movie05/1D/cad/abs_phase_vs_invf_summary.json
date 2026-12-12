@@ -1,0 +1,57 @@
+{
+ "source": {
+  "series": "stages/movie05/cad/phase_vs_freq_linearized_series.csv",
+  "impacts": "stages/movie05/cad/phase_vs_freq_linearized_impacts.csv"
+ },
+ "method": {
+  "phase_signed": "((phi + 180) mod 360) - 180",
+  "y": "abs_phase = abs(phase_signed), degrees",
+  "x": "inv_f = 1 / f, 1/Hz",
+  "near_zero": "|phi| <= 30 deg (phi <= 30 or phi >= 330) and f < 8.6 Hz",
+  "ols": "numpy.polyfit(x, y, 1): y = a*x + b",
+  "through_origin": "y = a*x, a = sum(x*y)/sum(x^2)",
+  "pearson_r": "numpy.corrcoef(x, y)[0,1]",
+  "R2": "r^2",
+  "line": "only within [x_min, x_max] of used group, no extrapolation",
+  "quadratic_R2": "diagnostic only, not plotted",
+  "approximation": "OLS only, no smoothing"
+ },
+ "series": {
+  "n": 30,
+  "a": 1259.2124335785513,
+  "b": -70.65674841968283,
+  "r": 0.34797123058341606,
+  "R2": 0.1210839773137369,
+  "x_min": 0.0927110567206245,
+  "x_max": 0.15644555694618273,
+  "through_origin_a": 649.6344287187936,
+  "quadratic_R2": 0.3438592589854964,
+  "n_total": 36,
+  "n_used": 30,
+  "near_zero": 6
+ },
+ "impacts": {
+  "n": 103,
+  "a": 1441.22024131085,
+  "b": -91.19481383885058,
+  "r": 0.4151261872926919,
+  "R2": 0.17232975137616713,
+  "x_min": 0.0927110567206245,
+  "x_max": 0.15644555694618273,
+  "through_origin_a": 663.6400757039282,
+  "quadratic_R2": 0.3729335788071457,
+  "n_total": 119,
+  "n_used": 103,
+  "near_zero": 16
+ },
+ "checks": {
+  "series_counts": true,
+  "impacts_counts": true,
+  "abs_phase_in_0_180": true,
+  "x_positive": true,
+  "r_in_minus1_1": true,
+  "R2_equals_r_squared": true,
+  "lines_within_group_x_range": true
+ },
+ "note": "Линейная связь |φ| от 1/f слабая: R² = 0.121 (series) и 0.172 (impacts), тогда как квадратичная модель даёт R² = 0.344 и 0.373. Зависимость заметно нелинейна."
+}

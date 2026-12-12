@@ -1,0 +1,22 @@
+{
+ "source": "stages/movie06/cad/period2_check_all_triples.csv",
+ "x": "r_avg",
+ "y": "phi(i+1)-phi(i) wrapped to [-180,180]",
+ "n_triples": 1135,
+ "n_phase_candidate": 81,
+ "n_candidate_near_q": 29,
+ "dphi_quantiles_deg": {
+  "p05": -152.24041090000003,
+  "p25": -49.177083499999995,
+  "median": 9.32157699999999,
+  "p75": 72.937835,
+  "p95": 151.929786
+ },
+ "frac_abs_dphi_lt_10": 0.10308370044052863,
+ "frac_abs_dphi_gt_20": 0.7991189427312775,
+ "frac_intermediate_20_160": 0.720704845814978,
+ "checks": {
+  "dphi_range": true,
+  "candidate_subset": true
+ }
+}

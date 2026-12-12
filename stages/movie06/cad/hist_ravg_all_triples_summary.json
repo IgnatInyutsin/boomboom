@@ -1,0 +1,17 @@
+{
+ "source": "stages/movie06/cad/period2_check_all_triples.csv",
+ "x": "log2(r_avg)",
+ "n_triples": 1135,
+ "r_avg_min": 0.188173,
+ "r_avg_max": 19.917909,
+ "r_avg_median": 1.451345,
+ "log2_range": [
+  -2.5,
+  4.5
+ ],
+ "log2_bin": 0.25,
+ "checks": {
+  "sum_counts": true,
+  "positive": true
+ }
+}

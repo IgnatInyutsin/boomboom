@@ -1,0 +1,144 @@
+{
+ "source": "movie04/videoN/cad/impacts.csv + all_points.csv + e_recalc_all + measurements.csv",
+ "x": "phase_time_deg (0…360)",
+ "y": "v_before_real_m_s",
+ "n_impacts": 1163,
+ "n_plotted": 1161,
+ "n_phase_missing": 2,
+ "n_speed_missing": 0,
+ "sources": {
+  "direct": 1054,
+  "parabola": 105,
+  "e_recalc": 4
+ },
+ "n_extrapolated": 105,
+ "v_range_m_s": [
+  -2.4576021984342615,
+  1.5963090944026939
+ ],
+ "by_video": {
+  "video8": {
+   "n_impacts": 132,
+   "n_with_phase": 132,
+   "n_with_speed": 132,
+   "sources": {
+    "direct": 127,
+    "parabola": 5
+   }
+  },
+  "video10": {
+   "n_impacts": 83,
+   "n_with_phase": 83,
+   "n_with_speed": 83,
+   "sources": {
+    "direct": 83
+   }
+  },
+  "video7": {
+   "n_impacts": 174,
+   "n_with_phase": 174,
+   "n_with_speed": 174,
+   "sources": {
+    "direct": 171,
+    "parabola": 3
+   }
+  },
+  "video11": {
+   "n_impacts": 89,
+   "n_with_phase": 89,
+   "n_with_speed": 89,
+   "sources": {
+    "direct": 88,
+    "parabola": 1
+   }
+  },
+  "video2": {
+   "n_impacts": 94,
+   "n_with_phase": 94,
+   "n_with_speed": 94,
+   "sources": {
+    "direct": 78,
+    "parabola": 16
+   }
+  },
+  "video12": {
+   "n_impacts": 105,
+   "n_with_phase": 104,
+   "n_with_speed": 105,
+   "sources": {
+    "direct": 103,
+    "parabola": 2
+   }
+  },
+  "video3": {
+   "n_impacts": 89,
+   "n_with_phase": 89,
+   "n_with_speed": 89,
+   "sources": {
+    "direct": 79,
+    "parabola": 10
+   }
+  },
+  "video4": {
+   "n_impacts": 54,
+   "n_with_phase": 54,
+   "n_with_speed": 54,
+   "sources": {
+    "direct": 51,
+    "parabola": 3
+   }
+  },
+  "video6": {
+   "n_impacts": 44,
+   "n_with_phase": 44,
+   "n_with_speed": 44,
+   "sources": {
+    "direct": 33,
+    "parabola": 11
+   }
+  },
+  "video1": {
+   "n_impacts": 101,
+   "n_with_phase": 101,
+   "n_with_speed": 101,
+   "sources": {
+    "direct": 64,
+    "parabola": 35,
+    "e_recalc": 2
+   }
+  },
+  "video13": {
+   "n_impacts": 93,
+   "n_with_phase": 93,
+   "n_with_speed": 93,
+   "sources": {
+    "direct": 79,
+    "parabola": 14
+   }
+  },
+  "video5": {
+   "n_impacts": 35,
+   "n_with_phase": 34,
+   "n_with_speed": 35,
+   "sources": {
+    "parabola": 4,
+    "direct": 31
+   }
+  },
+  "video9": {
+   "n_impacts": 70,
+   "n_with_phase": 70,
+   "n_with_speed": 70,
+   "sources": {
+    "direct": 67,
+    "parabola": 1,
+    "e_recalc": 2
+   }
+  }
+ },
+ "checks": {
+  "events_le_1163": true,
+  "plotted_positive": true,
+  "phase_range": true
+ }
+}

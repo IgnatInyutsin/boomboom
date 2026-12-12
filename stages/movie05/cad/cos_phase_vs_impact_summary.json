@@ -1,0 +1,158 @@
+{
+ "source": "stages/movie04/video*/cad/{table,impacts}.csv",
+ "method": {
+  "smoothing": "Hampel(k=2)",
+  "signal": "z = -(y - mean(y))",
+  "crossings": "z: снизу вверх через 0",
+  "phase": "360 * (t - C[k]) / (C[k+1] - C[k]), C[k] <= t < C[k+1]",
+  "cos_phase": "cos(radians(phase_deg))",
+  "phase_source": "пересчёт по table.csv, не measurements.csv",
+  "near_wrap_deg": 10.0,
+  "videos": [
+   "video1",
+   "video2",
+   "video3",
+   "video4",
+   "video5",
+   "video6",
+   "video7",
+   "video8",
+   "video9",
+   "video10",
+   "video11",
+   "video12",
+   "video13"
+  ],
+  "diagnostic_videos": [
+   "video6"
+  ]
+ },
+ "totals": {
+  "impacts_total": 1163,
+  "phase_ok": 1155,
+  "skipped": 8,
+  "cos_min": -1.0,
+  "cos_max": 0.999999,
+  "cos_negative": 459,
+  "near_0_360": 104,
+  "phase_min_deg": 0.294668,
+  "phase_max_deg": 359.920224,
+  "cos_plots": 13
+ },
+ "by_video": {
+  "video1": {
+   "impacts_total": 101,
+   "phase_ok": 101,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 184,
+   "freq_hz_median": 9.571190607973543
+  },
+  "video2": {
+   "impacts_total": 94,
+   "phase_ok": 94,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 138,
+   "freq_hz_median": 8.557166672436944
+  },
+  "video3": {
+   "impacts_total": 89,
+   "phase_ok": 85,
+   "skipped": 4,
+   "skip_reasons": {
+    "before first upward crossing": 4
+   },
+   "n_crossings": 111,
+   "freq_hz_median": 9.066571234250144
+  },
+  "video4": {
+   "impacts_total": 54,
+   "phase_ok": 54,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 79,
+   "freq_hz_median": 9.0831920532152
+  },
+  "video5": {
+   "impacts_total": 35,
+   "phase_ok": 34,
+   "skipped": 1,
+   "skip_reasons": {
+    "after last upward crossing": 1
+   },
+   "n_crossings": 66,
+   "freq_hz_median": 9.441595167626675
+  },
+  "video6": {
+   "impacts_total": 44,
+   "phase_ok": 44,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 80,
+   "freq_hz_median": 9.050033411842849
+  },
+  "video7": {
+   "impacts_total": 174,
+   "phase_ok": 174,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 267,
+   "freq_hz_median": 8.075920772722883
+  },
+  "video8": {
+   "impacts_total": 132,
+   "phase_ok": 132,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 219,
+   "freq_hz_median": 8.097973508429538
+  },
+  "video9": {
+   "impacts_total": 70,
+   "phase_ok": 70,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 289,
+   "freq_hz_median": 9.828270692962395
+  },
+  "video10": {
+   "impacts_total": 83,
+   "phase_ok": 82,
+   "skipped": 1,
+   "skip_reasons": {
+    "after last upward crossing": 1
+   },
+   "n_crossings": 127,
+   "freq_hz_median": 8.072426250416253
+  },
+  "video11": {
+   "impacts_total": 89,
+   "phase_ok": 89,
+   "skipped": 0,
+   "skip_reasons": {},
+   "n_crossings": 241,
+   "freq_hz_median": 8.45861541782143
+  },
+  "video12": {
+   "impacts_total": 105,
+   "phase_ok": 104,
+   "skipped": 1,
+   "skip_reasons": {
+    "after last upward crossing": 1
+   },
+   "n_crossings": 145,
+   "freq_hz_median": 8.841237196278263
+  },
+  "video13": {
+   "impacts_total": 93,
+   "phase_ok": 92,
+   "skipped": 1,
+   "skip_reasons": {
+    "before first upward crossing": 1
+   },
+   "n_crossings": 413,
+   "freq_hz_median": 9.855761687284714
+  }
+ }
+}

@@ -1,0 +1,146 @@
+Параметр;Значение;Ед.;Источник;Примечание
+stage;stages/movie06;—;—;высотная фаза и QC амплитуды
+source_movie04;stages/movie04/video1…video13;—;чтение;13 видео, 1163 удара
+source_movie02_exp;stages/movie02_exp/cad/series_impacts.csv;—;чтение;12 опубликованных 1T-ударов
+source_movie02;stages/movie02/cad/measurements.csv;—;чтение;высота стола для movie02_exp
+k_slow_motion;16.0;×;movie02_exp/официально;480 fps → 30 fps
+phase_zero;переход снизу вверх через среднее;—;схема проекта;φ=0 при h=0, v_table>0
+height_phase;h=A·sin φ;—;метод;cos φ=sign(v)·sqrt(1−(h/A)²)
+amplitude;A=(max z_detr−min z_detr)/2;мм;метод;по каждому циклу
+hampel_k;2;отсчётов;метод;5-точечное окно
+hampel_nsigma;3.0;—;метод;|z−median|>3·1.4826·MAD
+amp_hampel_k;3;циклов;метод;7-точечное окно
+trend;Savitzky–Golay, окно ≈2.2·T, poly 2;—;метод;
+period_min;1.0;с видео;метод;валидный цикл
+period_max;3.0;с видео;метод;валидный цикл
+min_valid_frac;0.50;—;QC;минимум валидных кадров цикла
+max_interp_frac;0.25;—;QC;максимум интерполированных кадров цикла
+one_t_tol;0.10;—;требование;|dt/T_avg−1| < 0.10
+one_t_rule;оба соседних интервала;—;требование;строгий 1T
+points_total;1175;шт;расчёт;1163 + 12
+used_main;1122;шт;расчёт;входят в графики, МНК и heatmap
+excluded;53;шт;QC;h_over_A 29, bad_cycle 17, amp_vs_median 2, amp_vs_expected 3, no_cycle 2
+one_t_strict_raw;62;шт;расчёт;оба соседних интервала <10 %
+one_t_strict_main;62;шт;расчёт;после used_main
+one_t_published;12;шт;movie02_exp;12 ударов серий
+one_t_main;68;шт;расчёт;strict main + published
+one_t_any_raw;398;шт;диагностика;хотя бы один сосед
+ols_all_n;809;шт;МНК;cos φ ≥ 0, все точки
+ols_all_a;-0.000490742;с²;МНК;y=1/f²=a·cos φ+b
+ols_all_b;0.013574237;с²;МНК;
+ols_all_r;-0.049596;—;МНК;Pearson
+ols_all_R2;0.002460;—;МНК;R²=r²
+ols_1t_n;58;шт;МНК;cos φ ≥ 0, 1T
+ols_1t_a;-0.001545589;с²;МНК;
+ols_1t_b;0.014711445;с²;МНК;
+ols_1t_r;-0.099216;—;МНК;
+ols_1t_R2;0.009844;—;МНК;
+ols_1t_cos_vs_invf2_a;-6.369011;1/с²;МНК;cos φ = a·(1/f²)+b
+ols_1t_cos_vs_invf2_b;0.857801;—;МНК;
+ols_1t_cos_vs_invf2_r;-0.099216;—;МНК;Pearson
+ols_1t_cos_vs_invf2_R2;0.009844;—;МНК;
+e_vrel_up_n;88;шт;МНК;cos φ > 0, e<1
+e_vrel_up_a;-0.520;с/м;МНК;e=a·v_rel+b
+e_vrel_up_b;0.899;—;МНК;
+e_vrel_up_r;-0.455;—;МНК;
+e_vrel_up_R2;0.207;—;МНК;
+e_vrel_down_n;18;шт;МНК;cos φ < 0, e<1
+e_vrel_down_a;-0.877;с/м;МНК;
+e_vrel_down_b;1.249;—;МНК;
+e_vrel_down_r;-0.475;—;МНК;
+e_vrel_down_R2;0.226;—;МНК;
+e_vrel_excluded_e_ge_1;11;шт;фильтр;
+e_vrel_qc_skipped;6;шт;фильтр;
+e_vrel_cos_zero;2;шт;фильтр;
+e_vrel_phi_pos_n;49;шт;МНК;phase_signed > 0, e<1
+e_vrel_phi_pos_a;-0.608;с/м;МНК;e=a·v_rel+b
+e_vrel_phi_pos_b;0.958;—;МНК;
+e_vrel_phi_pos_r;-0.530;—;МНК;
+e_vrel_phi_pos_R2;0.281;—;МНК;
+e_vrel_phi_neg_n;59;шт;МНК;phase_signed < 0, e<1
+e_vrel_phi_neg_a;-0.590;с/м;МНК;
+e_vrel_phi_neg_b;1.002;—;МНК;
+e_vrel_phi_neg_r;-0.457;—;МНК;
+e_vrel_phi_neg_R2;0.209;—;МНК;
+
+heatmap_all_in_range;1050;шт;heatmap;7…11 Гц
+heatmap_1t_in_range;61;шт;heatmap;7…11 Гц
+heatmap_colormap;YlOrRd;—;heatmap;тёплый цвет = больше точек
+phase_validation_median;5.379;°;сверка;|φ_h−φ_t|
+phase_validation_p95;48.798;°;сверка;|φ_h−φ_t|
+phase_validation_lt10;0.653;доля;сверка;|Δφ|<10°
+hampel_replaced_total;9;кадров;Hampel;все 13 видео — 0, movie02 — 9
+master_csv;cad/all_points.csv;—;выход;64 колонки, 1175 строк
+mode_map_intervals;1097;шт;карта режимов;movie04 used_main=1
+mode_map_ratio_median;1.154;—;карта режимов;Δt/T_avg
+mode_map_both_1t_10;56;шт;карта режимов;оба соседа ±10 %
+mode_map_both_1t_05;21;шт;карта режимов;оба соседа ±5 %
+mode_map_both_2t_10;10;шт;карта режимов;
+mode_map_both_4t_10;4;шт;карта режимов;
+mode_map_one_side_1t_10;372;шт;карта режимов;хотя бы одна сторона
+mode_map_ratio_gt_5;84;шт;карта режимов;
+mode_map_continuous_points;1018;шт;карта режимов;в диапазоне 0.18…11
+mode_map_continuous_outside;66;шт;карта режимов;вне диапазона
+ball_material;резиновый;—;уточнение пользователя;во всех экспериментах
+poincare_return_pairs;1097;шт;return map;movie04, used_main=1
+poincare_return_diag_10;0.112;доля;return map;|Δφ|<10°
+poincare_return_one_t_diag_10;0.357;доля;return map;только 1T
+poincare_return_time_diag_10;0.107;доля;return map time phase;|Δφ|<10°
+poincare_return_time_one_t_diag_10;0.304;доля;return map time phase;только 1T
+phase_hist_height_90;45;шт;сравнение фаз;высотная, 90°±5°
+phase_hist_height_270;51;шт;сравнение фаз;высотная, 270°±5°
+phase_hist_time_90;17;шт;сравнение фаз;время, 90°±5°
+phase_hist_time_270;30;шт;сравнение фаз;время, 270°±5°
+video9_polyline_points;70;шт;video9;v_pre от phi
+video9_polyline_direct;67;шт;video9;v_ball_pre напрямую
+video9_polyline_erecalc;2;шт;video9;из e_recalc_all
+video9_polyline_extrap;1;шт;video9;парабола
+video9_polyline_segments;7;шт;video9;разрывы по времени
+video9_v_range;-0.930…-0.086;м/с;video9;
+video9_poincare_crossings;298;шт;video9;phi=0
+video9_poincare_points;250;шт;video9;валидный шарик
+video9_poincare_skipped;48;шт;video9;шарик не виден
+video9_phase_window;40…50;с;video9;фазовые портреты
+video9_phase_impacts;5;шт;video9;
+video9_phase_valid_ball;0.91;доля;video9;
+video8_poincare_points;223;шт;video8;phi=0
+video10_poincare_points;131;шт;video10;phi=0
+video8_poincare_skipped;0;шт;video8;
+video10_poincare_skipped;1;шт;video10;
+poincare_zv_all_videos;poincare_zv_all_videos.svg;—;все видео;сетка 4×4 с f_med
+impact_map_impacts;1163;шт;impact map;все видео
+impact_map_plotted;1161;шт;impact map;с фазой и скоростью
+impact_map_direct;1054;шт;impact map;v_ball_pre напрямую
+impact_map_extrapolated;105;шт;impact map;парабола/линия
+impact_map_erecalc;4;шт;impact map;из e_recalc_all
+impact_map_phase_axis;0…360;—;impact map;phase_time_deg
+impact_map_sort;по средней f возрастание;—;impact map и Poincaré;video8…video9
+impact_map_heatmap_by_video;fig/impact_map_heatmap_by_video_sorted.svg;—;impact map;доля ударов в ячейке, %
+mode_map_all_videos_density;fig/mode_map_all_videos_density.svg;—;карта режимов;цвет — KDE-плотность, сортировка по средней f
+mode_map_all_videos_heatmap;fig/mode_map_all_videos_heatmap.svg;—;карта режимов;цвет — % внутри своего N, сортировка по средней f
+mode_map_stable_freq_heatmap;fig/mode_map_stable_freq_heatmap.svg;—;карта режимов;CV(f) ≤ 7.5 %, 5 видео
+mode_map_stable_freq_cv;0.075;—;карта режимов;порог CV
+mode_map_stable_plus_segments;fig/mode_map_stable_plus_segments_heatmap.svg;—;карта режимов;9 видео, исключены 1,6,7,12
+mode_map_stable_plus_segments_density;fig/mode_map_stable_plus_segments_density.svg;—;карта режимов;точки, цвет — KDE-плотность внутри панели
+period2_check;fig/period2_check.svg;—;проверка;period-doubling A,B,A vs 2T spacing
+period2_total_triples;214;шт;проверка;после r_avg и диапазона
+period2_velocity_confirmed;4;шт;проверка;q=1, phase+velocity
+period2_1t;147;шт;проверка;троек q=1
+period2_period2;26;шт;проверка;q=0.5 6, q=1 17, q=2 3
+period2_2t_spacing;35;шт;проверка;троек q=2
+period2_all_triples;1135;шт;проверка;без отсева по q
+period2_all_phase_candidates;81;шт;проверка;возврат фазы, без q-фильтра
+period2_all_near_q;29;шт;проверка;из 81 near q
+phase_step_vs_ravg;fig/phase_step_vs_ravg.svg;—;проверка;Δφ от r_avg, все тройки
+phase_step_intermediate_frac;0.721;доля;проверка;20<|Δφ|<160°
+phase_step_abs_lt10;0.103;доля;проверка;|Δφ|<10°
+hist_dphi_ravg1;fig/hist_dphi_ravg1.svg;—;проверка;|r_avg-1|≤0.1
+hist_dphi_ravg1_n;186;шт;проверка;
+hist_dphi_ravg1_median;-4.4;°;проверка;
+hist_dphi_ravg1_lt10;0.134;доля;проверка;
+hist_ravg_all_triples;fig/hist_ravg_all_triples.svg;—;проверка;отдельная гистограмма r_avg
+hist_ravg_all_n;1135;шт;проверка;все тройки
+hist_ravg_all_median;1.451;—;проверка;медиана r_avg
+heatmap_hist_ravg_freq;fig/heatmap_hist_ravg_freq.svg;—;проверка;r_avg × f тепловая карта
+heatmap_hist_ravg_freq_in_range;1105;шт;проверка;f=6..12 Гц
+heatmap_hist_ravg_freq_peak;18;шт;проверка;r≈1.09, f≈8.1 Гц

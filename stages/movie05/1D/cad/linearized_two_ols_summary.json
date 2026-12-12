@@ -1,0 +1,76 @@
+{
+ "source": {
+  "series": "stages/movie05/cad/phase_vs_freq_linearized_series.csv",
+  "impacts": "stages/movie05/cad/phase_vs_freq_linearized_impacts.csv"
+ },
+ "method": {
+  "x": "inv_f2 = 1 / f^2",
+  "y": "cos_phase = cos(phi)",
+  "near_zero": "|phi| <= 30 deg (phi <= 30 or phi >= 330) and f < 8.6 Hz",
+  "upper": "cos_phase >= 0",
+  "lower": "cos_phase < 0",
+  "ols": "numpy.polyfit(x, y, 1): y = a*x + b",
+  "pearson_r": "numpy.corrcoef(x, y)[0,1]",
+  "R2": "r^2",
+  "line": "only within [x_min, x_max] of the group, no extrapolation",
+  "combined_r": "Pearson r over all used points (upper+lower), no line",
+  "approximation": "OLS only, no smoothing"
+ },
+ "series": {
+  "upper": {
+   "n": 20,
+   "a": -55.88391111144065,
+   "b": 1.4362311661725837,
+   "r": -0.41178406168453285,
+   "R2": 0.16956611345741116,
+   "x_min": 0.01003831,
+   "x_max": 0.0156469
+  },
+  "lower": {
+   "n": 10,
+   "a": -21.458551237098586,
+   "b": -0.4098628950141735,
+   "r": -0.45295734023192924,
+   "R2": 0.2051703520699837,
+   "x_min": 0.00859534,
+   "x_max": 0.02447521
+  },
+  "near_zero": 6,
+  "n_total": 36,
+  "n_used": 30,
+  "combined_r": -0.36936581798918294
+ },
+ "impacts": {
+  "upper": {
+   "n": 66,
+   "a": -42.8987906431403,
+   "b": 1.282144805642529,
+   "r": -0.3176559978447276,
+   "R2": 0.10090533296672957,
+   "x_min": 0.01003831,
+   "x_max": 0.0156469
+  },
+  "lower": {
+   "n": 37,
+   "a": -20.95144670074873,
+   "b": -0.39096671085665424,
+   "r": -0.42281901341950223,
+   "R2": 0.1787759181090412,
+   "x_min": 0.00859534,
+   "x_max": 0.02447521
+  },
+  "near_zero": 16,
+  "n_total": 119,
+  "n_used": 103,
+  "combined_r": -0.4359535513613007
+ },
+ "checks": {
+  "series_used_plus_near_zero_equals_36": true,
+  "impacts_used_plus_near_zero_equals_119": true,
+  "series_upper_plus_lower_equals_used": true,
+  "impacts_upper_plus_lower_equals_used": true,
+  "r_in_minus1_1": true,
+  "R2_equals_r_squared": true,
+  "lines_within_group_x_range": true
+ }
+}

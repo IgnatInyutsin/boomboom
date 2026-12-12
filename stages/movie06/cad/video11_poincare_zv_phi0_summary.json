@@ -1,0 +1,24 @@
+{
+ "video": "video11",
+ "section": "phi=0 (upward mean crossing of table)",
+ "period_s": 1.5,
+ "f_real_mean_hz": 8.360396354430382,
+ "f_real_median_hz": 8.324714,
+ "n_freq_points": 79,
+ "n_crossings": 271,
+ "n_points": 190,
+ "n_skipped_no_ball": 81,
+ "z_rel_range_mm": [
+  -5.959,
+  33.221999999999994
+ ],
+ "v_rel_range_m_s": [
+  -0.5406551141130097,
+  1.0085451097555098
+ ],
+ "checks": {
+  "crossings_positive": true,
+  "points_le_crossings": true,
+  "all_finite": true
+ }
+}

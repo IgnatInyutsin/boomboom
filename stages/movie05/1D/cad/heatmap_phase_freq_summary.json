@@ -1,0 +1,197 @@
+{
+ "source": "cad/phase_hist_by_freq_points.csv",
+ "method": {
+  "one_t": "для каждого видео удары сортируются по t_video; для соседних i,i+1: dt=t[i+1]-t[i], T_avg=(16/f[i]+16/f[i+1])/2, ratio=dt/T_avg; 1T если |ratio-1| <= 0.10; удар 1T, если входит хотя бы в один 1T-интервал",
+  "one_t_tol": 0.1,
+  "heat_f_range_hz": [
+   7.0,
+   11.0
+  ],
+  "heat_f_bin_width_hz": 0.25,
+  "heat_n_f_bins": 16,
+  "phase_signed_definition": "phase_signed = ((phi + 180) mod 360) - 180",
+  "phase_signed_range_deg": [
+   -180.0,
+   180.0
+  ],
+  "phase_signed_bin_width_deg": 15.0,
+  "heat_n_phase_bins": 24,
+  "phase_zero_at_center": true,
+  "colormap": "viridis, masked zero cells white",
+  "approximation": "none"
+ },
+ "bins": {
+  "f_edges_hz": [
+   7.0,
+   7.25,
+   7.5,
+   7.75,
+   8.0,
+   8.25,
+   8.5,
+   8.75,
+   9.0,
+   9.25,
+   9.5,
+   9.75,
+   10.0,
+   10.25,
+   10.5,
+   10.75,
+   11.0
+  ],
+  "phase_signed_edges_deg": [
+   -180.0,
+   -165.0,
+   -150.0,
+   -135.0,
+   -120.0,
+   -105.0,
+   -90.0,
+   -75.0,
+   -60.0,
+   -45.0,
+   -30.0,
+   -15.0,
+   0.0,
+   15.0,
+   30.0,
+   45.0,
+   60.0,
+   75.0,
+   90.0,
+   105.0,
+   120.0,
+   135.0,
+   150.0,
+   165.0,
+   180.0
+  ],
+  "last_f_bin_includes_11": true,
+  "phase_zero_is_boundary_between_bins": [
+   12,
+   13
+  ]
+ },
+ "totals": {
+  "points_total": 1155,
+  "n_all": 1047,
+  "n_1t": 346,
+  "n_1t_all_f": 375,
+  "n_1t_out_of_range": 29,
+  "n_intervals_total": 1142,
+  "n_1t_intervals": 215,
+  "ratio_1t_min": 0.9001481195398736,
+  "ratio_1t_max": 1.098174628439891,
+  "ratio_all_min": 0.12355685065814516,
+  "ratio_all_max": 37.32062678796003,
+  "sum_counts_all": 1047,
+  "sum_counts_1t": 346
+ },
+ "by_video": {
+  "video1": {
+   "points": 101,
+   "in_range": 100,
+   "one_t_all": 29,
+   "one_t_in_range": 28,
+   "one_t_intervals": 16
+  },
+  "video2": {
+   "points": 94,
+   "in_range": 93,
+   "one_t_all": 23,
+   "one_t_in_range": 23,
+   "one_t_intervals": 13
+  },
+  "video3": {
+   "points": 85,
+   "in_range": 78,
+   "one_t_all": 24,
+   "one_t_in_range": 22,
+   "one_t_intervals": 13
+  },
+  "video4": {
+   "points": 54,
+   "in_range": 53,
+   "one_t_all": 26,
+   "one_t_in_range": 26,
+   "one_t_intervals": 15
+  },
+  "video5": {
+   "points": 34,
+   "in_range": 25,
+   "one_t_all": 13,
+   "one_t_in_range": 11,
+   "one_t_intervals": 8
+  },
+  "video6": {
+   "points": 44,
+   "in_range": 39,
+   "one_t_all": 13,
+   "one_t_in_range": 13,
+   "one_t_intervals": 7
+  },
+  "video7": {
+   "points": 174,
+   "in_range": 172,
+   "one_t_all": 50,
+   "one_t_in_range": 50,
+   "one_t_intervals": 27
+  },
+  "video8": {
+   "points": 132,
+   "in_range": 85,
+   "one_t_all": 39,
+   "one_t_in_range": 25,
+   "one_t_intervals": 24
+  },
+  "video9": {
+   "points": 70,
+   "in_range": 57,
+   "one_t_all": 27,
+   "one_t_in_range": 22,
+   "one_t_intervals": 15
+  },
+  "video10": {
+   "points": 82,
+   "in_range": 78,
+   "one_t_all": 44,
+   "one_t_in_range": 42,
+   "one_t_intervals": 27
+  },
+  "video11": {
+   "points": 89,
+   "in_range": 85,
+   "one_t_all": 31,
+   "one_t_in_range": 30,
+   "one_t_intervals": 19
+  },
+  "video12": {
+   "points": 104,
+   "in_range": 98,
+   "one_t_all": 37,
+   "one_t_in_range": 37,
+   "one_t_intervals": 20
+  },
+  "video13": {
+   "points": 92,
+   "in_range": 84,
+   "one_t_all": 19,
+   "one_t_in_range": 17,
+   "one_t_intervals": 11
+  }
+ },
+ "checks": {
+  "n_all_equals_in_range": true,
+  "n_1t_equals_flagged_in_range": true,
+  "sum_counts_all_equals_n_all": true,
+  "sum_counts_1t_equals_n_1t": true,
+  "one_t_subset_of_all": true,
+  "one_t_subset_by_video_id": true,
+  "f_bins_16_width_0_25": true,
+  "phase_bins_24_width_15": true,
+  "phase_bins_symmetric_minus180_180": true,
+  "phase_zero_at_center": true,
+  "every_point_one_cell": true
+ }
+}

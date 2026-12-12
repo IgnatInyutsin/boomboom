@@ -1,0 +1,24 @@
+{
+ "session_id": "ses_d997df706ffetUDFhz0dpZShG0",
+ "assistant_messages": 675,
+ "tokens": {
+  "input_uncached": 2158762,
+  "cached_input": 352764800,
+  "output": 319004,
+  "reasoning": 236536,
+  "output_including_reasoning": 555540,
+  "total": 355479102
+ },
+ "cost_usd": {
+  "input_uncached": 0.3238143,
+  "cached_input": 1.0582944,
+  "output_including_reasoning": 0.333324,
+  "sum_by_rates": 1.7154327,
+  "exact_session_cost": 1.7154326999999998
+ },
+ "rates_usd_per_million": {
+  "input_uncached": 0.15,
+  "cached_input": 0.003,
+  "output": 0.6
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "source": "stages/movie06/cad/impact_map_v_before_phi.csv",
+ "x": "phase_time_deg (0…360)",
+ "y": "v_before_real_m_s",
+ "n_points": 1161,
+ "n_outside": 0,
+ "x_bins": {
+  "min": 0.0,
+  "max": 360.0,
+  "step": 20.0,
+  "n": 18
+ },
+ "y_bins": {
+  "min": -2.6,
+  "max": 1.8,
+  "step": 0.2,
+  "n": 22
+ },
+ "max_count": 32,
+ "sum_counts": 1161,
+ "checks": {
+  "sum_equals_inside": true,
+  "phase_zero_left": true
+ }
+}

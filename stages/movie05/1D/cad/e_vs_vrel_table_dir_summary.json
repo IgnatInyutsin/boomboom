@@ -1,0 +1,42 @@
+{
+ "source_e": "e_recalc_all/all_impacts.csv",
+ "source_phase": "cad/cos_phase_vs_impact.csv",
+ "match": "(video, impact_id)",
+ "k": 16.0,
+ "x": "approach_real = approach_video * k / 1000, м/с",
+ "filter": "e < 1",
+ "grouping": "cos(phase_deg): >0 table_up, <0 table_down, =0 cos_zero",
+ "n_total": 125,
+ "n_matched": 125,
+ "n_skipped": 0,
+ "n_used_e_lt_1": 109,
+ "n_excluded_e_ge_1": 16,
+ "check_used_plus_skipped": 125,
+ "counts": {
+  "table_up": 84,
+  "table_down": 25,
+  "cos_zero": 0
+ },
+ "groups": {
+  "table_up": {
+   "a": -0.514881677,
+   "b": 0.891438568,
+   "r": -0.435411847,
+   "r2": 0.189583477,
+   "n": 84,
+   "x_min": 0.671872,
+   "x_max": 1.331072
+  },
+  "table_down": {
+   "a": -0.744596943,
+   "b": 1.142962424,
+   "r": -0.485355867,
+   "r2": 0.235570318,
+   "n": 25,
+   "x_min": 0.59176,
+   "x_max": 1.180304
+  }
+ },
+ "cos_zero_n": 0,
+ "cos_zero_impact_ids": []
+}

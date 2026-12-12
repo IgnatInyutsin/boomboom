@@ -1,0 +1,89 @@
+{
+ "source": "stages/movie06/cad/all_points.csv",
+ "selection": "source=movie04, used_main=1",
+ "definition": "x=phi_i, y=phi_{i+1} for consecutive impacts within video",
+ "n_impacts": 1110,
+ "n_pairs": 1097,
+ "n_videos": 13,
+ "diag_tol_deg": 10.0,
+ "frac_abs_dphi_lt_10": 0.11212397447584321,
+ "median_abs_dphi": 61.262429,
+ "p95_abs_dphi": 166.2676616,
+ "one_t_points": 56,
+ "one_t_frac_abs_dphi_lt_10": 0.35714285714285715,
+ "one_t_median_abs_dphi": 17.514037000000002,
+ "other_frac_abs_dphi_lt_10": 0.0989433237271854,
+ "other_median_abs_dphi": 65.811643,
+ "by_video": {
+  "video1": {
+   "n_pairs": 93,
+   "frac_abs_dphi_lt_10": 0.053763440860215055,
+   "median_abs_dphi": 65.838212
+  },
+  "video2": {
+   "n_pairs": 88,
+   "frac_abs_dphi_lt_10": 0.10227272727272728,
+   "median_abs_dphi": 69.6465035
+  },
+  "video3": {
+   "n_pairs": 88,
+   "frac_abs_dphi_lt_10": 0.10227272727272728,
+   "median_abs_dphi": 58.269769
+  },
+  "video4": {
+   "n_pairs": 52,
+   "frac_abs_dphi_lt_10": 0.07692307692307693,
+   "median_abs_dphi": 52.59250750000001
+  },
+  "video5": {
+   "n_pairs": 31,
+   "frac_abs_dphi_lt_10": 0.12903225806451613,
+   "median_abs_dphi": 73.87276000000003
+  },
+  "video6": {
+   "n_pairs": 40,
+   "frac_abs_dphi_lt_10": 0.075,
+   "median_abs_dphi": 55.776866999999996
+  },
+  "video7": {
+   "n_pairs": 168,
+   "frac_abs_dphi_lt_10": 0.10714285714285714,
+   "median_abs_dphi": 87.27420750000002
+  },
+  "video8": {
+   "n_pairs": 122,
+   "frac_abs_dphi_lt_10": 0.14754098360655737,
+   "median_abs_dphi": 72.45881250000001
+  },
+  "video9": {
+   "n_pairs": 66,
+   "frac_abs_dphi_lt_10": 0.24242424242424243,
+   "median_abs_dphi": 21.50858699999999
+  },
+  "video10": {
+   "n_pairs": 82,
+   "frac_abs_dphi_lt_10": 0.15853658536585366,
+   "median_abs_dphi": 53.2575355
+  },
+  "video11": {
+   "n_pairs": 78,
+   "frac_abs_dphi_lt_10": 0.11538461538461539,
+   "median_abs_dphi": 50.61859200000002
+  },
+  "video12": {
+   "n_pairs": 97,
+   "frac_abs_dphi_lt_10": 0.07216494845360824,
+   "median_abs_dphi": 70.73252299999996
+  },
+  "video13": {
+   "n_pairs": 92,
+   "frac_abs_dphi_lt_10": 0.08695652173913043,
+   "median_abs_dphi": 61.814448999999996
+  }
+ },
+ "checks": {
+  "pairs_eq_impacts_minus_videos": true,
+  "phase_range": true,
+  "no_nan": true
+ }
+}

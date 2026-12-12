@@ -1,0 +1,27 @@
+Параметр;Значение;Ед.;Источник;Примечание
+videos;12;шт;summary.json;video6 исключён
+block_target;10.0;с;summary.json;блоки частоты
+delta_rel;0.05;—;summary.json;единый порог на все видео
+min_duration;20.0;с;summary.json;минимум фрагмента
+min_impacts_main;10;шт;summary.json;основная точка
+min_impacts_low;5;шт;summary.json;полая точка
+n_fragments;152;шт;summary.json;все сегменты
+n_valid_20s;84;шт;summary.json;фрагменты ≥20 с
+n_main;36;шт;summary.json;≥10 ударов
+n_low;25;шт;summary.json;5…9 ударов
+n_few;23;шт;summary.json;<5 ударов, только CSV
+main_impacts_total;676;шт;fragments.csv;удары в основных
+main_impacts_median;15;шт;fragments.csv;медиана на фрагмент
+main_duration_median;45.7;с;fragments.csv;
+main_duration_min;22.6;с;fragments.csv;
+main_duration_max;147.1;с;fragments.csv;
+f_real_min;6.447;Гц;fragments.csv;основные фрагменты
+f_real_max;10.729;Гц;fragments.csv;основные фрагменты
+phase_median_min;4.372;°;fragments.csv;основные фрагменты
+phase_median_max;355.782;°;fragments.csv;основные фрагменты
+block_noise_median;0.021478;—;summary.json;разброс соседних блоков
+block_noise_p95;0.031345;—;summary.json;
+phase_check_n;1053;шт;summary.json;сверка с measurements.csv
+phase_check_median_abs;0.00062;°;summary.json;
+phase_check_max_abs;4.9937;°;summary.json;без wrap-случая
+phase_wrap_bug;34;шт;summary.json;испорченная phase_deg movie04

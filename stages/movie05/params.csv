@@ -35,12 +35,16 @@ folded_impacts_red;55;шт;folded_summary.json;
 folded_impacts_blue;27;шт;folded_summary.json;
 folded_impacts_omitted;37;шт;folded_summary.json;
 linearized_x;1 / f^2;с²;linearized;без g и A
-linearized_y;cos(phi_folded);—;linearized;phi 0..90°
+linearized_y;cos(phase_deg);—;linearized;phi 0..360, cos склеивает phi и 360-phi
+linearized_phase;0..360;°;linearized;исходная фаза
 linearized_uses_g;no;—;linearized;
 linearized_uses_A;no;—;linearized;
 linearized_uses_e;no;—;linearized;
-linearized_points_series;26;шт;linearized_summary.json;18 красных + 8 синих
-linearized_points_impacts;82;шт;linearized_summary.json;55 красных + 27 синих
+linearized_points_series;36;шт;linearized_summary.json;все точки, movie04 33 + movie02_exp 3
+linearized_points_impacts;119;шт;linearized_summary.json;все точки, movie04 107 + movie02_exp 12
+linearized_cos_negative_series;10;шт;linearized_summary.json;cos<0 — платформа вниз
+linearized_cos_negative_impacts;37;шт;linearized_summary.json;cos<0 — платформа вниз
+linearized_approximation;none;—;linearized;только замена координат
 velocity_filter;v_table > 0;—;velocity_filter;стол движется вверх
 velocity_filter_series_kept;26;шт;velocity_filter_summary.json;
 velocity_filter_series_dropped;10;шт;velocity_filter_summary.json;
@@ -65,3 +69,34 @@ e_ols_intercept;1.011353;—;e_vs_approach_summary.json;
 e_ols_pearson_r;-0.506939;—;e_vs_approach_summary.json;
 e_ols_r2;0.256987;—;e_vs_approach_summary.json;
 e_ols_residual_std;0.169783;—;e_vs_approach_summary.json;
+freq_fragments_main;36;шт;frequency_fragments/summary.json;≥10 ударов
+freq_fragments_low;25;шт;frequency_fragments/summary.json;5…9 ударов
+freq_fragments_valid20;84;шт;frequency_fragments/summary.json;≥20 с
+freq_fragments_impacts_total;676;шт;frequency_fragments/summary.json;основные
+freq_fragments_duration_median;45.7;с;frequency_fragments/summary.json;основные
+freq_fragments_delta;0.05;—;frequency_fragments/summary.json;единый порог
+freq_fragments_phase_wrap_bug;34;шт;frequency_fragments/summary.json;movie04 phase 0/360
+cos_phase_impacts_total;1163;шт;cos_phase_vs_impact_summary.json;все 13 видео
+cos_phase_points;1155;шт;cos_phase_vs_impact_summary.json;used точки с фазой
+cos_phase_skipped;8;шт;cos_phase_vs_impact_summary.json;вне диапазона переходов
+cos_phase_plots;13;шт;cos_phase_vs_impact_summary.json;13 графиков cos φ, по одному на видео
+cos_phase_combined;0;шт;решение;общие all/overlay не строятся
+phase_vs_impact_plots;13;шт;cos_phase_vs_impact_summary.json;13 графиков φ, по одному на видео
+phase_vs_impact_grid;1;шт;cos_phase_vs_impact_summary.json;общий grid 4×4, 13 панелей
+phase_vs_impact_grid_panels;13;шт;cos_phase_vs_impact_summary.json;последняя ячейка пустая
+phase_vs_impact_grid_size;5280x3840;px;cos_phase_vs_impact_summary.json;figsize 22×16, dpi 240
+phase_vs_impact_overlay;0;шт;решение;наложение всех видео не строится
+phase_vs_impact_images_total;27;шт;решение;13 cos + 13 φ + 1 grid
+phase_vs_impact_points;1155;шт;cos_phase_vs_impact_summary.json;точки с пересчитанной фазой
+phase_vs_impact_y;0…360;°;cos_phase_vs_impact_summary.json;φ по table.csv
+phase_vs_impact_freq_source;16/T median;—;cos_phase_vs_impact_summary.json;медианная f_real по переходам
+phase_vs_impact_freq_min;8.07;Гц;cos_phase_vs_impact_summary.json;video10
+phase_vs_impact_freq_max;9.86;Гц;cos_phase_vs_impact_summary.json;video13
+phase_vs_impact_video6;diagnostic;—;cos_phase_vs_impact_summary.json;пунктир/×
+phase_vs_impact_approximation;none;—;решение;только точки и линии между соседними ударами
+cos_phase_cos_negative;459;шт;cos_phase_vs_impact_summary.json;cos φ < 0
+cos_phase_near_0_360;104;шт;cos_phase_vs_impact_summary.json;φ < 10° или φ ≥ 350°
+cos_phase_cos_min;-1.000000;—;cos_phase_vs_impact_summary.json;
+cos_phase_cos_max;0.999999;—;cos_phase_vs_impact_summary.json;
+cos_phase_phase_source;table.csv;—;cos_phase_vs_impact_summary.json;Hampel k=2 + переходы z вверх
+cos_phase_video6;diagnostic;—;cos_phase_vs_impact_summary.json;включён, помечен

@@ -1,0 +1,123 @@
+{
+ "method": {
+  "raw_sources": {
+   "video1…video6": "cad/table.csv",
+   "video7…video13": "cad/edge_line.csv"
+  },
+  "phase": "recomputed from raw upward crossings; f=16/T of that cycle",
+  "filtered": "phase_deg/f_hz from phase_vs_freq_impacts.csv",
+  "near_zero": "|phi|<=30 or >=330, f<8.6 excluded from OLS"
+ },
+ "counts": {
+  "video1": {
+   "impacts": 6,
+   "phase_ok": 4,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video2": {
+   "impacts": 9,
+   "phase_ok": 7,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video3": {
+   "impacts": 3,
+   "phase_ok": 1,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video4": {
+   "impacts": 10,
+   "phase_ok": 8,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video5": {
+   "impacts": 4,
+   "phase_ok": 2,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video6": {
+   "impacts": 3,
+   "phase_ok": 1,
+   "skipped": 2,
+   "source": "table.csv"
+  },
+  "video7": {
+   "impacts": 12,
+   "phase_ok": 10,
+   "skipped": 2,
+   "source": "edge_line.csv"
+  },
+  "video8": {
+   "impacts": 15,
+   "phase_ok": 13,
+   "skipped": 2,
+   "source": "edge_line.csv"
+  },
+  "video9": {
+   "impacts": 13,
+   "phase_ok": 11,
+   "skipped": 2,
+   "source": "edge_line.csv"
+  },
+  "video10": {
+   "impacts": 15,
+   "phase_ok": 13,
+   "skipped": 2,
+   "source": "edge_line.csv"
+  },
+  "video11": {
+   "impacts": 14,
+   "phase_ok": 12,
+   "skipped": 2,
+   "source": "edge_line.csv"
+  },
+  "video13": {
+   "impacts": 3,
+   "phase_ok": 0,
+   "skipped": 3,
+   "source": "edge_line.csv"
+  }
+ },
+ "ols": {
+  "raw": {
+   "upper": {
+    "n": 44,
+    "slope": -9.4039211004225,
+    "intercept": 0.8620917422824327,
+    "r": -0.10267858700504075,
+    "r2": 0.010542892229351723
+   },
+   "lower": {
+    "n": 24,
+    "slope": -3.2516342212070146,
+    "intercept": -0.5638078785120585,
+    "r": -0.12743789215824688,
+    "r2": 0.016240416357736962
+   },
+   "near_zero": 14,
+   "n": 82
+  },
+  "filtered": {
+   "upper": {
+    "n": 40,
+    "slope": -63.03528026569173,
+    "intercept": 1.5786586197457741,
+    "r": -0.5060166280557277,
+    "r2": 0.2560528278688886
+   },
+   "lower": {
+    "n": 29,
+    "slope": -20.258172938053324,
+    "intercept": -0.40364326150576413,
+    "r": -0.44215442523014037,
+    "r2": 0.19550053575059578
+   },
+   "near_zero": 13,
+   "n": 82
+  }
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "method": {
+  "sources": {
+   "video1…video6": "movie04/videoN/cad/table.csv",
+   "video7…video13": "movie04/videoN/cad/edge_line.csv"
+  },
+  "already_sg": [
+   "video7",
+   "video8"
+  ],
+  "signal": "z = -y",
+  "detrend": "SavGol, window ≈ 2.2 * table_period",
+  "cycles": "upward crossings of detrended z; 0.5T ≤ duration ≤ 2T",
+  "fit": "z = C0 + a*cos(phi) + b*sin(phi) per cycle",
+  "r2": "1 - SSE/SST",
+  "compare": "filtered R2 = table_harmonics_summary.json cycle median"
+ },
+ "per_video": {
+  "video1": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 179,
+    "median": 0.9543095842315685,
+    "q25": 0.9421601504788775,
+    "q75": 0.9662666175908456,
+    "min": 0.529390896627153,
+    "max": 0.9831181085815481
+   },
+   "filtered_r2": 0.9592918417978882
+  },
+  "video2": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 148,
+    "median": 0.9563188479555951,
+    "q25": 0.9389881386513679,
+    "q75": 0.9689379855705174,
+    "min": 0.419621096904535,
+    "max": 0.9819445968964178
+   },
+   "filtered_r2": 0.9573442559165688
+  },
+  "video3": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 112,
+    "median": 0.9577860850881906,
+    "q25": 0.9474430160926093,
+    "q75": 0.9766968935816623,
+    "min": 0.7502410328721543,
+    "max": 0.9864990650340698
+   },
+   "filtered_r2": 0.9628905040472239
+  },
+  "video4": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 76,
+    "median": 0.9313150533728473,
+    "q25": 0.9132750325889589,
+    "q75": 0.9384584781010441,
+    "min": 0.21162098696693898,
+    "max": 0.9651038346507899
+   },
+   "filtered_r2": 0.9359153386671841
+  },
+  "video5": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 63,
+    "median": 0.8218746454275546,
+    "q25": 0.7963328361023078,
+    "q75": 0.8381018553751393,
+    "min": 0.6398666622466649,
+    "max": 0.9542940859562513
+   },
+   "filtered_r2": 0.8318510480363195
+  },
+  "video6": {
+   "source": "table.csv",
+   "source_label": "table.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 62,
+    "median": 0.9434560277446986,
+    "q25": 0.8941563017776402,
+    "q75": 0.9700244882099485,
+    "min": 0.6449399149469446,
+    "max": 0.9847311850220167
+   },
+   "filtered_r2": 0.9494551196777432
+  },
+  "video7": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": true,
+   "raw": {
+    "n": 255,
+    "median": 0.9364617843920552,
+    "q25": 0.9233852059906931,
+    "q75": 0.9503042989275412,
+    "min": 0.411310874904777,
+    "max": 0.9770363006581954
+   },
+   "filtered_r2": 0.9378582287665123
+  },
+  "video8": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": true,
+   "raw": {
+    "n": 212,
+    "median": 0.961367169536638,
+    "q25": 0.9418070616260461,
+    "q75": 0.966605502945166,
+    "min": 0.5905827639346626,
+    "max": 0.9827010019049045
+   },
+   "filtered_r2": 0.9623124367137554
+  },
+  "video9": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 261,
+    "median": 0.615400022044281,
+    "q25": 0.553426852399256,
+    "q75": 0.7802736259414104,
+    "min": 0.1742902870129044,
+    "max": 0.9709318766627328
+   },
+   "filtered_r2": 0.9816925096994954
+  },
+  "video10": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 119,
+    "median": 0.9366063940605991,
+    "q25": 0.8107136674934542,
+    "q75": 0.9513126124472931,
+    "min": 0.2766401865074435,
+    "max": 0.970691080790613
+   },
+   "filtered_r2": 0.9984241479963352
+  },
+  "video11": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 274,
+    "median": 0.9103569581567469,
+    "q25": 0.81413995759923,
+    "q75": 0.9455648392865476,
+    "min": 0.028929076116227526,
+    "max": 0.9815478823639383
+   },
+   "filtered_r2": 0.993695538965668
+  },
+  "video12": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 163,
+    "median": 0.7473939371681119,
+    "q25": 0.5790190830983699,
+    "q75": 0.8969309982256697,
+    "min": 0.004165403561540715,
+    "max": 0.9762731549131463
+   },
+   "filtered_r2": 0.9849118468085725
+  },
+  "video13": {
+   "source": "edge_line.csv",
+   "source_label": "edge_line.csv (movie04)",
+   "already_sg": false,
+   "raw": {
+    "n": 387,
+    "median": 0.9483531254032823,
+    "q25": 0.9396253726752171,
+    "q75": 0.9621972048427971,
+    "min": 0.638995746159782,
+    "max": 0.9848204468250649
+   },
+   "filtered_r2": 0.9996233978924729
+  }
+ },
+ "raw_cycles_all": {
+  "n": 2311,
+  "median": 0.9383430899894664,
+  "q25": 0.8439873524816532,
+  "q75": 0.9574710919943057,
+  "min": 0.004165403561540715,
+  "max": 0.9864990650340698
+ },
+ "filtered_cycles_all": {
+  "median": 0.9693974014566326,
+  "q25": 0.941500634403065,
+  "q75": 0.9973156326764614,
+  "min": 0.2161538312425959,
+  "max": 0.9999765383216684,
+  "n": 2307
+ },
+ "video_median_extremes": {
+  "raw": {
+   "min": 0.615400022044281,
+   "max": 0.961367169536638,
+   "min_video": "video9",
+   "max_video": "video8"
+  },
+  "filtered": {
+   "min": 0.8318510480363195,
+   "max": 0.9996233978924729,
+   "min_video": "video5",
+   "max_video": "video13"
+  }
+ },
+ "counts": {
+  "videos": 13,
+  "cycles_raw": 2311
+ }
+}

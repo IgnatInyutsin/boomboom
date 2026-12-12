@@ -1,0 +1,17 @@
+{
+ "source": "stages/movie06/cad/period2_check_all_triples.csv",
+ "selection": "|r_avg - 1| <= 0.1",
+ "n_triples": 186,
+ "n_phase_candidate": 28,
+ "n_near_q": 152,
+ "bin_deg": 10.0,
+ "median_deg": -4.397778000000002,
+ "q25_deg": -41.79375174999999,
+ "q75_deg": 33.688321000000016,
+ "frac_abs_lt_10": 0.13440860215053763,
+ "frac_abs_gt_20": 0.6935483870967742,
+ "checks": {
+  "positive": true,
+  "dphi_range": true
+ }
+}

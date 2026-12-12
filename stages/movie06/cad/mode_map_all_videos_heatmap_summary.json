@@ -1,0 +1,77 @@
+{
+ "source": "stages/movie06/cad/mode_map_impacts.csv",
+ "x": "log2(r_left), r_left = dt/T before impact",
+ "y": "log2(r_right), r_right = dt/T after impact",
+ "color": "percent of impacts in bin per video (normalized by own N)",
+ "sort": "ascending mean f_real_hz",
+ "order": [
+  "video8",
+  "video10",
+  "video7",
+  "video11",
+  "video2",
+  "video12",
+  "video3",
+  "video4",
+  "video6",
+  "video1",
+  "video13",
+  "video5",
+  "video9"
+ ],
+ "f_mean_hz": {
+  "video8": 7.672996219512197,
+  "video10": 7.959914506024097,
+  "video7": 8.226087366863904,
+  "video11": 8.360396354430382,
+  "video2": 8.740089797752809,
+  "video12": 8.84838808163265,
+  "video3": 9.161784808988765,
+  "video4": 9.290961849056602,
+  "video6": 9.526835268292682,
+  "video1": 9.744503425531914,
+  "video13": 9.808845655913979,
+  "video5": 9.853226093750001,
+  "video9": 10.10661508955224
+ },
+ "n_points": {
+  "video8": 121,
+  "video10": 81,
+  "video7": 167,
+  "video11": 77,
+  "video2": 87,
+  "video12": 96,
+  "video3": 87,
+  "video4": 51,
+  "video6": 39,
+  "video1": 92,
+  "video13": 91,
+  "video5": 30,
+  "video9": 65
+ },
+ "n_outside": {
+  "video8": 5,
+  "video10": 0,
+  "video7": 2,
+  "video11": 10,
+  "video2": 7,
+  "video12": 8,
+  "video3": 0,
+  "video4": 0,
+  "video6": 0,
+  "video1": 10,
+  "video13": 16,
+  "video5": 0,
+  "video9": 8
+ },
+ "log2_range": [
+  -2.5,
+  3.5
+ ],
+ "log2_bin": 0.25,
+ "max_percent": 10.0,
+ "checks": {
+  "all_videos": true,
+  "sorted_ascending": true
+ }
+}

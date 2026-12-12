@@ -1,0 +1,88 @@
+{
+ "source_e": "stages/movie05/e_recalc_all/all_impacts.csv",
+ "source_phase": "stages/movie06/cad/all_points.csv",
+ "match": "(video, impact_id)",
+ "k": 16.0,
+ "x": "v_rel = approach_video * k / 1000, м/с",
+ "filter": "used_main=1, e < 1, finite phase/cos",
+ "grouping": "cos_phi > 0 -> up, < 0 -> down, = 0 -> zero",
+ "counts": {
+  "e_rows_total": 125,
+  "matched": 125,
+  "skipped_missing": 0,
+  "skipped_qc": 6,
+  "excluded_e_ge_1": 11,
+  "negative_e": 0,
+  "used_e_lt_1": 108,
+  "up": 88,
+  "down": 18,
+  "cos_zero": 2
+ },
+ "fits": {
+  "up": {
+   "n": 88,
+   "a": -0.5201601572713441,
+   "b": 0.898779303452827,
+   "r": -0.45531299131842334,
+   "R2": 0.20730992006333065,
+   "x_min": 0.59176,
+   "x_max": 1.3310719999999998,
+   "resid_std": 0.15445488152746786,
+   "y_min": 0.00898,
+   "y_max": 0.90081
+  },
+  "down": {
+   "n": 18,
+   "a": -0.8770664647971821,
+   "b": 1.248729457430476,
+   "r": -0.4753124016529299,
+   "R2": 0.22592187916507614,
+   "x_min": 0.651344,
+   "x_max": 1.180304,
+   "resid_std": 0.22909177827112687,
+   "y_min": 0.09676,
+   "y_max": 0.94944
+  }
+ },
+ "phi_sign": {
+  "definition": "phase_signed = ((phase_deg + 180) mod 360) - 180",
+  "counts": {
+   "phi_pos": 49,
+   "phi_neg": 59,
+   "phi_zero": 0
+  },
+  "fits": {
+   "phi_pos": {
+    "n": 49,
+    "a": -0.6083707619745894,
+    "b": 0.9576639859506181,
+    "r": -0.5298473748190127,
+    "R2": 0.28073824060259933,
+    "x_min": 0.6718719999999999,
+    "x_max": 1.3310719999999998,
+    "resid_std": 0.16604824671686463,
+    "y_min": 0.01472,
+    "y_max": 0.88146
+   },
+   "phi_neg": {
+    "n": 59,
+    "a": -0.5898251666262733,
+    "b": 1.0018398930378858,
+    "r": -0.4569294868294694,
+    "R2": 0.20878455593424222,
+    "x_min": 0.59176,
+    "x_max": 1.2478879999999999,
+    "resid_std": 0.1667896521380728,
+    "y_min": 0.00898,
+    "y_max": 0.94944
+   }
+  }
+ },
+ "checks": {
+  "matched_plus_missing_equals_total": true,
+  "used_plus_e_ge_1_plus_qc": true,
+  "up_plus_down_plus_zero": true,
+  "phi_pos_plus_neg_plus_zero": true,
+  "e_lt_1_all": true
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "source": "stages/movie06/cad/period2_check_all_triples.csv + f_real_hz",
+ "x": "log2(r_avg)",
+ "y": "mean f_real of triple, Hz",
+ "n_triples": 1135,
+ "n_no_frequency": 0,
+ "n_in_range": 1105,
+ "n_out_of_f_range": 30,
+ "x_bins": {
+  "lo": -2.5,
+  "hi": 4.5,
+  "step": 0.25
+ },
+ "f_bins": {
+  "lo": 6.0,
+  "hi": 12.0,
+  "step": 0.25
+ },
+ "peak_cell": {
+  "r_avg": 1.0905077326652577,
+  "f_hz": 8.125,
+  "count": 18
+ },
+ "marginal_x_median": 0.5196515995774984,
+ "marginal_f_median": 8.809713,
+ "checks": {
+  "sum_counts": true,
+  "positive": true
+ }
+}

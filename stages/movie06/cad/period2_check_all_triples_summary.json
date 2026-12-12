@@ -1,0 +1,101 @@
+{
+ "source": "stages/movie06/cad/all_points.csv + impact_map_v_before_phi.csv",
+ "selection": "all movie04 triples with finite t, T, phase_time (used_main not required)",
+ "n_triples": 1135,
+ "n_phase_candidate": 81,
+ "n_near_q": 29,
+ "n_used_all_three": 1013,
+ "thresholds": {
+  "phase_repeat_tol_deg": 10.0,
+  "phase_alt_min_deg": 20.0,
+  "r_near": 0.1,
+  "band": [
+   0.5,
+   1.5
+  ]
+ },
+ "by_video": {
+  "video8": {
+   "n_triples": 130,
+   "n_phase_candidate": 13,
+   "n_near_q": 27,
+   "f_mean": 7.728713962121212
+  },
+  "video10": {
+   "n_triples": 81,
+   "n_phase_candidate": 7,
+   "n_near_q": 19,
+   "f_mean": 7.959914506024097
+  },
+  "video7": {
+   "n_triples": 172,
+   "n_phase_candidate": 9,
+   "n_near_q": 28,
+   "f_mean": 8.237366045977012
+  },
+  "video11": {
+   "n_triples": 87,
+   "n_phase_candidate": 2,
+   "n_near_q": 22,
+   "f_mean": 8.5964672247191
+  },
+  "video12": {
+   "n_triples": 102,
+   "n_phase_candidate": 7,
+   "n_near_q": 16,
+   "f_mean": 8.824464423076924
+  },
+  "video3": {
+   "n_triples": 87,
+   "n_phase_candidate": 5,
+   "n_near_q": 21,
+   "f_mean": 9.161784808988765
+  },
+  "video2": {
+   "n_triples": 92,
+   "n_phase_candidate": 8,
+   "n_near_q": 16,
+   "f_mean": 9.274853244680854
+  },
+  "video4": {
+   "n_triples": 52,
+   "n_phase_candidate": 5,
+   "n_near_q": 13,
+   "f_mean": 9.339260240740739
+  },
+  "video13": {
+   "n_triples": 91,
+   "n_phase_candidate": 8,
+   "n_near_q": 8,
+   "f_mean": 9.808845655913979
+  },
+  "video1": {
+   "n_triples": 99,
+   "n_phase_candidate": 8,
+   "n_near_q": 24,
+   "f_mean": 9.950184257425741
+  },
+  "video6": {
+   "n_triples": 42,
+   "n_phase_candidate": 1,
+   "n_near_q": 10,
+   "f_mean": 10.12321275
+  },
+  "video5": {
+   "n_triples": 32,
+   "n_phase_candidate": 1,
+   "n_near_q": 6,
+   "f_mean": 10.511380735294118
+  },
+  "video9": {
+   "n_triples": 68,
+   "n_phase_candidate": 7,
+   "n_near_q": 10,
+   "f_mean": 10.571920685714286
+  }
+ },
+ "checks": {
+  "near_q_subset_phase": true,
+  "all_13_videos": true
+ }
+}

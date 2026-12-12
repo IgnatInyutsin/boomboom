@@ -1,0 +1,62 @@
+{
+ "source": "stages/movie06/cad/all_points.csv",
+ "method": {
+  "x": "cos_phi (height-based phase, phi=0 at upward mean crossing)",
+  "y": "1/f^2, f = 16/T",
+  "ols": "numpy.polyfit(x, y, 1) only for cos_phi >= 0",
+  "line": "only within x_min..x_max of fitted points",
+  "datasets": {
+   "all": "used_main == 1",
+   "1t": "used_main == 1 and one_t_main == 1 (strict both neighbours + movie02_exp published)"
+  }
+ },
+ "all": {
+  "n": 809,
+  "a": -0.000490742294781546,
+  "b": 0.01357423712869689,
+  "r": -0.04959591221853528,
+  "R2": 0.002459754508788657,
+  "x_min": 0.0,
+  "x_max": 0.999997,
+  "resid_std": 0.0031776298300897213,
+  "y_min": 0.0039193993157502,
+  "y_max": 0.031027760500651362
+ },
+ "one_t": {
+  "n": 58,
+  "a": -0.0015455891735023089,
+  "b": 0.014711444896006851,
+  "r": -0.09921630235779748,
+  "R2": 0.009843874653553889,
+  "x_min": -0.0,
+  "x_max": 0.998052,
+  "resid_std": 0.0036130472539970832,
+  "y_min": 0.008095694946823636,
+  "y_max": 0.02518860985963616
+ },
+ "one_t_cos_vs_invf2": {
+  "n": 58,
+  "a": -6.369011133306302,
+  "b": 0.8578014869825211,
+  "r": -0.09921630235779748,
+  "R2": 0.009843874653553889,
+  "x_min": 0.008095694946823636,
+  "x_max": 0.02518860985963616,
+  "resid_std": 0.23193303559009937,
+  "y_min": -0.0,
+  "y_max": 0.998052
+ },
+ "counts": {
+  "all_points": 1122,
+  "all_fit": 809,
+  "all_cos_negative": 313,
+  "one_t_points": 68,
+  "one_t_fit": 58,
+  "one_t_cos_negative": 10
+ },
+ "checks": {
+  "all_fit_plus_negative": true,
+  "one_fit_plus_negative": true,
+  "one_subset_all": true
+ }
+}

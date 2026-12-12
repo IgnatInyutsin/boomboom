@@ -1,0 +1,27 @@
+{
+ "source": "stages/movie06/cad/all_points.csv",
+ "phase": "phase_time_deg (time-based phase, not height-based)",
+ "selection": "source=movie04, used_main=1",
+ "n_impacts": 1110,
+ "n_pairs": 1097,
+ "diag_tol_deg": 10.0,
+ "frac_abs_dphi_lt_10": 0.10665451230628988,
+ "median_abs_dphi": 63.30764099999999,
+ "p95_abs_dphi": 166.27038819999999,
+ "one_t_frac_abs_dphi_lt_10": 0.30357142857142855,
+ "one_t_median_abs_dphi": 13.184738999999993,
+ "other_frac_abs_dphi_lt_10": 0.09606147934678194,
+ "other_median_abs_dphi": 67.61437799999999,
+ "hist_compare": {
+  "n_height": 1110,
+  "n_time": 1110,
+  "height_90_pm5": 45,
+  "height_270_pm5": 51,
+  "time_90_pm5": 17,
+  "time_270_pm5": 30
+ },
+ "checks": {
+  "pairs_eq_impacts_minus_videos": true,
+  "no_nan": true
+ }
+}

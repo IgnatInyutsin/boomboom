@@ -1,0 +1,242 @@
+Параметр;Значение;Ед.;Источник;Примечание
+stage;movie05/1D;—;—;гистограммы фазы по интервалам 7…11 Гц
+task;phase histogram vs 10 fixed f bins;—;задание;сетка 2×5
+source_table;stages/movie04/videoN/cad/table.csv;—;movie04;t,y кромки стола
+source_impacts;stages/movie04/videoN/cad/impacts.csv;—;movie04;id,t_video ударов
+source_phase_crosscheck;stages/movie05/cad/cos_phase_vs_impact.csv;—;movie05;только сверка фаз
+videos;13;шт;movie04;video1…video13
+k_slow;16;×;movie03;f = 16/T
+smoothing;Hampel(k=2);—;movie05;сглаживание y
+signal;z = -(y - mean(y));—;movie05;переходы z снизу вверх
+phase_formula;360*(t-C[k])/(C[k+1]-C[k]);°;movie05;C[k] <= t < C[k+1]
+freq_formula;16/(C[k+1]-C[k]);Гц;movie05;локальная частота цикла
+own_cycle_valid_min;1.0;с;movie05;T собственного цикла
+own_cycle_valid_max;3.0;с;movie05;T собственного цикла
+neighbor_cycles;5;шт;решение;окно ±k циклов
+neighbor_seconds;10;с;решение;окно ±с
+f_source_own;own_cycle;—;расчёт;f из собственного валидного цикла
+f_source_neighbor;neighbor_median;—;расчёт;медиана валидных соседей
+f_source_video;video_median;—;расчёт;медиана f по видео, резерв
+f_min;7.0;Гц;задание;строгая нижняя граница
+f_max;11.0;Гц;задание;строгая верхняя граница
+n_f_bins;10;шт;задание;ровно 10 интервалов
+f_bin_width;0.4;Гц;задание;равная ширина
+f_bin_edge_0;7.0;Гц;задание;нижняя граница
+f_bin_edge_1;7.4;Гц;задание;
+f_bin_edge_2;7.8;Гц;задание;
+f_bin_edge_3;8.2;Гц;задание;
+f_bin_edge_4;8.6;Гц;задание;
+f_bin_edge_5;9.0;Гц;задание;
+f_bin_edge_6;9.4;Гц;задание;
+f_bin_edge_7;9.8;Гц;задание;
+f_bin_edge_8;10.2;Гц;задание;
+f_bin_edge_9;10.6;Гц;задание;
+f_bin_edge_10;11.0;Гц;задание;последний включает 11.0
+n_in_range;1047;шт;расчёт;7 <= f <= 11
+n_below_7;69;шт;расчёт;f < 7, исключено
+n_above_11;39;шт;расчёт;f > 11, исключено
+n_out_of_range;108;шт;расчёт;69 + 39
+n_total_with_f;1155;шт;расчёт;все точки с фазой и f
+f_in_range_min;7.002890;Гц;расчёт;фактический минимум in-range
+f_in_range_max;10.967690;Гц;расчёт;фактический максимум in-range
+count_f_bin_1;41;шт;расчёт;7.0–7.4 Гц
+count_f_bin_2;71;шт;расчёт;7.4–7.8 Гц
+count_f_bin_3;155;шт;расчёт;7.8–8.2 Гц
+count_f_bin_4;191;шт;расчёт;8.2–8.6 Гц
+count_f_bin_5;146;шт;расчёт;8.6–9.0 Гц
+count_f_bin_6;161;шт;расчёт;9.0–9.4 Гц
+count_f_bin_7;134;шт;расчёт;9.4–9.8 Гц
+count_f_bin_8;81;шт;расчёт;9.8–10.2 Гц
+count_f_bin_9;42;шт;расчёт;10.2–10.6 Гц
+count_f_bin_10;25;шт;расчёт;10.6–11.0 Гц
+n_points_min;25;шт;расчёт;f_bin 10
+n_points_max;191;шт;расчёт;f_bin 4
+phase_start_deg;90;°;задание;ось s начинается с фазы 90°
+s_definition;s = (phi - 90) mod 360;°;задание;непрерывно 90→360→0→90
+x_axis_s_range;0…360;°;задание;ось X в s
+x_tick_labels;(s+90) mod 360;°;задание;90,150,210,270,330,30,90
+phase_bin_width;20;°;задание;18 бинов по s
+n_phase_bins;18;шт;расчёт;360/20
+phase_bin_1;s=0…20 -> φ=90…110;°;расчёт;первый бин
+phase_bin_18;s=340…360 -> φ=70…90;°;расчёт;последний бин
+phase_bin_wrap;s=260…280 -> φ=350…10;°;расчёт;бин через 0/360, phase_lo>phase_hi
+dash_line_s0;s=0/360;—;задание;разрез при φ=90°
+dash_line_s270;s=270;—;задание;переход φ=0/360°
+phase_bin_counts;[33,32,34,38,45,41,45,61,59,65,54,59,81,101,113,84,65,37];шт;расчёт;s=0–20, 20–40, …, сумма 1047
+max_phase_bin_count;26;шт;расчёт;максимум в одной панели
+y_axis;counts;шт;задание;абсолютное количество ударов
+phase_source;table.csv;—;решение;пересчёт, не measurements.csv
+phase_crosscheck_n;1155;шт;расчёт;совпало с cos_phase_vs_impact.csv
+phase_crosscheck_max_abs;0.000001;°;расчёт;округление в исходном CSV
+imputed_total;61;шт;расчёт;f восстановлена по соседям
+imputed_neighbor_median;61;шт;расчёт;f_source=neighbor_median
+imputed_video_median;0;шт;расчёт;f_source=video_median
+f_source_own_cycle;1094;шт;расчёт;f_source=own_cycle
+approximation;none;—;задание;без сглаживания и фитов
+video6;diagnostic;—;movie04;включён, помечен
+fig_layout;2x5;—;задание;10 панелей
+figsize;22x9;дюйм;задание;PNG 4840x1980
+dpi;220;—;задание;PNG
+sharex;yes;—;решение;общие оси X
+sharey;yes;—;решение;общие оси Y
+x_label;s = (φ − 90) mod 360, подписи — φ, °;—;задание;общая подпись
+y_label;количество ударов;—;задание;общая подпись
+empty_bin_panel;kept N=0;—;задание;пустой интервал не удаляется
+archive_quantile8;archive/summary_quantile8.json;—;архив;старый вариант 8 групп
+fig_svg;fig/phase_hist_by_freq_grid.svg;—;расчёт;
+fig_png;pic/phase_hist_by_freq_grid.png;—;расчёт;
+csv_hist;cad/phase_hist_by_freq.csv;—;расчёт;180 строк, включая нули
+csv_points;cad/phase_hist_by_freq_points.csv;—;расчёт;1155 точек + f_source + s_deg + f_range_status
+summary;cad/summary.json;—;расчёт;n_in_range, n_below_7, n_above_11, edges, counts
+one_t_tol;0.10;—;задание;|ratio-1| <= 0.10
+one_t_ratio;dt/T_avg;—;расчёт;T_avg=(16/f_i+16/f_next)/2
+one_t_impact;at least one 1T interval;—;расчёт;начало или конец
+n_all_heatmap;1047;шт;расчёт;точки 7…11 Гц
+n_1t_heatmap;346;шт;расчёт;1T-точки 7…11 Гц
+n_1t_all;375;шт;расчёт;1T-точки по всем f
+n_1t_out_of_range;29;шт;расчёт;1T вне 7…11 Гц
+n_intervals_total;1142;шт;расчёт;соседние пары ударов
+n_1t_intervals;215;шт;расчёт;|ratio-1| <= 0.10
+ratio_1t_min;0.900148;—;расчёт;минимум у 1T-интервалов
+ratio_1t_max;1.098175;—;расчёт;максимум у 1T-интервалов
+ratio_all_min;0.123557;—;расчёт;все интервалы
+ratio_all_max;37.320627;—;расчёт;все интервалы
+heatmap_f_min;7.0;Гц;задание;ось X
+heatmap_f_max;11.0;Гц;задание;ось X
+heatmap_n_f_bins;16;шт;задание;шаг 0.25 Гц
+heatmap_f_bin_width;0.25;Гц;задание;равные бины
+heatmap_phase_signed;((φ+180) mod 360) - 180;°;задание;0 в центре
+heatmap_phase_min;-180;°;задание;низ оси Y
+heatmap_phase_max;180;°;задание;верх оси Y
+heatmap_n_phase_bins;24;шт;задание;шаг 15°
+heatmap_phase_bin_width;15;°;задание;равные бины
+heatmap_zero_center;yes;—;задание;0 ровно посередине
+heatmap_zero_line;dashed at 0;—;задание;края ±180 — границы круга
+heatmap_zero;white;—;задание;нулевые ячейки белые
+heatmap_colormap;viridis;—;задание;цвет — counts
+heatmap_all_svg;fig/heatmap_phase_freq_all.svg;—;расчёт;
+heatmap_1t_svg;fig/heatmap_phase_freq_1t.svg;—;расчёт;
+heatmap_combined_svg;fig/heatmap_phase_freq_all_vs_1t.svg;—;расчёт;
+heatmap_all_png;pic/heatmap_phase_freq_all.png;—;расчёт;
+heatmap_1t_png;pic/heatmap_phase_freq_1t.png;—;расчёт;
+heatmap_combined_png;pic/heatmap_phase_freq_all_vs_1t.png;—;расчёт;
+heatmap_csv;cad/heatmap_phase_freq.csv;—;расчёт;768 строк, selection + phase_signed_lo/hi
+heatmap_points;cad/heatmap_phase_freq_points.csv;—;расчёт;1155 точек + phase_signed + is_1t + ratio
+heatmap_intervals;cad/heatmap_phase_freq_intervals.csv;—;расчёт;1142 интервала + ratio + is_1t
+heatmap_summary;cad/heatmap_phase_freq_summary.json;—;расчёт;N_all, N_1t, 1T intervals, ratio
+ols_x;inv_f2 = 1/f^2;с²;задание;ось X OLS
+ols_y;cos_phase = cos(phi);—;задание;ось Y OLS
+ols_near_zero;(φ<=30 или φ>=330) и f<8.6;°;задание;не входит в МНК, наносится отдельно
+ols_upper;cos_phi >= 0;—;задание;группа upper
+ols_lower;cos_phi < 0;—;задание;группа lower
+ols_series_n;36;шт;movie05;все точки series
+ols_series_near_zero;6;шт;расчёт;
+ols_series_used;30;шт;расчёт;upper 20 + lower 10
+ols_series_upper_n;20;шт;расчёт;
+ols_series_lower_n;10;шт;расчёт;
+ols_series_upper_a;-55.883911;—;расчёт;
+ols_series_upper_b;1.436231;—;расчёт;
+ols_series_upper_r;-0.411784;—;расчёт;
+ols_series_upper_R2;0.169566;—;расчёт;
+ols_series_lower_a;-21.458551;—;расчёт;
+ols_series_lower_b;-0.409863;—;расчёт;
+ols_series_lower_r;-0.452957;—;расчёт;
+ols_series_lower_R2;0.205170;—;расчёт;
+ols_series_combined_r;-0.369366;—;расчёт;upper+lower
+ols_impacts_n;119;шт;movie05;все точки impacts
+ols_impacts_near_zero;16;шт;расчёт;
+ols_impacts_used;103;шт;расчёт;upper 66 + lower 37
+ols_impacts_upper_n;66;шт;расчёт;
+ols_impacts_lower_n;37;шт;расчёт;
+ols_impacts_upper_a;-42.898791;—;расчёт;
+ols_impacts_upper_b;1.282145;—;расчёт;
+ols_impacts_upper_r;-0.317656;—;расчёт;
+ols_impacts_upper_R2;0.100905;—;расчёт;
+ols_impacts_lower_a;-20.951447;—;расчёт;
+ols_impacts_lower_b;-0.390967;—;расчёт;
+ols_impacts_lower_r;-0.422819;—;расчёт;
+ols_impacts_lower_R2;0.178776;—;расчёт;
+ols_impacts_combined_r;-0.435954;—;расчёт;upper+lower
+ols_line_range;within group x_min..x_max;—;задание;без экстраполяции
+ols_approximation;OLS only;—;задание;без сглаживания
+ols_points;cad/linearized_two_ols_points.csv;—;расчёт;dataset,group,f,inv_f2,phase,cos,used
+ols_summary;cad/linearized_two_ols_summary.json;—;расчёт;n,a,b,r,R2,combined_r
+ols_svg;fig/cos_phase_vs_invf2_two_ols.svg;—;расчёт;
+ols_png;pic/cos_phase_vs_invf2_two_ols.png;—;расчёт;
+write_scope;stages/movie05/1D;—;задание;вне не пишется
+phase_velocity_pooled_n;121809;кадров;phase_velocity_check_summary.json;frame-строки
+phase_velocity_pooled_phi0;-2.61;°;phase_velocity_check_summary.json;v=A cos(φ-φ0)+E
+phase_velocity_pooled_r;0.765;—;phase_velocity_check_summary.json;r_fit
+phase_velocity_aligned_videos;10;шт;phase_velocity_check_summary.json;|φ0|<=15°
+phase_velocity_inverted_videos;0;шт;phase_velocity_check_summary.json;φ0≈180°
+phase_velocity_quarter_videos;0;шт;phase_velocity_check_summary.json;φ0≈±90°
+phase_velocity_check_png;pic/phase_velocity_check.png;—;расчёт;
+phase_velocity_check_svg;fig/phase_velocity_check.svg;—;расчёт;
+table_harmonics_cycles;2307;шт;table_harmonics_summary.json;видео 1…13
+table_harmonics_rms_median;0.125986;—;table_harmonics_summary.json;RMS/A1 по циклам
+table_harmonics_thd_median;0.171238;—;table_harmonics_summary.json;THD по циклам
+table_harmonics_rms_fragments;0.231504;—;table_harmonics_summary.json;фрагменты ≥20 с
+table_harmonics_png;pic/table_harmonics.png;—;расчёт;
+table_harmonics_csv;cad/table_harmonics_cycles.csv;—;расчёт;
+raw_edge_rms_raw_median;0.2220;—;Report_raw_edge.md;video9…13, edge_line.csv
+raw_edge_rms_filtered_median;0.0562;—;Report_raw_edge.md;video9…13, table.csv
+raw_edge_thd_raw_median;0.2809;—;Report_raw_edge.md;
+raw_edge_thd_filtered_median;0.0779;—;Report_raw_edge.md;
+raw_edge_phase_n;430;шт;raw_edge_audit_summary.json;
+raw_edge_phase_median_abs;18.538;°;raw_edge_audit_summary.json;
+raw_edge_png;pic/raw_edge_audit.png;—;расчёт;
+raw_theory_n;82;шт;raw_theory_summary.json;1T impact с сырым циклом
+raw_theory_upper_slope;-9.403921;с²;raw_theory_summary.json;cosφ=a/f²+b
+raw_theory_upper_r;-0.102679;—;raw_theory_summary.json;
+raw_theory_lower_slope;-3.251634;с²;raw_theory_summary.json;
+raw_theory_lower_r;-0.127438;—;raw_theory_summary.json;
+raw_theory_filtered_upper_r;-0.506017;—;raw_theory_summary.json;
+raw_theory_filtered_lower_r;-0.442154;—;raw_theory_summary.json;
+raw_theory_png;pic/raw_theory_cos_phase_freq.png;—;расчёт;
+raw_dt1t_one_side_n;359;шт;raw_dt1t_summary.json;|dt/T-1|<=0.10
+raw_dt1t_both_n;52;шт;raw_dt1t_summary.json;
+raw_dt1t_upper_slope;-17.507329;с²;raw_dt1t_summary.json;one_side
+raw_dt1t_upper_r;-0.142654;—;raw_dt1t_summary.json;
+raw_dt1t_lower_slope;-4.674369;с²;raw_dt1t_summary.json;
+raw_dt1t_lower_r;-0.088970;—;raw_dt1t_summary.json;
+raw_dt1t_png;pic/raw_dt1t_cos_phase_freq.png;—;расчёт;
+raw_dt1t_both_png;pic/raw_dt1t_cos_phase_freq_both.png;—;расчёт;
+e_tdir_source_e;stages/movie05/e_recalc_all/all_impacts.csv;—;movie05;125 событий
+e_tdir_source_phase;stages/movie05/cad/cos_phase_vs_impact.csv;—;movie05;фаза, used
+e_tdir_match;(video, impact_id);—;задание;сопоставление
+e_tdir_filter;e < 1;—;задание;в МНК только e<1
+e_tdir_x;approach_real_m_s = approach_video*16/1000;м/с;задание;ось X
+e_tdir_group;cos(phase_deg) sign;—;задание;>0 up, <0 down, =0 zero
+e_tdir_n_total;125;шт;расчёт;всего событий e
+e_tdir_n_matched;125;шт;расчёт;совпало с фазой used=1
+e_tdir_n_skipped;0;шт;расчёт;без фазы или used=0
+e_tdir_n_e_ge_1;16;шт;расчёт;исключено из фита
+e_tdir_n_used;109;шт;расчёт;e<1 в фит
+e_tdir_count_up;84;шт;расчёт;cos>0, стол вверх
+e_tdir_count_down;25;шт;расчёт;cos<0, стол вниз
+e_tdir_count_zero;0;шт;расчёт;cos=0
+e_tdir_up_n;84;шт;расчёт;
+e_tdir_up_a;-0.514882;с/м;расчёт;e=a*x+b
+e_tdir_up_b;0.891439;—;расчёт;
+e_tdir_up_r;-0.435412;—;расчёт;Pearson
+e_tdir_up_R2;0.189583;—;расчёт;r^2
+e_tdir_down_n;25;шт;расчёт;
+e_tdir_down_a;-0.744597;с/м;расчёт;
+e_tdir_down_b;1.142962;—;расчёт;
+e_tdir_down_r;-0.485356;—;расчёт;
+e_tdir_down_R2;0.235570;—;расчёт;
+e_tdir_png;pic/e_vs_vrel_table_dir.png;—;расчёт;
+e_tdir_svg;fig/e_vs_vrel_table_dir.svg;—;расчёт;
+e_tdir_fig_layout;1x2 panels (up | down), shared X/Y;—;задание;без наложения групп
+raw_r2_sources_v1_6;movie04/videoN/cad/table.csv;—;задание;video1…6
+raw_r2_sources_v7_13;movie04/videoN/cad/edge_line.csv;—;задание;video7…13
+raw_r2_video7_8;SG already;—;movie04;edge_line уже Hampel/SavGol
+raw_r2_cycles_raw;2311;шт;raw_harmonics_r2_summary.json;
+raw_r2_median_raw;0.9383;—;raw_harmonics_r2_summary.json;медиана по циклам
+raw_r2_q25_raw;0.8440;—;raw_harmonics_r2_summary.json;
+raw_r2_q75_raw;0.9575;—;raw_harmonics_r2_summary.json;
+raw_r2_median_filtered;0.9694;—;table_harmonics_summary.json;cycles_all r2
+raw_r2_min_video;video9 0.6154;—;raw_harmonics_r2_summary.json;raw median
+raw_r2_max_video;video8 0.9614;—;raw_harmonics_r2_summary.json;raw median
+raw_r2_png;pic/raw_harmonics_r2.png;—;расчёт;
+raw_r2_svg;fig/raw_harmonics_r2.svg;—;расчёт;

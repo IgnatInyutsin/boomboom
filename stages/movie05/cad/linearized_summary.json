@@ -1,16 +1,45 @@
 {
  "mapping": {
   "x": "1 / f^2",
-  "y": "cos(phi_folded)"
+  "y": "cos(phase_deg)"
+ },
+ "phase_range_deg": [
+  0,
+  360
+ ],
+ "filters": {
+  "plotted": false,
+  "branch": false,
+  "drop_90_270": false
  },
  "uses_g": false,
  "uses_A": false,
  "uses_e": false,
  "counts": {
-  "series": 26,
-  "impacts": 82,
-  "series_text": "18 красных + 8 синих",
-  "impacts_text": "55 красных + 27 синих"
+  "series": 36,
+  "impacts": 119,
+  "series_by_dataset": {
+   "movie04": 33,
+   "movie02_exp": 3
+  },
+  "impacts_by_dataset": {
+   "movie04": 107,
+   "movie02_exp": 12
+  },
+  "series_fail": 12,
+  "impacts_fail": 39,
+  "series_negative_cos": 10,
+  "impacts_negative_cos": 37
  },
- "note": "Только замена координат; без аппроксимации."
+ "cos_range": {
+  "series": [
+   -0.98768834,
+   0.99974655
+  ],
+  "impacts": [
+   -0.99888329,
+   0.99986197
+  ]
+ },
+ "note": "Использованы все точки, без фильтра plotted и без деления на branch. y = cos(phase_deg) при исходной фазе 0…360: φ и 360−φ дают один и тот же cos φ, поэтому зеркальные фазы сливаются. Отрицательный cos — нормальное движение платформы вниз. Аппроксимации нет."
 }

@@ -1,0 +1,31 @@
+{
+ "source": "stages/movie06/cad/all_points.csv",
+ "bins": {
+  "f_min_hz": 7.0,
+  "f_max_hz": 11.0,
+  "f_bin_hz": 0.25,
+  "n_f_bins": 16,
+  "phase_min_deg": -180.0,
+  "phase_max_deg": 180.0,
+  "phase_bin_deg": 15.0,
+  "n_phase_bins": 24,
+  "colormap": "YlOrRd; zero cells white"
+ },
+ "counts": {
+  "all_points_total": 1122,
+  "all_in_f_range": 1050,
+  "all_out_f_range": 72,
+  "one_t_points_total": 68,
+  "one_t_in_f_range": 61,
+  "one_t_out_f_range": 7,
+  "sum_all_counts": 1050,
+  "sum_1t_counts": 61
+ },
+ "checks": {
+  "sum_all_equals_in_range": true,
+  "sum_1t_equals_in_range": true,
+  "one_t_subset_all": true,
+  "phase_zero_center": true,
+  "f_last_bin_includes_11": true
+ }
+}
