@@ -144,3 +144,10 @@ hist_ravg_all_median;1.451;—;проверка;медиана r_avg
 heatmap_hist_ravg_freq;fig/heatmap_hist_ravg_freq.svg;—;проверка;r_avg × f тепловая карта
 heatmap_hist_ravg_freq_in_range;1105;шт;проверка;f=6..12 Гц
 heatmap_hist_ravg_freq_peak;18;шт;проверка;r≈1.09, f≈8.1 Гц
+one_t_fraction_n_total;1081;шт;one_t_fraction_vs_f_summary.json;used_main, без video6
+one_t_fraction_any_n;376;шт;one_t_fraction_vs_f_summary.json;1T хотя бы с одной стороны
+one_t_fraction_strict_n;62;шт;one_t_fraction_vs_f_summary.json;1T с обоих сторон
+one_t_fraction_f50;9.90;Гц;one_t_fraction_vs_f_summary.json;логистика
+one_t_fraction_interval;9.61…10.18;Гц;one_t_fraction_vs_f_summary.json;интервал перехода
+one_t_fraction_gamma2_f;9.97;Гц;one_t_fraction_vs_f_summary.json;A=5 мм
+one_t_fraction_png;pic/one_t_fraction_vs_f.png;—;расчёт;

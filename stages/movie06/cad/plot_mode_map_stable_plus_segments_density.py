@@ -23,6 +23,8 @@ from matplotlib.cm import ScalarMappable
 from matplotlib.colors import Normalize
 from scipy.stats import gaussian_kde
 
+from mode_map_gamma import video_gamma
+
 HERE = Path(__file__).resolve().parent
 STAGE = HERE.parent
 STAGES = STAGE.parent
@@ -89,6 +91,7 @@ def stable_ids() -> tuple[dict[str, set[str]], dict[str, int]]:
 
 def main() -> None:
     stats, fmap = load_stats()
+    gamma_v = video_gamma()
     segids, nfrag = stable_ids()
     by_video = defaultdict(list)
     for r in csv.DictReader(open(IMPACTS, encoding="utf-8")):
@@ -159,8 +162,9 @@ def main() -> None:
         else:
             extra = f"stable-участки: {nfrag.get(v, 0)} фрагм."
         ax.set_title(f"{v}, f_ср≈{panel_f[v]:.2f} Гц, "
+                     f"Γ_med≈{gamma_v.get(v, float('nan')):.2f}, "
                      f"N={len(selected[v])}, {extra}",
-                     fontsize=8.2, loc="left")
+                     fontsize=8.0, loc="left")
         ax.tick_params(axis="both", labelsize=7)
         ax.set_aspect("equal")
     for ax in axes[len(videos):]:
@@ -195,6 +199,7 @@ def main() -> None:
         "n_stable_fragments": {v: nfrag.get(v, 0) for v in videos},
         "n_outside_log_range": outside,
         "panel_f_mean_hz": panel_f,
+        "panel_gamma_median": {v: gamma_v.get(v) for v in videos},
         "checks": {
             "nine_panels": len(videos) == 9,
             "sorted_by_panel_f": all(panel_f[videos[i]] <= panel_f[videos[i + 1]]

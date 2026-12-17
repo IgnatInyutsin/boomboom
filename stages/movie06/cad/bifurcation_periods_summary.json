@@ -1,0 +1,107 @@
+{
+ "source": "movie06/cad/all_points.csv",
+ "x": "Gamma = A_fixed*omega^2/g, A_fixed=5 mm, omega=2*pi*f_real_hz",
+ "y": "time between impacts, real seconds = dt_right/16",
+ "filter": "used_main=1; 0.1<=ratio_right<=4.0; gamma<=4.5; A=5mm fixed; video6 excluded",
+ "n_points": 950,
+ "n_skipped": 103,
+ "n_out_ratio": 121,
+ "n_out_gamma": 1,
+ "gamma_min": 0.6485004819108606,
+ "gamma_max": 4.361018504984563,
+ "period_real_min": 0.016268125,
+ "period_real_max": 0.61895375,
+ "per_video": {
+  "video1": {
+   "n": 86,
+   "gamma_min": 1.4648665355395656,
+   "gamma_max": 4.361018504984563,
+   "period_min": 0.016268125,
+   "period_max": 0.55058875
+  },
+  "movie02": {
+   "n": 10,
+   "gamma_min": 1.6694808644067645,
+   "gamma_max": 1.81161660694221,
+   "period_min": 0.100593125,
+   "period_max": 0.12821875
+  },
+  "video2": {
+   "n": 82,
+   "gamma_min": 1.2109460419424563,
+   "gamma_max": 2.7899012747516982,
+   "period_min": 0.017440625,
+   "period_max": 0.46782875
+  },
+  "video3": {
+   "n": 85,
+   "gamma_min": 1.030444152766995,
+   "gamma_max": 3.3387251059773457,
+   "period_min": 0.019836875,
+   "period_max": 0.373239375
+  },
+  "video4": {
+   "n": 51,
+   "gamma_min": 1.5303424510476575,
+   "gamma_max": 2.157197408663216,
+   "period_min": 0.020751875,
+   "period_max": 0.384293125
+  },
+  "video5": {
+   "n": 29,
+   "gamma_min": 1.705330362416854,
+   "gamma_max": 2.567041540470115,
+   "period_min": 0.045101875,
+   "period_max": 0.368494375
+  },
+  "video7": {
+   "n": 156,
+   "gamma_min": 1.0438318006885254,
+   "gamma_max": 1.9782769036259868,
+   "period_min": 0.01995125,
+   "period_max": 0.46708
+  },
+  "video8": {
+   "n": 110,
+   "gamma_min": 0.6485004819108606,
+   "gamma_max": 1.936765388429435,
+   "period_min": 0.016841875,
+   "period_max": 0.61895375
+  },
+  "video9": {
+   "n": 47,
+   "gamma_min": 0.8223713440229048,
+   "gamma_max": 3.0703242360899816,
+   "period_min": 0.0865725,
+   "period_max": 0.47012375
+  },
+  "video10": {
+   "n": 77,
+   "gamma_min": 0.9065020078531294,
+   "gamma_max": 2.446829352815598,
+   "period_min": 0.026160625,
+   "period_max": 0.46166
+  },
+  "video11": {
+   "n": 61,
+   "gamma_min": 0.8463423126982719,
+   "gamma_max": 1.9023124561067197,
+   "period_min": 0.026988125,
+   "period_max": 0.41705
+  },
+  "video12": {
+   "n": 90,
+   "gamma_min": 1.0390243637579504,
+   "gamma_max": 2.411573811566651,
+   "period_min": 0.01801875,
+   "period_max": 0.42360125
+  },
+  "video13": {
+   "n": 66,
+   "gamma_min": 1.6329059357618496,
+   "gamma_max": 2.424682987047549,
+   "period_min": 0.0185825,
+   "period_max": 0.41755375
+  }
+ }
+}

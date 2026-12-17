@@ -24,6 +24,12 @@ python3 cad/plot_mode_map_all_videos_heatmap.py
 python3 cad/plot_mode_map_stable_freq_heatmap.py
 python3 cad/plot_mode_map_stable_plus_segments_heatmap.py
 python3 cad/plot_mode_map_stable_plus_segments_density.py
+python3 cad/plot_mode_map_stable_plus_segments_chronology.py
+python3 cad/plot_bifurcation_periods.py
+python3 cad/plot_bifurcation_periods_vs_f.py
+python3 cad/plot_bifurcation_periods_vs_f_1t.py
+python3 cad/plot_bifurcation_periods_vs_f_1t_linear.py
+python3 cad/analyze_1t_fraction_vs_f.py
 python3 cad/plot_period2_check.py
 python3 cad/plot_period2_all_triples.py
 python3 cad/plot_phase_step_vs_ravg.py

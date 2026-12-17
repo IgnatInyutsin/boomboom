@@ -752,6 +752,136 @@ video8` — у них CV выше 7.5 % (частота заметно дрей�
 - [`pic/mode_map_stable_plus_segments_density.png`](./pic/mode_map_stable_plus_segments_density.png);
 - [`cad/mode_map_stable_plus_segments_density_summary.json`](./cad/mode_map_stable_plus_segments_density_summary.json).
 
+### 4.20.1. Та же карта, но цвет — хронология
+
+Для той же выборки 9 видео построена версия, где цвет точки — не плотность,
+а **нормированное время внутри панели**:
+
+- `0` — первый выбранный удар в видео;
+- `1` — последний;
+- панели и фильтрация те же, что в density-версии;
+- без KDE и сглаживания.
+
+Файлы:
+
+- [`fig/mode_map_stable_plus_segments_chronology.svg`](./fig/mode_map_stable_plus_segments_chronology.svg);
+- [`pic/mode_map_stable_plus_segments_chronology.png`](./pic/mode_map_stable_plus_segments_chronology.png);
+- [`cad/mode_map_stable_plus_segments_chronology_summary.json`](./cad/mode_map_stable_plus_segments_chronology_summary.json).
+
+### 4.20.2. Бифуркационная диаграмма периода от Γ
+
+Аналог measured bifurcation diagram из nldlab:
+
+- X — `Γ = A_fixed·ω²/g`, `A_fixed = 5 мм` (половина полного хода);
+- Y — период между ударами, реальное время `dt_right/16`;
+- `used_main=1`;
+- отброшены интервалы вне `0.1 ≤ Δt/T ≤ 4` и `Γ>4.5`;
+- `video6` исключён.
+
+Итог: **924 точки**, `Γ = 0.33…4.44`, период `0.016…0.619 с`.
+Основная масса — период `0.05…0.25 с`; видны вертикальные ветви/полосы,
+как в nldlab. Диаграмма качественно похожа на их measured bifurcation
+diagram, но `Γ` у нас уже, а точки зашумлены.
+
+Файлы:
+
+- [`fig/bifurcation_periods.svg`](./fig/bifurcation_periods.svg);
+- [`pic/bifurcation_periods.png`](./pic/bifurcation_periods.png);
+- [`cad/bifurcation_periods.csv`](./cad/bifurcation_periods.csv);
+- [`cad/bifurcation_periods_summary.json`](./cad/bifurcation_periods_summary.json).
+
+### 4.20.3. Бифуркационная диаграмма только периодов от f
+
+Второй вариант — без `Γ`, только периоды от частоты. Амплитуда
+зафиксирована `A=5 мм`.
+
+- X — `f = 16/T`, Гц;
+- Y — период между ударами, реальное время `dt_right/16`;
+- `used_main=1`;
+- отброшены интервалы вне `0.1 ≤ Δt/T ≤ 4`;
+- `video6` исключён.
+
+Итог: **951 точка**, `f = 5.68…15.28 Гц`, период `0.016…0.619 с`.
+Основная масса — `8…11 Гц`, период `0.05…0.25 с`.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f.svg`](./fig/bifurcation_periods_vs_f.svg);
+- [`pic/bifurcation_periods_vs_f.png`](./pic/bifurcation_periods_vs_f.png);
+- [`cad/bifurcation_periods_vs_f.csv`](./cad/bifurcation_periods_vs_f.csv);
+- [`cad/bifurcation_periods_vs_f_summary.json`](./cad/bifurcation_periods_vs_f_summary.json).
+
+### 4.20.4. Только строгий 1T (оба соседних интервала)
+
+Отдельная диаграмма только для ударов с `one_t_strict_main=1`:
+**оба** соседних интервала `|Δt/T−1|≤0.10`.
+
+- X — `f = 16/T`, Гц;
+- Y — период между ударами, реальное время;
+- точек: **62**;
+- `video6` исключён;
+- `A=5 мм` фиксирована.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f_1t.svg`](./fig/bifurcation_periods_vs_f_1t.svg);
+- [`pic/bifurcation_periods_vs_f_1t.png`](./pic/bifurcation_periods_vs_f_1t.png);
+- [`cad/bifurcation_periods_vs_f_1t.csv`](./cad/bifurcation_periods_vs_f_1t.csv);
+- [`cad/bifurcation_periods_vs_f_1t_summary.json`](./cad/bifurcation_periods_vs_f_1t_summary.json).
+
+### 4.20.5. Линеаризация строгого 1T: period = 1/f
+
+Для строгого 1T ожидается `period_real ≈ 1/f` — точки около `y=x`.
+
+МНК по 62 точкам:
+
+```text
+period = 0.9838·(1/f) + 0.00134
+r = 0.9341, R² = 0.8726, RMSE = 0.0058 с
+медианное относительное отклонение = 3.8 %
+```
+
+То есть строгий 1T действительно почти точно следует `period = 1/f`:
+наклон 0.984 вместо 1.0, intercept 1.3 мс.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f_1t_linear.svg`](./fig/bifurcation_periods_vs_f_1t_linear.svg);
+- [`pic/bifurcation_periods_vs_f_1t_linear.png`](./pic/bifurcation_periods_vs_f_1t_linear.png);
+- [`cad/bifurcation_periods_vs_f_1t_linear_summary.json`](./cad/bifurcation_periods_vs_f_1t_linear_summary.json).
+
+### 4.20.6. Плотность 1T-ударов по частоте и интервал бифуркации
+
+Считалась доля 1T-ударов среди всех ударов:
+
+```text
+P_1T(f) = N_1T(f) / N_all(f)
+```
+
+Основная кривая — `one_t_any_raw` (хотя бы один соседний интервал 1T).
+Строгий `both` (оба соседа) слишком редкий: 62 удара из 1081, поэтому
+его доля 5–7 % и не даёт устойчивой формы.
+
+Результат:
+
+| Величина | Значение |
+|---|---:|
+| плотность 1T при 8.5–9.0 Гц | **38.4 %** |
+| плотность 1T при 10.0–10.5 Гц | **27.3 %** |
+| логистическая `f50` | **9.90 Гц** |
+| интервал перехода | **9.61…10.18 Гц** |
+| ожидание `Γ=2` | **9.97 Гц** |
+
+То есть плотность 1T резко падает в интервале **примерно 9.6–10.2 Гц**,
+что совпадает с теоретическим `Γ = Aω²/g ≈ 2` при `A=5 мм`.
+
+Файлы:
+
+- [`fig/one_t_fraction_vs_f.svg`](./fig/one_t_fraction_vs_f.svg);
+- [`pic/one_t_fraction_vs_f.png`](./pic/one_t_fraction_vs_f.png);
+- [`cad/one_t_fraction_vs_f.csv`](./cad/one_t_fraction_vs_f.csv);
+- [`cad/one_t_fraction_vs_f_summary.json`](./cad/one_t_fraction_vs_f_summary.json).
+
 ### 4.21. Period-doubling через средний период
 
 В первой версии проверки ошибочно требовалось `r1≈1` и `r2≈1` для каждого

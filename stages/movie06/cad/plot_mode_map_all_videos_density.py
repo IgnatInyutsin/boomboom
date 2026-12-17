@@ -22,6 +22,8 @@ from matplotlib.cm import ScalarMappable
 from matplotlib.colors import Normalize
 from scipy.stats import gaussian_kde
 
+from mode_map_gamma import video_gamma
+
 HERE = Path(__file__).resolve().parent
 STAGE = HERE.parent
 CAD = STAGE / "cad"
@@ -61,6 +63,7 @@ def frequencies() -> dict[str, dict]:
 
 def main() -> None:
     freqs = frequencies()
+    gamma_v = video_gamma()
     by_video = defaultdict(list)
     for r in csv.DictReader(open(IMPACTS, encoding="utf-8")):
         a = num(r.get("r_left"))
@@ -109,7 +112,8 @@ def main() -> None:
         ax.set_yticks([np.log2(q) for q in TICKS],
                       labels=[f"{q:g}" for q in TICKS])
         fmean = freqs.get(v, {}).get("mean")
-        title = (f"{v}, f_ср≈{fmean:.2f} Гц, N={len(pts)}"
+        title = (f"{v}, f_ср≈{fmean:.2f} Гц, "
+                 f"Γ_med≈{gamma_v.get(v, float('nan')):.2f}, N={len(pts)}"
                  if fmean is not None else f"{v}, N={len(pts)}")
         if v == "video6":
             title += " (диаг.)"

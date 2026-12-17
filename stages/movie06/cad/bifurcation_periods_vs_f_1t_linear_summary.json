@@ -1,0 +1,14 @@
+{
+ "source": "bifurcation_periods_vs_f_1t.csv",
+ "selection": "strict 1T (both sides), A=5 mm fixed",
+ "x": "1/f, s",
+ "y": "period between impacts, real seconds",
+ "n": 62,
+ "slope": 0.9837590422496081,
+ "intercept": 0.0013394646300773114,
+ "pearson_r": 0.9341133944321631,
+ "r2": 0.872567833657578,
+ "rmse_s": 0.0057972314791687974,
+ "median_relative_residual": 0.03779394122162212,
+ "expected": "period = 1/f (slope 1, intercept 0)"
+}

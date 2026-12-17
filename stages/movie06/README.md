@@ -279,11 +279,108 @@ video6, video1, video13, video5, video9`.
   исключены video1, video6, video7, video12;
 - [`fig/mode_map_stable_plus_segments_density.svg`](./fig/mode_map_stable_plus_segments_density.svg) —
   то же, но точки с окрасом по плотности (KDE, нормировка внутри панели);
+- [`fig/mode_map_stable_plus_segments_chronology.svg`](./fig/mode_map_stable_plus_segments_chronology.svg) —
+  та же выборка, но цвет — **хронология внутри панели** (0 — начало,
+  1 — конец), без плотности;
 - [`cad/mode_map_all_videos_heatmap.csv`](./cad/mode_map_all_videos_heatmap.csv);
 - [`cad/mode_map_stable_freq_heatmap.csv`](./cad/mode_map_stable_freq_heatmap.csv);
 - [`cad/mode_map_all_videos_density_summary.json`](./cad/mode_map_all_videos_density_summary.json);
 - [`cad/mode_map_all_videos_heatmap_summary.json`](./cad/mode_map_all_videos_heatmap_summary.json);
 - [`cad/mode_map_stable_freq_heatmap_summary.json`](./cad/mode_map_stable_freq_heatmap_summary.json).
+
+### Бифуркационная диаграмма периода от Γ
+
+Аналог measured bifurcation diagram из nldlab:
+
+- X — `Γ = A_fixed·ω²/g`, `A_fixed = 5 мм` (половина полного хода);
+- Y — период между соседними ударами в реальном времени, `dt_right/16`;
+- `used_main=1`;
+- отброшены интервалы вне `0.1 ≤ Δt/T ≤ 4` и `Γ>4.5`;
+- `video6` исключён.
+
+Файлы:
+
+- [`fig/bifurcation_periods.svg`](./fig/bifurcation_periods.svg);
+- [`pic/bifurcation_periods.png`](./pic/bifurcation_periods.png);
+- [`cad/bifurcation_periods.csv`](./cad/bifurcation_periods.csv);
+- [`cad/bifurcation_periods_summary.json`](./cad/bifurcation_periods_summary.json).
+
+### Бифуркационная диаграмма только периодов от f
+
+Так как амплитуда зафиксирована `A=5 мм`, второй вариант — только
+периоды от частоты:
+
+- X — `f = 16/T`, Гц;
+- Y — период между ударами, реальное время `dt_right/16`;
+- `used_main=1`;
+- отброшены интервалы вне `0.1 ≤ Δt/T ≤ 4`;
+- `video6` исключён.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f.svg`](./fig/bifurcation_periods_vs_f.svg);
+- [`pic/bifurcation_periods_vs_f.png`](./pic/bifurcation_periods_vs_f.png);
+- [`cad/bifurcation_periods_vs_f.csv`](./cad/bifurcation_periods_vs_f.csv);
+- [`cad/bifurcation_periods_vs_f_summary.json`](./cad/bifurcation_periods_vs_f_summary.json).
+
+### Только строгий 1T (оба соседних интервала)
+
+Отдельный вариант: только удары с `one_t_strict_main=1`, то есть **оба**
+соседних интервала `|Δt/T−1|≤0.10`.
+
+- X — `f = 16/T`, Гц;
+- Y — период между ударами, реальное время;
+- точек: **62**;
+- `video6` исключён;
+- амплитуда `A=5 мм` фиксирована.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f_1t.svg`](./fig/bifurcation_periods_vs_f_1t.svg);
+- [`pic/bifurcation_periods_vs_f_1t.png`](./pic/bifurcation_periods_vs_f_1t.png);
+- [`cad/bifurcation_periods_vs_f_1t.csv`](./cad/bifurcation_periods_vs_f_1t.csv);
+- [`cad/bifurcation_periods_vs_f_1t_summary.json`](./cad/bifurcation_periods_vs_f_1t_summary.json).
+
+### Линеаризация строгого 1T: period = 1/f
+
+Для строгого 1T ожидается `period_real ≈ 1/f`, то есть точки около `y=x`.
+
+МНК:
+
+```text
+period = 0.9838·(1/f) + 0.00134
+n=62, r=0.9341, R²=0.8726
+```
+
+Медианное относительное отклонение от `1/f`: **3.8 %**.
+
+Файлы:
+
+- [`fig/bifurcation_periods_vs_f_1t_linear.svg`](./fig/bifurcation_periods_vs_f_1t_linear.svg);
+- [`pic/bifurcation_periods_vs_f_1t_linear.png`](./pic/bifurcation_periods_vs_f_1t_linear.png);
+- [`cad/bifurcation_periods_vs_f_1t_linear_summary.json`](./cad/bifurcation_periods_vs_f_1t_linear_summary.json).
+
+## Плотность 1T-ударов по частоте
+
+`P_1T(f) = N_1T(f) / N_all(f)`.
+
+Основная кривая — `one_t_any_raw` (1T хотя бы с одной стороны);
+строгий `both` слишком редкий для устойчивой формы и показан
+диагностически.
+
+Результат:
+
+- плотность 1T растёт к `8…9 Гц` и падает после ~`9.5–10 Гц`;
+- логистическая `f50 = 9.90 Гц`;
+- интервал перехода **9.61…10.18 Гц**;
+- ожидание `Γ=2` даёт `f ≈ 9.97 Гц`.
+
+Файлы:
+
+- [`fig/one_t_fraction_vs_f.svg`](./fig/one_t_fraction_vs_f.svg);
+- [`pic/one_t_fraction_vs_f.png`](./pic/one_t_fraction_vs_f.png);
+- [`cad/one_t_fraction_vs_f.csv`](./cad/one_t_fraction_vs_f.csv);
+- [`cad/one_t_fraction_vs_f_summary.json`](./cad/one_t_fraction_vs_f_summary.json).
 
 ## Проверка period-doubling vs 2T spacing
 

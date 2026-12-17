@@ -1,0 +1,106 @@
+{
+ "source": "movie06/cad/all_points.csv",
+ "selection": "used_main=1 AND one_t_strict_main=1 (both sides 1T)",
+ "x": "f_real_hz = 16/T_cycle, Гц",
+ "y": "period between impacts, real seconds = dt_right/16",
+ "A_fixed_mm": 5.0,
+ "n_points": 62,
+ "n_skipped": 1113,
+ "f_min": 6.300832,
+ "f_max": 11.114065,
+ "period_real_min": 0.0874225,
+ "period_real_max": 0.16259125,
+ "per_video": {
+  "video1": {
+   "n": 3,
+   "f_min": 9.529682,
+   "f_max": 9.866715,
+   "period_min": 0.097956875,
+   "period_max": 0.10783875
+  },
+  "video2": {
+   "n": 2,
+   "f_min": 8.39552,
+   "f_max": 8.852158,
+   "period_min": 0.105125,
+   "period_max": 0.1196825
+  },
+  "movie02": {
+   "n": 6,
+   "f_min": 9.108783,
+   "f_max": 9.488614,
+   "period_min": 0.100593125,
+   "period_max": 0.115779375
+  },
+  "video3": {
+   "n": 4,
+   "f_min": 8.593043,
+   "f_max": 9.604108,
+   "period_min": 0.095573125,
+   "period_max": 0.11708
+  },
+  "video4": {
+   "n": 4,
+   "f_min": 8.939951,
+   "f_max": 9.248727,
+   "period_min": 0.1045075,
+   "period_max": 0.115839375
+  },
+  "video5": {
+   "n": 3,
+   "f_min": 9.22673,
+   "f_max": 11.114065,
+   "period_min": 0.091266875,
+   "period_max": 0.107966875
+  },
+  "video7": {
+   "n": 3,
+   "f_min": 8.266586,
+   "f_max": 9.717503,
+   "period_min": 0.10738625,
+   "period_max": 0.122295
+  },
+  "video8": {
+   "n": 9,
+   "f_min": 6.300832,
+   "f_max": 8.797905,
+   "period_min": 0.10789,
+   "period_max": 0.16259125
+  },
+  "video9": {
+   "n": 4,
+   "f_min": 8.835977,
+   "f_max": 10.870862,
+   "period_min": 0.0874225,
+   "period_max": 0.106683125
+  },
+  "video10": {
+   "n": 10,
+   "f_min": 7.817142,
+   "f_max": 8.672745,
+   "period_min": 0.09568625,
+   "period_max": 0.133645
+  },
+  "video11": {
+   "n": 7,
+   "f_min": 7.491992,
+   "f_max": 8.564033,
+   "period_min": 0.115233125,
+   "period_max": 0.13562625
+  },
+  "video12": {
+   "n": 4,
+   "f_min": 8.461514,
+   "f_max": 9.168346,
+   "period_min": 0.107100625,
+   "period_max": 0.12195125
+  },
+  "video13": {
+   "n": 3,
+   "f_min": 9.550307,
+   "f_max": 9.771791,
+   "period_min": 0.095255625,
+   "period_max": 0.105155
+  }
+ }
+}

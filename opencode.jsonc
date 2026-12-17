@@ -22,7 +22,6 @@
   },
   "mcp": {
   },
-  "model": "deepseek/deepseek-flash",
   "small_model": "deepseek/deepseek-flash",
   "default_agent": "brainstorm"
 }
